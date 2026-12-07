@@ -1,0 +1,41 @@
+{
+  "defaultPerson": "kiisler",
+  "people": [
+    {
+      "id": "kiisler",
+      "name": "Siim Valmar Kiisler",
+      "config": "portrait-config.json",
+      "previewFrame": 2
+    },
+    {
+      "id": "liang",
+      "name": "Liang",
+      "config": "themes/liang.json",
+      "previewFrame": 2
+    },
+    {
+      "id": "helme",
+      "name": "Martin Helme",
+      "config": "themes/helme.json",
+      "previewFrame": 2
+    },
+    {
+      "id": "emil",
+      "name": "Emil Fürstenberg",
+      "config": "themes/emil.json",
+      "previewFrame": 2
+    },
+    {
+      "id": "varro",
+      "name": "Varro Vooglaid",
+      "config": "themes/varro.json",
+      "previewFrame": 2
+    },
+    {
+      "id": "ligi",
+      "name": "Jürgen Ligi",
+      "config": "themes/ligi.json",
+      "previewFrame": 2
+    }
+  ]
+}

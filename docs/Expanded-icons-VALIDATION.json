@@ -1,0 +1,353 @@
+{
+  "completedUtc": "2026-12-05T17:07:02.919Z",
+  "people": 6,
+  "iconsPerPerson": 28,
+  "previousIconsPerPerson": 6,
+  "emblems": 168,
+  "darkLightRenderings": 336,
+  "originalDesignsRetainedByteForByte": true,
+  "stableNativeAvatarMapping": true,
+  "selectedPerson": "ligi",
+  "appearanceSettingsPreserved": true,
+  "automaticStartupPreserved": true,
+  "rollbackVerifiedByteForByte": true,
+  "nativeModelReasoningAndFastPreserved": true,
+  "realSubagentsSpawned": false,
+  "nativeAvatarCheck": {
+    "count": 2,
+    "visibleCount": 0,
+    "realSubagentsSpawned": false
+  },
+  "groups": [
+    {
+      "name": "all native mappings, SVG decoding, toggle and removal",
+      "passed": 14,
+      "results": [
+        {
+          "test": "new preference defaults on, keeps explicit false, and rejects nonboolean values",
+          "pass": true
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "on/off immediately restores native avatars and reattaches one overlay",
+          "pass": true
+        },
+        {
+          "test": "newly mounted agent rows inherit the theme without observers or native DOM edits",
+          "pass": true
+        },
+        {
+          "test": "standalone uninstall removes stylesheet and API",
+          "pass": true
+        },
+        {
+          "test": "unknown themes or changed asset manifests leave native icons intact",
+          "pass": true
+        },
+        {
+          "test": "subagent icon setting works independently of UI accents",
+          "pass": true
+        },
+        {
+          "test": "labeled settings checkbox previews immediately, queues persistence, and acknowledges saved false",
+          "pass": true
+        },
+        {
+          "test": "integrated uninstall clears icon overlay and existing helper effects",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "expanded icon hover and accessibility",
+      "passed": 21,
+      "results": [
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "native agent controls, keyboard focus, pointer-ignored avatars and stacked avatar groups receive a direct halo",
+          "pass": true
+        },
+        {
+          "test": "disabled/data-disabled/aria-disabled/inert controls and unrelated artwork keep native filters",
+          "pass": true
+        },
+        {
+          "test": "shared intensity variable updates 0/50/152/200% halos in place",
+          "pass": true
+        },
+        {
+          "test": "UI accents off restores an existing native filter while themed artwork remains",
+          "pass": true
+        },
+        {
+          "test": "subagent icon toggle removes and restores both artwork and direct halo",
+          "pass": true
+        },
+        {
+          "test": "newly mounted agent rows inherit hover styling automatically",
+          "pass": true
+        },
+        {
+          "test": "reduced motion removes transitions; forced colors shows native avatars and filters",
+          "pass": true
+        },
+        {
+          "test": "working status text and status SVG stay untouched",
+          "pass": true
+        },
+        {
+          "test": "uninstall clears owned styles, artwork and halo",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "preserved original artwork",
+      "passed": 6,
+      "results": [
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "original six emblems retain exact dark/light SVG bytes and stable indices",
+          "pass": true,
+          "person": "ligi"
+        }
+      ]
+    },
+    {
+      "name": "installed",
+      "passed": 10,
+      "results": [
+        {
+          "test": "person, exact effect settings and native model/reasoning/Fast preserved",
+          "pass": true
+        },
+        {
+          "test": "installed expanded library matches workspace bytes",
+          "pass": true
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "existing scoped native avatar nodes retain sources and receive the expanded theme",
+          "pass": true
+        },
+        {
+          "test": "checks finish with original person and exact saved appearance settings",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "rollback",
+      "passed": 3,
+      "results": [
+        {
+          "test": "person, exact effect settings and native model/reasoning/Fast preserved",
+          "pass": true
+        },
+        {
+          "test": "rollback restores both previous library and guide byte for byte with six motifs per person",
+          "pass": true
+        },
+        {
+          "test": "checks finish with original person and exact saved appearance settings",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "reinstalled",
+      "passed": 10,
+      "results": [
+        {
+          "test": "person, exact effect settings and native model/reasoning/Fast preserved",
+          "pass": true
+        },
+        {
+          "test": "installed expanded library matches workspace bytes",
+          "pass": true
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "live picker selects 28-icon theme with one stylesheet and native controls unchanged",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "existing scoped native avatar nodes retain sources and receive the expanded theme",
+          "pass": true
+        },
+        {
+          "test": "checks finish with original person and exact saved appearance settings",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "totalPassed": 64,
+  "failures": 0
+}

@@ -1,0 +1,74 @@
+{
+  "displayName": "Emil Fürstenberg",
+  "generator": "built-in image_gen",
+  "reference": {
+    "kind": "user-supplied",
+    "filename": "codex-clipboard-9d49c615-6a7a-409e-a3fb-7079f04c2384.png",
+    "note": "User-selected picture and display name; no external identity verification asserted."
+  },
+  "accent": {
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ]
+  },
+  "portraits": [
+    {
+      "file": "emil-00.png",
+      "effort": "low",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "emil-06.png",
+      "effort": "medium",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "emil-12.png",
+      "effort": "high",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "emil-18.png",
+      "effort": "xhigh",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "emil-24.png",
+      "effort": "max",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "emil-30.png",
+      "effort": "ultra",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    }
+  ],
+  "note": "Generated adaptations for the requested personal Codex portrait set. Existing reference cap retained; no affiliation or endorsement asserted."
+}

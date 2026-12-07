@@ -1,0 +1,41 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "commonPrompt": "Use case: stylized-concept. Asset type: animation sprite atlas for a local desktop companion. Generate ONE transparent PNG atlas, exactly FOUR columns and NINE horizontal rows, 36 separate full-body miniature character poses. Tall canvas aspect 4:9, ideally 1024x2304. Every sprite occupies its own equal-size square cell, generous transparent padding, full head, both hands and feet visible, no overlap between cells. No labels, grids, text, scenery, ground shadows, glow or detached particles. Consistent tasteful polished 3D chibi toy style, expressive recognizable adult face, large head roughly 40% of full height, compact body, same identity, outfit, scale and baseline across frames. Draw actual pose changes for animation, not 36 duplicates. Columns within each row are four ordered animation keyframes. Rows top to bottom: 1 idle breathing and blink, front view; 2 walking toward screen RIGHT with alternating arms/legs, profile; 3 walking toward screen LEFT with alternating arms/legs, profile; 4 friendly hand wave, front view; 5 jump anticipation, airborne up, airborne down, landed (same size, raised feet in airborne frames); 6 disappointed reaction, head/shoulders sink then recover; 7 expectant waiting, open-palmed questioning gesture; 8 focused thinking/working, hand to chin and thoughtful head tilts (not walking); 9 careful reviewing, lean in, scrutinize, nod, return. No new props or speech bubbles. Four clear, separated, coherent poses in EACH of the NINE rows. Real transparent background, not a checkerboard.",
+  "characters": [
+    {
+      "id": "kiisler",
+      "reference": "outputs/kiisler-likeness-update/recent-reference.png",
+      "character": "Recent likeness update: light silver-blond side-swept parted hair, mature broad face, textured navy blazer and patterned white open collar shirt; orange pocket square and trim.",
+      "previousCharacter": "Siim Valmar Kiisler, use attached portrait only for identity/face. Fair-skinned middle-aged man with distinctive thick straight gray hair swept across forehead, broad serious but kind face, gray-blue eyes. Outfit: charcoal/navy suit, pale blue open-collar shirt, tiny orange (#FF6100) pocket square and orange jacket piping. No crown, no emperor costume. Keep face recognizably like the reference while simplifying for a charming miniature. Orange accent.",
+      "updatedPromptFile": "outputs/kiisler-likeness-update/PROMPTS.json"
+    },
+    {
+      "id": "liang",
+      "reference": "outputs/codex-portrait-normal/assets/stage-00.webp",
+      "character": "Liang, use attached image for identity. East Asian adult man, short straight black hair, narrow rectangular dark eyeglasses, clean shaven slim face. Navy scholar-inspired modern jacket with pale blue shirt and light blue #539BE8 trim. Simple dark trousers and shoes. Scholarly but friendly, no crown. Keep identity consistent with reference."
+    },
+    {
+      "id": "helme",
+      "reference": "outputs/codex-portrait-normal/assets/helme-00.png",
+      "character": "Martin Helme, use attached portrait for identity. Fair-skinned middle-aged man with side-parted dark brown hair, blue eyes, long narrow face and very light stubble. Navy blue suit, white open collar shirt, blue #1A60A6 pocket square and trim, black shoes. Recognizably the reference, not another man."
+    },
+    {
+      "id": "emil",
+      "reference": "outputs/codex-portrait-normal/assets/emil-00.png",
+      "character": "Emil Fürstenberg, use attached portrait for identity. Fair-skinned young adult man with light brown hair, youthful narrow face and subtle facial marks, wearing his black flat-brim trucker cap and black quilted puffer jacket, dark trousers and black sneakers. White #FFFFFF accent: simple white cornflower-shaped emblem on the cap WITHOUT lettering, and white zipper/trim. Keep the cap in every pose, no other accessories."
+    },
+    {
+      "id": "varro",
+      "reference": "outputs/codex-portrait-normal/assets/varro-00.png",
+      "character": "Varro Vooglaid, use attached portrait for identity. Fair-skinned adult man with BALD head, thin rectangular eyeglasses, distinctive full long brown-gray beard. Navy formal suit and white shirt, SAPTK antique red #9C231F small shoulder drape pinned with a small gold lion brooch, no crown. Keep bald head, glasses, long beard and red shoulder drape consistent in every pose."
+    },
+    {
+      "id": "ligi",
+      "reference": "User-supplied photograph of Jürgen Ligi",
+      "character": "Mature angular face, prominent ears, short gray side-parted hair, navy checked blazer, pale pink shirt, yellow #FFE200 trim and pocket square.",
+      "promptFile": "docs/prompts/ligi.json"
+    }
+  ],
+  "processing": "Complete connected poses extracted, fitted with one shared scale per person, aligned to a common baseline, composed into lossless 4-column/9-row local atlases. Airborne frames retain vertical lift. No artwork was procedurally redrawn.",
+  "localUse": "Portrait appearance layer inside the native floating pet window; not a cloud Pets upload atlas."
+}

@@ -1,0 +1,14 @@
+{
+  "product": "CodexPortraitsPortable",
+  "version": "1.2.0",
+  "platform": "win32-x64",
+  "testedCodexVersion": "26.1201.5006.0",
+  "node": {
+    "version": "24.22.3",
+    "source": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip",
+    "archiveSHA256": "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f",
+    "exeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+  },
+  "requiresAdmin": false,
+  "signInStartupByDefault": false
+}

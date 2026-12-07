@@ -1,0 +1,7 @@
+# Preserve packaged bytes: release integrity manifests include script hashes.
+* -text
+*.png binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.exe binary

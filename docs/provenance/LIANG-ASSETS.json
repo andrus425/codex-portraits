@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/kingOfSoySauce/dsh-liang-skin",
+  "commit": "a259bbe23ee95da5e5879e84bdf1726a8a8fb5d5",
+  "path": "assets/portrait-source-v2/",
+  "files": [
+    {
+      "file": "stage-12.webp",
+      "bytes": 30370,
+      "gitBlobSha": "033bad7e8488e2d8d681b6812260bdb5d8090335",
+      "sha256": "a4cc906d27f3dc3f5eebe3649b79d8904132a5c499b7147ee14f74d74bd8fe51"
+    },
+    {
+      "file": "stage-18.webp",
+      "bytes": 28902,
+      "gitBlobSha": "33dcc60175aec11df8ab6ae81fb56673b9603cc2",
+      "sha256": "8dd0f1ae102dcf1a65034a350777d2924a4762b5410752740c6701407a723ff3"
+    },
+    {
+      "file": "stage-24.webp",
+      "bytes": 54282,
+      "gitBlobSha": "a824df648d725ad1a7eba58b522d1d57215684bf",
+      "sha256": "e7bac364bee7ccc672faf1bc2ba2ff40686e8e0dcf02f92f0ee8442904d136b2"
+    },
+    {
+      "file": "stage-30.webp",
+      "bytes": 150262,
+      "gitBlobSha": "756999aa57d8f7067d43aa6581f66be212a67eee",
+      "sha256": "d22f70d0b1ac3edb359fa5fecf3169cbd051f10e3e7909a0c1c53c859729dac9"
+    },
+    {
+      "file": "stage-00.webp",
+      "bytes": 28200,
+      "gitBlobSha": "b56e34349f21429777b0acd8430310d72ffc610a",
+      "sha256": "fe7a10dc12bd2fbbe7862f25683c884961a6d47a644fa3d9da998475de3a461e"
+    },
+    {
+      "file": "stage-06.webp",
+      "bytes": 29278,
+      "gitBlobSha": "e35ed5e069753039bf296dea510399bc8d397930",
+      "sha256": "aec6b8e0906597eef29270349d0431c17910c2f0ba59f4abdfff7fad91a96a3d"
+    }
+  ]
+}

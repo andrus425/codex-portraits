@@ -1,0 +1,159 @@
+{
+  "theme": "kiisler-parempoolsed",
+  "subject": "Siim Valmar Kiisler",
+  "generator": "built-in image_gen",
+  "accent": {
+    "hex": "#FF6100",
+    "rgb": [
+      255,
+      97,
+      0
+    ],
+    "source": "https://parempoolsed.ee/stiiliraamat/",
+    "swatch": "https://parempoolsed.ee/wp-content/uploads/2023/03/PP-colors-1024x230.png"
+  },
+  "reference": {
+    "title": "Recent Kiisler photograph supplied by the user",
+    "localFile": "recent-reference.png",
+    "role": "Current face, hair and everyday outfit likeness reference",
+    "rights": "User-supplied reference; no additional license asserted"
+  },
+  "adaptation": "Six existing generated portraits edited with built-in image_gen against the user-supplied recent photograph. Existing outfit progression and orange theme retained. Prior attribution retained under previousReference. Likeness is an AI interpretation.",
+  "portraits": [
+    {
+      "effort": "low",
+      "file": "kiisler-00.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "e7e5e7ffddb835d03b278d5d94dba891bca35022ee7c6078a54ccba227b8041f",
+      "eyesPixels": [
+        [
+          406,
+          457
+        ],
+        [
+          595,
+          454
+        ]
+      ]
+    },
+    {
+      "effort": "medium",
+      "file": "kiisler-06.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "11c2fb82abf871dfa561148cd260b0f9c1b3da8bf2ebb71f69f177dcbed06c2a",
+      "eyesPixels": [
+        [
+          411,
+          467
+        ],
+        [
+          606,
+          464
+        ]
+      ]
+    },
+    {
+      "effort": "high",
+      "file": "kiisler-12.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "547b1ffb4bcdd6db12967ec6ab60ca2bf630ee7ff27050151dc6364cfe334342",
+      "eyesPixels": [
+        [
+          415,
+          402
+        ],
+        [
+          582,
+          400
+        ]
+      ]
+    },
+    {
+      "effort": "xhigh",
+      "file": "kiisler-18.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "ddb86853a38d83d11cd8630106b6f78de9455c7c133323b750ef32056dd55887",
+      "eyesPixels": [
+        [
+          425,
+          379
+        ],
+        [
+          589,
+          378
+        ]
+      ]
+    },
+    {
+      "effort": "max",
+      "file": "kiisler-24.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "6b133008bac8c89a50dded46a8fb554611f5243ebff4f6b4b3206641d6dec836",
+      "eyesPixels": [
+        [
+          430,
+          381
+        ],
+        [
+          583,
+          378
+        ]
+      ]
+    },
+    {
+      "effort": "ultra",
+      "file": "kiisler-30.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": true,
+      "sha256": "a08ed6768d015ca2c3745b2925e77ec94741db77860e0c6c5a778b3332fdd99e",
+      "eyesPixels": [
+        [
+          409,
+          429
+        ],
+        [
+          570,
+          426
+        ]
+      ]
+    }
+  ],
+  "laser": {
+    "type": "separate SVG layer",
+    "color": "#FF6100",
+    "trigger": "native composer selected Fast icon or explicit native Fast attribute",
+    "fallback": "off for unknown speed indicators"
+  },
+  "previousReference": {
+    "title": "RK Siim-Valmar Kiisler.jpg",
+    "author": "Riigikogu Kantselei / Chancellery of the Riigikogu",
+    "metadataCredit": "Viljo Pettinen",
+    "source": "https://commons.wikimedia.org/wiki/File:RK_Siim-Valmar_Kiisler.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "updatedUtc": "2026-12-05T12:11:11.682Z"
+}

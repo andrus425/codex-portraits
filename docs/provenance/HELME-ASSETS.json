@@ -1,0 +1,71 @@
+{
+  "subject": "Martin Helme",
+  "generator": "built-in image_gen",
+  "reference": {
+    "kind": "user-supplied",
+    "filename": "codex-clipboard-5289d628-98ce-433a-afb5-91bb13d3c151.png",
+    "note": "Final authoritative likeness reference, replacing earlier official-photo drafts."
+  },
+  "accent": {
+    "hex": "#1A60A6",
+    "source": "https://ekre.ee/wp-content/themes/ekre-2026/assets/css/main.css",
+    "property": "--color-primary"
+  },
+  "portraits": [
+    {
+      "file": "helme-00.png",
+      "effort": "low",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "helme-06.png",
+      "effort": "medium",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "helme-12.png",
+      "effort": "high",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "helme-18.png",
+      "effort": "xhigh",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "helme-24.png",
+      "effort": "max",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "helme-30.png",
+      "effort": "ultra",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true
+    }
+  ],
+  "note": "AI-generated adaptations for the requested personal Codex portrait set, not documentary photographs. No endorsement implied."
+}

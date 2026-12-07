@@ -1,0 +1,39 @@
+{
+  "opacity": 0.46,
+  "theme": "liang-original",
+  "frames": [
+    "stage-00.webp",
+    "stage-06.webp",
+    "stage-12.webp",
+    "stage-18.webp",
+    "stage-24.webp",
+    "stage-30.webp"
+  ],
+  "frameSizes": [
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "accentColor": "#539BE8"
+}

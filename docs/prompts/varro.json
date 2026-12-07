@@ -1,0 +1,110 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "portraits": [
+    {
+      "id": "low",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. LIGHT reasoning: plain dark navy blazer and open-collar white shirt, approachable calm neutral expression, hands out of frame. Understated natural studio light and barely perceptible antique-red edge light. No cape, sash, brooch, organizational emblem or energy effect.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-e5561c67-9295-48a1-9ce5-d31cc685e5ee.png",
+      "editPrompt": "Edit only this portrait's clothing. Remove the entire red drape, cape/sash and lion brooch. Reveal a complete natural dark navy blazer and open-collar white shirt, hands out of frame underneath. No red cloth or organizational emblems at this reasoning level. Preserve his exact face, head size/location, gaze, glasses, beard, expression, pose and portrait proportions. Preserve 1024x1536 portrait composition and realistic photography. Make the background truly transparent alpha, with at most a faint antique-red #9C231F rim glow. No opaque black/brown backdrop, no checkerboard, no lasers.",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-79b6f6fd-b244-46c9-b682-e6327e3fda91.png",
+      "file": "varro-00.png",
+      "eyes": [
+        [
+          424,
+          385
+        ],
+        [
+          570,
+          379
+        ]
+      ]
+    },
+    {
+      "id": "medium",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. MEDIUM reasoning: dark three-piece suit, crisp white shirt, sober burgundy-striped tie similar to Image 1, one hand lightly touching the beard below the chin. Reflective expression and soft neutral key light, restrained antique-red rim. No cape, sash or organizational emblem yet.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-3e7803e7-8540-47bd-aa1a-e9af8baa8860.png",
+      "editPrompt": "Edit only this portrait's clothing. Remove the entire red drape, cape/sash and lion brooch. Reveal a complete natural dark three-piece suit, white shirt and burgundy-striped tie; keep the hand touching his beard underneath. No red cloth or organizational emblems at this reasoning level. Preserve his exact face, head size/location, gaze, glasses, beard, expression, pose and portrait proportions. Preserve 1024x1536 portrait composition and realistic photography. Make the background truly transparent alpha, with at most a faint antique-red #9C231F rim glow. No opaque black/brown backdrop, no checkerboard, no lasers.",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-424c55dc-a8a4-440a-847f-4dc4e3ab377f.png",
+      "file": "varro-06.png",
+      "eyes": [
+        [
+          413,
+          392
+        ],
+        [
+          550,
+          384
+        ]
+      ]
+    },
+    {
+      "id": "high",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. HIGH reasoning: focused advocate in a tailored dark suit and white shirt, serious thoughtful expression. Introduce a restrained SAPTK antique-red drape/sash over one shoulder, fastened with the small lion brooch as in Image 2. Arms folded low below chest. Tasteful red rim light; no halo.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-cbdd8193-c6f9-4492-a13c-195987cfb5e7.png",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-cbdd8193-c6f9-4492-a13c-195987cfb5e7.png",
+      "file": "varro-12.png",
+      "eyes": [
+        [
+          434,
+          367
+        ],
+        [
+          565,
+          356
+        ]
+      ]
+    },
+    {
+      "id": "xhigh",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. EXTRA HIGH reasoning: wear the recognizable SAPTK red draped cape across both shoulders over a charcoal three-piece suit, fastened at one shoulder by the reference lion brooch. Hands loosely steepled at lower edge. Delicate antique-red geometric light lines behind shoulders on transparent alpha, composed intense expression.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-c75d81ae-234b-44f3-91bd-255db1114201.png",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-c75d81ae-234b-44f3-91bd-255db1114201.png",
+      "file": "varro-18.png",
+      "eyes": [
+        [
+          430,
+          350
+        ],
+        [
+          550,
+          341
+        ]
+      ]
+    },
+    {
+      "id": "max",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. MAX reasoning: a modern ceremonial SAPTK advocate, in a beautifully tailored black high-collar coat under a flowing antique-red SAPTK mantle based on Image 2. Small SAPTK lion/emblem detail at the shoulder, sober warm-metal fastener. Thin crimson orbital arcs behind his head/shoulders, restrained red illumination at cloth edges, face remains naturally human and calm.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-fce5f77f-145a-46cd-ad9a-0a313cc14a62.png",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-fce5f77f-145a-46cd-ad9a-0a313cc14a62.png",
+      "file": "varro-24.png",
+      "eyes": [
+        [
+          411,
+          380
+        ],
+        [
+          542,
+          370
+        ]
+      ]
+    },
+    {
+      "id": "ultra",
+      "prompt": "Use case: identity-preserve / stylized-concept. Generate ONE premium photorealistic waist-up portrait for a personal software background. Image 1 is the sole authoritative FACE reference: Varro Vooglaid. Preserve his exact recognizable likeness, bald head, thin rimless glasses, natural apparent age, eyes, nose, facial proportions and full brown/gray beard length and shape. Keep glasses but remove distracting purple glare so both natural eyes are clearly visible. Image 2 is ONLY the SAPTK CLOTHING reference: use the RED DRAPED GARMENT and small heraldic LION BROOCH worn by the bald man on the LEFT, ignoring all other people and scenery. Image 3 is the official SAPTK emblem, only a design reference for a small clothing detail at the higher stages. Do not copy any other face from Image 2. One person only. Front-facing upright head with direct gaze, slightly angled torso. Canvas 1024x1536 portrait: entire bald head comfortably inside the frame, top around y=140, eyes near y=440, face width about 430 pixels, beard and torso visible. Do not make a giant close-up head. Natural skin, realistic beard/hair detail and cloth texture. True TRANSPARENT alpha background including soft translucent glows, not an opaque rectangle or checkerboard. Accent is SAPTK's official antique red #9C231F (RGB 156,35,31), with lighter crimson/white highlights as physical lighting requires; no orange/blue/green decorative energy. Small warm-metal lion brooch is permitted where requested, matching the clothing reference. No extra people, captions, slogans, watermarks, crown, throne, imperial/Chinese regalia, armor, military uniform, or baked-in laser eyes. Natural eyes stay visible through the glasses; lasers are a separate runtime effect. ULTRA reasoning: THE CRIMSON ADVOCATE, an elegant playful intellectual-overdrive look. Preserve exactly the same bald, bespectacled, bearded human face. A sculptural deep antique-red SAPTK mantle with sophisticated folds over black formal tailoring, a refined small lion brooch and subtle SAPTK-emblem shoulder detail based on the references. Luminous antique-red/crimson circular mathematical constellation behind the head, soft crimson energy wisps framing shoulders on transparent alpha. A modern ceremonial advocate, not a king, emperor, cleric or military figure: no crown, throne, mitre, armor or staff. Calm absolute concentration, tasteful red-and-black design.",
+      "source": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-caf58ded-fa44-4d26-b0af-02974abbce7e.png",
+      "initialSource": "<original-device>\\.codex\\generated_images\\<original-generation-session>\\exec-caf58ded-fa44-4d26-b0af-02974abbce7e.png",
+      "file": "varro-30.png",
+      "eyes": [
+        [
+          421,
+          426
+        ],
+        [
+          548,
+          417
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "reference": "User-supplied Jürgen Ligi photograph",
+  "referenceRole": "Face, age, hair and everyday outfit likeness",
+  "accent": {
+    "color": "#FFE200",
+    "source": "https://reform.ee/brandiraamat/"
+  },
+  "jobs": [
+    {
+      "id": "low",
+      "prompt": "Use case: identity-preserve. Create a polished realistic illustrated cutout background portrait for a desktop reasoning-level theme. Reference image is Jürgen Ligi; preserve his recognizable lean mature angular face, close-set deep brown eyes, prominent ears, short gray hair with side part, lined forehead, thin lips and serious focused expression. No beautifying or de-aging. Vertical 1024x1536 composition, subject centered from head through hips, head modest in size (~250 pixels wide), crown at y=180, eyes about y=380, shoulders around y=640. Room around silhouette; full shoulders within canvas; torso continues to bottom. Genuine transparent background, clean feathered silhouette, no rectangle or backdrop. Face clearly illuminated and readable, natural skin texture. Main accent precisely bright Reformierakond yellow #FFE200, secondary navy. No text, captions, watermarks or Chinese/imperial styling. LOW reasoning variant: contemporary understated navy checked blazer, pale pink open-collar shirt like reference, tiny blue-yellow lapel pin. Relaxed arms at sides, no props, no halo, only very subtle yellow rim light."
+    },
+    {
+      "id": "high",
+      "prompt": "Use case: identity-preserve. Create a polished realistic illustrated cutout background portrait for a desktop reasoning-level theme. Reference image is Jürgen Ligi; preserve his recognizable lean mature angular face, close-set deep brown eyes, prominent ears, short gray hair with side part, lined forehead, thin lips and serious focused expression. No beautifying or de-aging. Vertical 1024x1536 composition, subject centered from head through hips, head modest in size (~250 pixels wide), crown at y=180, eyes about y=380, shoulders around y=640. Room around silhouette; full shoulders within canvas; torso continues to bottom. Genuine transparent background, clean feathered silhouette, no rectangle or backdrop. Face clearly illuminated and readable, natural skin texture. Main accent precisely bright Reformierakond yellow #FFE200, secondary navy. No text, captions, watermarks or Chinese/imperial styling. HIGH reasoning variant: contemporary European strategist, elegant dark navy structured long coat over navy waistcoat and pale pink shirt, fine bright yellow piping and clasp, small subtle squirrel-shaped lapel brooch. Hands resting naturally by sides. A thin luminous yellow circular drafting diagram halo behind head/shoulders, restrained and transparent beyond lines. No crown, no fantasy weapon."
+    },
+    {
+      "id": "ultra",
+      "prompt": "Use case: identity-preserve. Create a polished realistic illustrated cutout background portrait for a desktop reasoning-level theme. Reference image is Jürgen Ligi; preserve his recognizable lean mature angular face, close-set deep brown eyes, prominent ears, short gray hair with side part, lined forehead, thin lips and serious focused expression. No beautifying or de-aging. Vertical 1024x1536 composition, subject centered from head through hips, head modest in size (~250 pixels wide), crown at y=180, eyes about y=380, shoulders around y=640. Room around silhouette; full shoulders within canvas; torso continues to bottom. Genuine transparent background, clean feathered silhouette, no rectangle or backdrop. Face clearly illuminated and readable, natural skin texture. Main accent precisely bright Reformierakond yellow #FFE200, secondary navy. No text, captions, watermarks or Chinese/imperial styling. ULTRA reasoning variant: ultimate restrained European science-fantasy master strategist, imposing sculpted navy-and-silver ceremonial greatcoat, high folded collar and shoulder cape, elegant fine #FFE200 yellow luminous seams, circular silver squirrel-motif clasp. Monumental but tasteful luminous yellow armillary sphere with many precise thin interlocking rings and tiny nodes floating behind his head and shoulders, transparent between rings. Dramatic yellow rim lighting with softly front-lit unobscured real human face. Head remains modest sized, absolutely no emperor styling, crown or headwear. Hands relaxed by sides."
+    }
+  ]
+}

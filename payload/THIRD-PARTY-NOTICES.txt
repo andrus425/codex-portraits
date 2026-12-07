@@ -1,0 +1,32 @@
+CODEX PORTRAITS - THIRD-PARTY NOTICES
+
+Node.js 24.22.3 (official Windows x64 build)
+Source: https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip
+Official SHA-256: e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f
+Node and its bundled dependencies' full license notices are preserved in
+payload/runtime/NODE-LICENSE.txt. No developer's customized Node build is used.
+
+Liang portrait artwork and inspiration:
+kingOfSoySauce/dsh-liang-skin
+https://github.com/kingOfSoySauce/dsh-liang-skin
+Pinned commit: a259bbe23ee95da5e5879e84bdf1726a8a8fb5d5
+Source asset paths and hashes: docs/provenance/ASSETS.json.
+The upstream root at this pinned commit did not include a LICENSE file.
+This package does not grant new rights to third-party artwork.
+
+Generated Kiisler portraits retain the prior reference credit:
+Riigikogu Kantselei / Chancellery of the Riigikogu; metadata: Viljo Pettinen.
+https://commons.wikimedia.org/wiki/File:RK_Siim-Valmar_Kiisler.jpg
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Prior attribution and share-alike terms are retained for these adaptations.
+The latest likeness edits additionally use a recent photo supplied by the user.
+
+Other generated portraits use user-supplied likeness/clothing references.
+Jürgen Ligi yellow: #FFE200, official Reformierakond brand guide,
+https://reform.ee/brandiraamat/ . Six new portraits and the miniature were
+generated from the user-supplied photo; the raw photo is not redistributed.
+Emil Furstenberg is the display name supplied by the user. Generation prompts
+and source notes are included in docs. These are generated/stylized artworks.
+The portrait helpers were written for this local customization, with source
+included. Codex and its icon belong to OpenAI; Codex itself is not included.
+No endorsement by the depicted people, parties, institutions or OpenAI is implied.

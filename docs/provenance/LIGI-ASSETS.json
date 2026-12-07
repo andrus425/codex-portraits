@@ -1,0 +1,112 @@
+{
+  "person": "Jürgen Ligi",
+  "reference": {
+    "title": "Photograph supplied by the user",
+    "rights": "No additional license asserted; raw reference is not redistributed."
+  },
+  "accent": {
+    "hex": "#FFE200",
+    "source": "https://reform.ee/brandiraamat/",
+    "sourceDescription": "Official PÕHI KOLLANE, RGB 255/226/0"
+  },
+  "generation": "Built-in image_gen; realistic illustrated reasoning variants and stylized miniature. AI interpretation of the supplied reference.",
+  "prompts": "PROMPTS.json",
+  "portraits": [
+    {
+      "file": "ligi-00.png",
+      "sha256": "40a4de5f3c2f2e307d067d547e5556a5ecb84e2404246f147d0d4622bfcd5bdc",
+      "effort": "low",
+      "eyesPixels": [
+        [
+          450,
+          262
+        ],
+        [
+          540,
+          262
+        ]
+      ]
+    },
+    {
+      "file": "ligi-06.png",
+      "sha256": "fd2c86f65302478658cebbd26bc6152b536e3a947e5f3c0d7207513662adf53a",
+      "effort": "medium",
+      "eyesPixels": [
+        [
+          449,
+          290
+        ],
+        [
+          547,
+          290
+        ]
+      ]
+    },
+    {
+      "file": "ligi-12.png",
+      "sha256": "3123aface11a961bf781d6f51862505147dec0ed612d5769d4633d9a7fd4c84f",
+      "effort": "high",
+      "eyesPixels": [
+        [
+          465,
+          292
+        ],
+        [
+          547,
+          292
+        ]
+      ]
+    },
+    {
+      "file": "ligi-18.png",
+      "sha256": "e6b1037bfe04318fefa240ad4edd6ae71dfe83db78b23ad48bf89f9f53271536",
+      "effort": "xhigh",
+      "eyesPixels": [
+        [
+          450,
+          320
+        ],
+        [
+          547,
+          319
+        ]
+      ]
+    },
+    {
+      "file": "ligi-24.png",
+      "sha256": "a91c417ef27522d9f3669b2df1b29a0e0436c7f312c962f62512c15ff12f73a6",
+      "effort": "max",
+      "eyesPixels": [
+        [
+          464,
+          271
+        ],
+        [
+          547,
+          271
+        ]
+      ]
+    },
+    {
+      "file": "ligi-30.png",
+      "sha256": "45e5a8b70b5dd15b15653d2c385956ac0e987025190cc7931a963e088d4e95df",
+      "effort": "ultra",
+      "eyesPixels": [
+        [
+          462,
+          280
+        ],
+        [
+          540,
+          279
+        ]
+      ]
+    }
+  ],
+  "pet": {
+    "file": "pets/ligi.webp",
+    "sha256": "9a3e35e31516a545ada19ee23f96f7476e85f834104d09ce894b7bca9cca126d",
+    "states": 9,
+    "poses": 36
+  }
+}

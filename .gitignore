@@ -1,0 +1,16 @@
+# Per-device state and credentials must never be published.
+.cache/
+dist/
+state/
+**/state/
+connection.json
+installation.json
+*.log
+*.zip
+*.tmp
+payload/runtime/node.exe
+node_modules/
+profile/
+backups/
+.env
+.env.*

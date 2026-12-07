@@ -1,0 +1,31 @@
+CODEX PORTRAITS 1.2.0 - EXPANDED SUBAGENT ICONS
+
+Each of the six people now has 28 distinct subagent emblems, up from six.
+That is 168 themed emblems with 336 dark/light SVG renderings.
+
+Kiisler: civic landmarks, engineering, science and navigation.
+Liang: scholarly objects, tea, architecture, plants and wildlife.
+Martin Helme: Nordic wildlife, seafaring, tools and landmarks.
+Emil Furstenberg: alpine equipment, outdoor gear and winter sports.
+Varro Vooglaid: heraldic motifs, architecture and ceremonial objects.
+Jurgen Ligi: finance, technology, navigation and sporting motifs.
+
+The original six designs in each set remain unchanged at their original
+indices. Each of Codex's 28 native avatar slots now has its own motif within
+each theme. Two agents that share a native avatar slot can still share an
+emblem; symbols do not assign or infer agent roles. Switching portraits
+automatically selects the corresponding set, with stable assignments.
+
+The existing Themed subagent icons toggle, accent hover glow and intensity
+slider work as before. Native image sources, event handlers, names, tooltips,
+dimensions and status indicators remain intact. Disable/Uninstall removes
+the appearance layer. See Subagent-icons.png for the complete gallery.
+
+This ZIP also retains all six people, 36 reasoning portraits, six animated
+pets, Fast-mode laser eyes and existing appearance settings. Setup instructions
+and platform support remain the same. Setup refuses an existing install folder.
+
+The original development PC has a separate, tested Restore previous icon
+variety control for returning to six emblems per person. Machine-specific
+rollback backups are not shared in the portable ZIP; other PCs use its
+Disable/Uninstall controls.

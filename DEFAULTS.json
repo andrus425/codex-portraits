@@ -1,0 +1,16 @@
+{
+  "person": "kiisler",
+  "effects": {
+    "idleFade": false,
+    "particles": true,
+    "uiAccents": true,
+    "subagentIcons": true,
+    "portraitPet": true,
+    "petMinimizedOnly": true,
+    "glowIntensity": 1.52,
+    "particleDensity": 2,
+    "particleSpeed": 1.02,
+    "opacity": 0.65,
+    "scale": 1.2
+  }
+}

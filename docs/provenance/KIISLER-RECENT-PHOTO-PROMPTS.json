@@ -1,0 +1,76 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "recent-reference.png",
+  "jobs": [
+    {
+      "id": "low",
+      "file": "kiisler-00.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Also update his navy blazer and open-collar white shirt to the textured navy blazer and tiny dark-patterned white shirt in image 2. Gentle closed-mouth smile.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-00.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "medium",
+      "file": "kiisler-06.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Retain the thoughtful hand-to-chin pose and suit/tie.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-06.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "high",
+      "file": "kiisler-12.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Retain the folded arms, navy jacket and black turtleneck, and orange rim light.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-12.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "xhigh",
+      "file": "kiisler-18.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Retain the steepled hands, midnight three-piece suit and orange geometry.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-18.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "max",
+      "file": "kiisler-24.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Retain the futuristic strategist outfit and stronger orange energy details.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-24.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "ultra",
+      "file": "kiisler-30.png",
+      "prompt": "Use case: identity-preserve. Image 1 is the EDIT TARGET, an existing Codex background portrait. Image 2 is the authoritative NEW IDENTITY REFERENCE, a recent photograph of Siim Valmar Kiisler supplied by the user. Update the man in image 1 to closely resemble the man in image 2 today: distinctly lighter silver-blond side-swept straight hair with visible part and more airy volume, broader mature face, softly hooded blue-gray eyes, his actual nose, lips, cheeks and jaw, natural age and skin texture, clean shaven. Prioritize a faithful recognizable likeness, not beautification or generic handsome face. Keep target pose, head center and size, camera framing, gaze toward viewer, shoulder/torso proportions, outfit silhouette, orange effects, and transparent alpha background unchanged. Keep both eyes clear and approximately at the same target coordinates. No text, radio studio, microphone, plants, glasses, crown or extra people. Preserve the target full 2:3 portrait canvas and existing cutout composition. Do not copy the seated angle from the reference. Retain the elegant white-and-navy futuristic grand architect coat, navy mantle, bright orange geometric halo and energy wisps; human and contemporary, no monarch or emperor.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-normal\\assets\\kiisler-30.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "pet",
+      "file": "kiisler-pet-source.png",
+      "prompt": "Use case: stylized-concept. Asset type: animation sprite atlas for a local desktop companion. Generate ONE transparent PNG atlas, exactly FOUR columns and NINE horizontal rows, 36 separate full-body miniature character poses. Tall canvas aspect 4:9, ideally 1024x2304. Every sprite occupies its own equal-size square cell, generous transparent padding, full head, both hands and feet visible, no overlap between cells. No labels, grids, text, scenery, ground shadows, glow or detached particles. Consistent tasteful polished 3D chibi toy style, expressive recognizable adult face, large head roughly 40% of full height, compact body, same identity, outfit, scale and baseline across frames. Draw actual pose changes for animation, not 36 duplicates. Columns within each row are four ordered animation keyframes. Rows top to bottom: 1 idle breathing and blink, front view; 2 walking toward screen RIGHT with alternating arms/legs, profile; 3 walking toward screen LEFT with alternating arms/legs, profile; 4 friendly hand wave, front view; 5 jump anticipation, airborne up, airborne down, landed (same size, raised feet in airborne frames); 6 disappointed reaction, head/shoulders sink then recover; 7 expectant waiting, open-palmed questioning gesture; 8 focused thinking/working, hand to chin and thoughtful head tilts (not walking); 9 careful reviewing, lean in, scrutinize, nod, return. No new props or speech bubbles. Four clear, separated, coherent poses in EACH of the NINE rows. Real transparent background, not a checkerboard. Image 1 is the existing sprite sheet STYLE AND POSE REFERENCE. Image 2 is the authoritative recent identity reference. Recreate all 36 poses in the exact same 4 column by 9 row order and polished 3D chibi miniature style, with the updated face and notably LIGHT SILVER-BLOND airy side-swept hair, parted as in the recent photograph, mature broad face and soft hooded eyes of Siim Valmar Kiisler. His outfit is a textured navy blazer, white open collar shirt with tiny dark blue pattern, navy trousers and black shoes, small #FF6100 orange pocket square and restrained orange piping. Use reference 2 for likeness, not the old sheet face. Keep every head, hand and foot inside its own separate cell with generous transparent padding. Preserve complete animation rows, no missing or duplicate poses. Four columns, exactly nine rows, transparent background.",
+      "referenced_image_paths": [
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\codex-portrait-pets\\sources\\kiisler.png",
+        "<original-device>\\Documents\\Codex\\2026-12-04\\https-github-com-kingofsoysauce-dsh-liang\\outputs\\kiisler-likeness-update\\recent-reference.png"
+      ],
+      "transparent_background": true
+    }
+  ]
+}

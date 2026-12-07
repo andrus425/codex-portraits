@@ -1,0 +1,146 @@
+{
+  "displayName": "Varro Vooglaid",
+  "generator": "built-in image_gen",
+  "references": [
+    {
+      "kind": "user-supplied likeness",
+      "filename": "codex-clipboard-1a53253b-5192-4725-a18c-56ab8f0a1566.png"
+    },
+    {
+      "kind": "user-supplied clothing",
+      "filename": "codex-clipboard-411b54d4-bf46-4e0e-8784-7f84ffec03a9.png",
+      "note": "Red drape and lion brooch on the bald man at left."
+    },
+    {
+      "kind": "official emblem",
+      "url": "https://saptk.ee/cms/wp-content/uploads/2019/07/saptk-1161307967.png"
+    }
+  ],
+  "accent": {
+    "hex": "#9C231F",
+    "rgb": [
+      156,
+      35,
+      31
+    ],
+    "source": "https://saptk.ee/cms/wp-content/themes/saptk/style.css?ver=1.6",
+    "cssVariable": "--color-antique-red"
+  },
+  "portraits": [
+    {
+      "file": "varro-00.png",
+      "effort": "low",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          424,
+          385
+        ],
+        [
+          570,
+          379
+        ]
+      ]
+    },
+    {
+      "file": "varro-06.png",
+      "effort": "medium",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          413,
+          392
+        ],
+        [
+          550,
+          384
+        ]
+      ]
+    },
+    {
+      "file": "varro-12.png",
+      "effort": "high",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          434,
+          367
+        ],
+        [
+          565,
+          356
+        ]
+      ]
+    },
+    {
+      "file": "varro-18.png",
+      "effort": "xhigh",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          430,
+          350
+        ],
+        [
+          550,
+          341
+        ]
+      ]
+    },
+    {
+      "file": "varro-24.png",
+      "effort": "max",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          411,
+          380
+        ],
+        [
+          542,
+          370
+        ]
+      ]
+    },
+    {
+      "file": "varro-30.png",
+      "effort": "ultra",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "eyesPixels": [
+        [
+          421,
+          426
+        ],
+        [
+          548,
+          417
+        ]
+      ]
+    }
+  ],
+  "note": "Generated adaptations for this personal Codex portrait set. Red drape begins at High; no affiliation or endorsement asserted."
+}

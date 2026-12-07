@@ -1,0 +1,25 @@
+PORTABLE PACKAGE VALIDATION
+
+95 checks passed, 0 failures.
+
+Test groups:
+- isolated setup and uninstall: 13
+- launcher contracts (process creation mocked): 4
+- packaged portrait renderer in an isolated frame: 21
+- packaged pet renderer and preference restoration fixtures: 13
+- package integrity, source, privacy and library checks: 7
+- packaged artwork decode and frame checks: 2
+- packaged 28-icon mapping, decoding, toggles and native markup: 14
+- packaged expanded-icon hover glow: 21
+
+36 portrait images and 216 distinct pet animation poses decoded from the actual
+package. Official Node 24.22.3 Windows x64 archive checksum verified.
+
+Setup/removal used fresh disposable folders, spaces and Unicode paths. Real
+Windows shortcut APIs and isolated SQLite/JSON pet preference restoration were
+tested. Launcher process creation was mocked. Rendering used isolated frames
+in the original device's real Codex app. Existing installed files were checked
+to remain unchanged. The portable launcher did not restart that installation.
+
+No second physical PC was available. No claim is made that future Codex UI
+versions or other operating systems are supported. See VALIDATION.json.

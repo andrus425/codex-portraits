@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "id": "kiisler",
+      "name": "Siim Valmar Kiisler",
+      "accentColor": "#FF6100",
+      "file": "kiisler.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "940327458f3314951b621ebcc6a92e7fec19c73bfe79805cbdc3be4a5ca90f65",
+      "bytes": 661820
+    },
+    {
+      "id": "liang",
+      "name": "Liang",
+      "accentColor": "#539BE8",
+      "file": "liang.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "af9b8a2d7ead2480a60f7c9fa02466610aefba8ff59b57ee5bb792bd11424576",
+      "bytes": 487432
+    },
+    {
+      "id": "helme",
+      "name": "Martin Helme",
+      "accentColor": "#1A60A6",
+      "file": "helme.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "115c231e6472b2dd10dfb25f43512d5ddcaa4efb4fe4a3c3849481853a712903",
+      "bytes": 494680
+    },
+    {
+      "id": "emil",
+      "name": "Emil Fürstenberg",
+      "accentColor": "#FFFFFF",
+      "file": "emil.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "572d79974ba17c89bca1d0ba32c125b13da8fd0b49f4fd8cdf9be02ec07605ff",
+      "bytes": 627390
+    },
+    {
+      "id": "varro",
+      "name": "Varro Vooglaid",
+      "accentColor": "#9C231F",
+      "file": "varro.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "120020b6b54a42f0436a3fd3720399e6882b9a24daaae8f620daae88676d932e",
+      "bytes": 579456
+    },
+    {
+      "id": "ligi",
+      "name": "Jürgen Ligi",
+      "accentColor": "#FFE200",
+      "file": "ligi.webp",
+      "layout": {
+        "columns": 4,
+        "rows": 9,
+        "cellWidth": 192,
+        "cellHeight": 208
+      },
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review"
+      ],
+      "framesPerState": 4,
+      "sha256": "9a3e35e31516a545ada19ee23f96f7476e85f834104d09ce894b7bca9cca126d",
+      "bytes": 677014
+    }
+  ]
+}

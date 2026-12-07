@@ -1,0 +1,27 @@
+{
+  "archive": "Codex-Portraits-Windows-1.2.0.zip",
+  "bytes": 118807932,
+  "sha256": "2dc2e7101925d4428f0fed1f415caea5b0cc9f9784176a00e2415a58eac56b78",
+  "packageFiles": 117,
+  "runtimePayloadFiles": 84,
+  "results": [
+    {
+      "test": "ZIP is readable and all archive CRC checks pass",
+      "pass": true
+    },
+    {
+      "test": "ZIP entries have one expected root and no absolute paths or path traversal",
+      "pass": true
+    },
+    {
+      "test": "all extracted package files match the complete SHA-256 manifest, with no extras",
+      "pass": true
+    },
+    {
+      "test": "all 84 extracted runtime payload files match the installer integrity manifest",
+      "pass": true
+    }
+  ],
+  "secondPhysicalDeviceTested": false,
+  "extractedCompatibilityCheckPassed": true
+}

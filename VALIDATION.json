@@ -1,0 +1,515 @@
+{
+  "product": "CodexPortraitsPortable",
+  "version": "1.2.0",
+  "completedUtc": "2026-12-05T17:07:13.718Z",
+  "groups": [
+    {
+      "label": "isolated setup and uninstall",
+      "passed": 13,
+      "results": [
+        {
+          "test": "CheckOnly validates without installing or writing state",
+          "pass": true
+        },
+        {
+          "test": "Fresh isolated install detects per-device paths, supports spaces/Unicode, creates selected person and clean state",
+          "pass": true
+        },
+        {
+          "test": "Every installed payload file matches the package SHA-256 manifest",
+          "pass": true
+        },
+        {
+          "test": "Repeat setup refuses to overwrite an existing installation",
+          "pass": true
+        },
+        {
+          "test": "Setup and full uninstall refuse an active Codex process without closing it",
+          "pass": true
+        },
+        {
+          "test": "Manifest paths cannot escape the installation root",
+          "pass": true
+        },
+        {
+          "test": "Symbolic-link/junction traversal is refused and outside files stay untouched",
+          "pass": true
+        },
+        {
+          "test": "A transient Windows file lock is retried successfully before removal",
+          "pass": true
+        },
+        {
+          "test": "Tampered payload is rejected before installation",
+          "pass": true
+        },
+        {
+          "test": "Actual Windows shortcuts are created with launcher arguments and existing shortcuts are protected",
+          "pass": true
+        },
+        {
+          "test": "Real uninstall restores isolated native SQLite/JSON pet preference, deletes owned files/links and preserves user files, retargeted links and profile/home",
+          "pass": true
+        },
+        {
+          "test": "Clean uninstall removes the complete tracked installation without recursive deletion",
+          "pass": true
+        },
+        {
+          "test": "KeepFiles removes integration while retaining a disabled runtime and preferences",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "launcher contracts (process creation mocked)",
+      "passed": 4,
+      "results": [
+        {
+          "test": "Disabled launcher requests ordinary Codex with the selected profile/home and no debug/helper process",
+          "pass": true
+        },
+        {
+          "test": "Enabled launcher requests the configured profile/home with a loopback-only dynamic debugging port",
+          "pass": true
+        },
+        {
+          "test": "Background launcher preserves quoted Unicode paths, hidden startup and per-device UTF-8 state",
+          "pass": true
+        },
+        {
+          "test": "Disable persists off and restores/clears management without an app launch",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "packaged portrait renderer in an isolated frame",
+      "passed": 21,
+      "results": [
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "low",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "low",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "medium",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "medium",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "high",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "high",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "xhigh",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "xhigh",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "max",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "max",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "ultra",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "ultra",
+          "fast": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "persistent",
+          "fast": false
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "pass": true,
+          "effort": "persistent",
+          "fast": true
+        },
+        {
+          "test": "daybreak indicator does not activate lasers",
+          "pass": true
+        },
+        {
+          "test": "native explicit fast attribute follows true and false",
+          "pass": true
+        },
+        {
+          "test": "single layer and pointer passes through portrait and lasers",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "pass": true
+        },
+        {
+          "test": "unknown effort hides decoration",
+          "pass": true
+        },
+        {
+          "test": "uninstall removes decoration, observer and API without changing host style",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "packaged pet renderer and preference restoration fixtures",
+      "passed": 13,
+      "results": [
+        {
+          "test": "two boolean settings default enabled/minimized-only and preserve explicit off values",
+          "pass": true
+        },
+        {
+          "test": "policy distinguishes minimized, normal/background, multiple windows, no windows, closed app and always-show mode",
+          "pass": true
+        },
+        {
+          "test": "offline preference restoration updates only the one native pet-open key, preserves unrelated SQLite/JSON values and supports previously absent settings",
+          "pass": true
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "real generated sheet decodes; all nine native states map correctly; animation respects host visibility without replacing native controls or adding duplicate pets",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "reduced motion stops frame timers and forced colors shows the native artwork",
+          "pass": true
+        },
+        {
+          "test": "native mascot replacement removes stale clones and mounts one working appearance",
+          "pass": true
+        },
+        {
+          "test": "uninstall restores exact native mascot markup/background and clears timer, style, host and API",
+          "pass": true
+        },
+        {
+          "test": "two labeled settings toggles preview/save independently through the existing settings queue",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "package integrity, source, privacy and library checks",
+      "passed": 7,
+      "results": [
+        {
+          "test": "all 84 payload files match their SHA-256 integrity records",
+          "pass": true
+        },
+        {
+          "test": "all bundled JavaScript modules pass syntax checks with the actual packaged Node binary",
+          "pass": true
+        },
+        {
+          "test": "every static local JavaScript dependency is included in the portable payload",
+          "pass": true
+        },
+        {
+          "test": "package excludes machine connections, profiles, native pet/account IDs, secrets, live state, logs and rollback snapshots",
+          "pass": true
+        },
+        {
+          "test": "person library resolves all six people and all thirty-six reasoning portraits using relative paths",
+          "pass": true
+        },
+        {
+          "test": "all six local pet atlases match their catalog hashes and nine-state/four-frame layouts",
+          "pass": true
+        },
+        {
+          "test": "existing normal-app helper files remain identical to their original source; packaging did not install over them",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "packaged artwork decode and frame checks",
+      "passed": 2,
+      "results": [
+        {
+          "test": "all thirty-six reasoning portraits decode with dimensions matching their runtime configs; generated portrait sets retain alpha",
+          "pass": true
+        },
+        {
+          "test": "all six pet atlases decode with 36 distinct, padded animation poses per person",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "packaged 28-icon mapping, decoding, toggles and native markup",
+      "passed": 14,
+      "results": [
+        {
+          "test": "new preference defaults on, keeps explicit false, and rejects nonboolean values",
+          "pass": true
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "all 56 native dark/light avatars map to 28 distinct themed SVGs; dimensions, source markup, status and unrelated artwork preserved",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "on/off immediately restores native avatars and reattaches one overlay",
+          "pass": true
+        },
+        {
+          "test": "newly mounted agent rows inherit the theme without observers or native DOM edits",
+          "pass": true
+        },
+        {
+          "test": "standalone uninstall removes stylesheet and API",
+          "pass": true
+        },
+        {
+          "test": "unknown themes or changed asset manifests leave native icons intact",
+          "pass": true
+        },
+        {
+          "test": "subagent icon setting works independently of UI accents",
+          "pass": true
+        },
+        {
+          "test": "labeled settings checkbox previews immediately, queues persistence, and acknowledges saved false",
+          "pass": true
+        },
+        {
+          "test": "integrated uninstall clears icon overlay and existing helper effects",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "packaged expanded-icon hover glow",
+      "passed": 21,
+      "results": [
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "kiisler"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "liang"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "helme"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "emil"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "varro"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "direct avatar hover uses selected accent without changing artwork, dimensions or markup; leave clears it",
+          "pass": true,
+          "person": "ligi"
+        },
+        {
+          "test": "native agent controls, keyboard focus, pointer-ignored avatars and stacked avatar groups receive a direct halo",
+          "pass": true
+        },
+        {
+          "test": "disabled/data-disabled/aria-disabled/inert controls and unrelated artwork keep native filters",
+          "pass": true
+        },
+        {
+          "test": "shared intensity variable updates 0/50/152/200% halos in place",
+          "pass": true
+        },
+        {
+          "test": "UI accents off restores an existing native filter while themed artwork remains",
+          "pass": true
+        },
+        {
+          "test": "subagent icon toggle removes and restores both artwork and direct halo",
+          "pass": true
+        },
+        {
+          "test": "newly mounted agent rows inherit hover styling automatically",
+          "pass": true
+        },
+        {
+          "test": "reduced motion removes transitions; forced colors shows native avatars and filters",
+          "pass": true
+        },
+        {
+          "test": "working status text and status SVG stay untouched",
+          "pass": true
+        },
+        {
+          "test": "uninstall clears owned styles, artwork and halo",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "totalPassed": 95,
+  "failures": 0,
+  "payloadFiles": 84,
+  "people": 6,
+  "portraitImages": 36,
+  "petAtlases": 6,
+  "petAnimationPoses": 216,
+  "subagentIconsPerPerson": 28,
+  "subagentEmblems": 168,
+  "subagentDarkLightRenderings": 336,
+  "nodeVersion": "24.22.3",
+  "officialNodeArchiveChecksumVerified": true,
+  "layoutCompatibilityCheckedAgainstInstalledCodex": "26.1201.5006.0",
+  "existingInstallationOverwritten": false,
+  "installerTestedInDisposableFolders": true,
+  "unicodeAndSpacesTested": true,
+  "nativePetPreferenceRestorationTestedInIsolatedSQLiteAndJSON": true,
+  "realWindowsShortcutApisTested": true,
+  "launcherProcessCreationMocked": true,
+  "renderersTestedInsideIsolatedFramesOfRealCodex": true,
+  "secondPhysicalDeviceTested": false,
+  "portableLauncherRealCodexRelaunchTested": false,
+  "notes": [
+    "Native appearance runtime/artwork was previously tested in the normal Codex app on the original device.",
+    "Portable setup and uninstall tests used disposable paths and a fixture app descriptor; they did not replace or restart the current normal installation.",
+    "A second physical device and future Codex versions have not been tested.",
+    "The final ZIP is verified separately after creation by comparing each extracted file to PACKAGE-MANIFEST.json."
+  ]
+}
