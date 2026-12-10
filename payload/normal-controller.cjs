@@ -4,6 +4,8 @@ const {execFileSync} = require('node:child_process');
 const {connect} = require('./cdp.cjs');
 const {createLibrary} = require('./portrait-library.cjs');
 const {createSettingsStore}=require('./portrait-settings-store.cjs');
+const {loadModelBackgroundAssets}=require('./model-background-assets.cjs');
+const modelBackgroundAssets=loadModelBackgroundAssets(__dirname);
 const {createPortraitPetController}=require('./portrait-pet-controller.cjs');
 const connectionFile = path.resolve(path.join(__dirname,'connection.json'));
 const config = JSON.parse(fs.readFileSync(connectionFile,'utf8'));
@@ -55,6 +57,7 @@ function injection(person,settings=settingsStore.read()) {
   if(sourceCache.has(cacheKey))return sourceCache.get(cacheKey);
   const visual=library.visual(person);
   visual.effects=settings;
+  visual.modelBackgroundAssets=modelBackgroundAssets;
   visual.subagentIconTargets=JSON.parse(fs.readFileSync(path.join(__dirname,'subagent-icon-targets.json'),'utf8'));
   visual.frames=visual.frames.map(imageData);
   let picker='';
@@ -63,7 +66,7 @@ function injection(person,settings=settingsStore.read()) {
     picker=fs.readFileSync(path.join(__dirname,'portrait-picker.js'),'utf8')+
       `\ninstallCodexPortraitPicker(${JSON.stringify({people:pickerCatalog,selectedPerson:person,settings})});`;
   }
-  const source='(()=>{if(window.top!==window)return;\n'+['portrait-settings.js','portrait-particles.js','portrait-ui-accents.js','subagent-icon-sets.js','portrait-subagent-icons.js','portrait.js'].map(f=>fs.readFileSync(path.join(__dirname,f),'utf8')).join('\n')+
+  const source='(()=>{if(window.top!==window)return;\n'+['portrait-settings.js','portrait-particles.js','portrait-ui-accents.js','subagent-icon-sets.js','portrait-subagent-icons.js','portrait-model-background.js','portrait.js'].map(f=>fs.readFileSync(path.join(__dirname,f),'utf8')).join('\n')+
     `\nconst run=()=>{installCodexPortrait(${JSON.stringify(visual)});${picker}};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run();})();`;
   if(sourceCache.size>=5)sourceCache.clear();sourceCache.set(cacheKey,source);return source;
 }

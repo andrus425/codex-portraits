@@ -1,6 +1,6 @@
 {
   "product": "CodexPortraitsPortable",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "platform": "win32-x64",
   "testedCodexVersion": "26.1201.5006.0",
   "node": {

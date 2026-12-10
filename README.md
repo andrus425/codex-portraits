@@ -11,7 +11,7 @@ The portraits and miniature characters are generated or stylized interpretations
 ## Install
 
 1. Use **Windows 10/11 x64** with the Codex desktop app installed. Open Codex and sign in once, then quit it completely.
-2. Download `Codex-Portraits-Windows-1.2.1.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
+2. Download `Codex-Portraits-Windows-1.3.0.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
 3. Run **`Setup.cmd`**. For automatic launch at Windows sign-in, use `Setup-with-startup.cmd` instead.
 4. Open Codex through the new **Codex with Portraits** shortcut. For taskbar launches, pin this launcher using the instructions in [START-HERE.txt](START-HERE.txt).
 5. Choose a person with the portrait picker and adjust effects in **Portrait Settings**.
@@ -22,6 +22,7 @@ The release includes Node.js; no separate Node, Python, npm install, API key or 
 
 ## Features
 
+- Optional model-themed Moon, Sun, Earth or brighter constellation backgrounds.
 - Six reasoning portraits per person: Low/Light, Medium, High, Extra High, Max and Ultra/Persistent.
 - Fast-mode laser eyes for the generated portrait sets.
 - Portrait opacity and size controls, idle fade, optional accent particles, and particle density/speed sliders.
@@ -50,6 +51,23 @@ The release includes Node.js; no separate Node, Python, npm install, API key or 
 
 Codex determines which models, reasoning levels, Fast options and native pet features are available to your account. The customization follows those settings; it does not unlock them. Two agents that share the same native avatar slot may still share an emblem.
 
+## Model backgrounds (v1.3.0)
+
+Enable **Portrait Settings → Model-themed background** to add celestial artwork matching the selected model family. This optional setting is **off by default**, saves across people/app launches, and leaves each person's accent and reasoning outfit independent of the model.
+
+| Model family | Background |
+| --- | --- |
+| Luna | Detailed Moon |
+| Sol | Textured Sun and soft corona |
+| Terra | Earth with clouds and atmospheric rim |
+| Astra | Brighter stars and constellation lines |
+
+Sun, Earth and Moon are pre-generated transparent PNGs bundled with the helper. No API key, runtime image generation or artwork download is needed. A soft face/torso mask and the existing edge fade preserve face visibility. Unknown model families keep the original artwork. Turn the option off to remove the celestial layer immediately; Reset appearance also turns it off.
+
+![Model background comparison at High reasoning](docs/Model-backgrounds-high.png)
+
+[View the Ultra reasoning comparison](docs/Model-backgrounds-ultra.png). Both previews use the original portraits in the leftmost column. Family detection reads only the native composer model-label marker, never chat message text.
+
 ## Startup recovery (v1.2.1)
 
 The launcher now activates an already-running window, verifies its local portrait connection, and gracefully restarts a background instance that started without portrait support. If an open window needs a restart, it asks first and defaults to No. There is no five-minute wait or forced Codex shutdown. Avoid enabling both the native Codex Windows-startup entry and the portrait startup shortcut.
@@ -58,6 +76,7 @@ For existing portable installations, disable portraits, save the two appearance 
 
 ## Disable or uninstall
 
+- **Portrait Settings → Model-themed background** turns celestial artwork off independently.
 - **Portrait Settings → Themed subagent icons** turns the icon artwork off independently.
 - **Desktop → Codex Portrait Controls → Disable portraits** removes the appearance layer and keeps it disabled on later launches through the launcher.
 - **Enable portraits** turns it back on.
@@ -81,13 +100,17 @@ To check the source tree with an existing Node installation:
 node .\tools\verify-source.cjs
 ```
 
+To run the model-background renderer fixture against a running Codex test profile with local debugging enabled, set `CODEX_PORTRAIT_TEST_PROFILE` to that profile and run `node .\tools\test-model-backgrounds.cjs`. It uses a temporary off-screen frame, leaves native selections alone, and writes reports/previews only under `.cache`.
+
 ## Compatibility and validation
 
-The v1.2.0 portable release was checked against **Codex 26.1201.5006.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
+This release was checked against **Codex 26.1201.5006.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
 
-The release contains records for **95 portable-package checks**, **64 expanded-icon/integration checks**, and separate archive extraction/integrity checks. Tests included isolated setup/uninstall folders, Unicode paths, shortcut ownership, pet-preference restoration and Chromium renderer fixtures. A second physical PC and future app versions have not been tested. The v1.2.1 startup fix adds 20 checks, including isolated recovery with the production app. See [VALIDATION.json](VALIDATION.json), [expanded-icon validation](docs/Expanded-icons-VALIDATION.json) and [release archive validation](docs/release-validation/ZIP-VALIDATION-1.2.0.json).
+The v1.3.0 release passed **82 current checks**, including **168 person/reasoning/model combinations**, fresh setup/uninstall fixtures, portrait/Fast regressions and startup regressions. Historical v1.2.0 and v1.2.1 records remain labeled and were not rerun in full. The release also includes a separate final ZIP integrity report. A second physical PC, other operating systems and a Windows sign-in reboot have not been tested. See [VALIDATION.json](VALIDATION.json) and [validation scope](docs/VALIDATION.txt).
 
 The launcher uses a local, loopback-only Electron debugging connection while the helper is enabled. Helpers are unsigned local binaries; source is included. No Codex account, login session, chats, raw reference photos or machine-specific rollback backups are distributed here.
+
+The v1.3.0 model-background checks are recorded in [VALIDATION.json](VALIDATION.json). Historical validation records are retained and labeled; tests against the current package are listed separately.
 
 ## Source layout
 
@@ -97,7 +120,7 @@ The launcher uses a local, loopback-only Electron debugging connection while the
 - `tools/`: source validation and portable-package build script.
 - `PACKAGE-FILES.json`: explicit release-file allowlist.
 
-The portable runtime is based on the tested v1.1.0 package with the expanded v1.2.0 icon library. Other customizations installed separately on the development machine are outside this release.
+The portable runtime includes the v1.2.0 icon library, v1.2.1 startup recovery, and v1.3.0 model backgrounds. Other customizations installed separately on the development machine are outside this release.
 
 ## Credits and licensing
 

@@ -2,7 +2,8 @@
 function normalizePortraitSettings(value={}) {
   if(!value||typeof value!=='object')value={};
   const number=(key,base,min,max)=>typeof value[key]==='number'&&Number.isFinite(value[key])?Math.round(Math.max(min,Math.min(max,value[key]))*100)/100:base;
-  return {idleFade:typeof value.idleFade==='boolean'?value.idleFade:true,
+  return {modelBackground:typeof value.modelBackground==='boolean'?value.modelBackground:false,
+    idleFade:typeof value.idleFade==='boolean'?value.idleFade:true,
     particles:typeof value.particles==='boolean'?value.particles:false,
     uiAccents:typeof value.uiAccents==='boolean'?value.uiAccents:true,
     subagentIcons:typeof value.subagentIcons==='boolean'?value.subagentIcons:true,

@@ -120,6 +120,21 @@
     "sha256": "45e5a8b70b5dd15b15653d2c385956ac0e987025190cc7931a963e088d4e95df"
   },
   {
+    "file": "assets/model-earth-realistic-v1.png",
+    "bytes": 2759474,
+    "sha256": "f0002f3e5b25a77d7a7fea1e9f5a1dae30f40a61aca7147c228cbf3d3734e400"
+  },
+  {
+    "file": "assets/model-moon-realistic-v1.png",
+    "bytes": 2193858,
+    "sha256": "779562adac77b30a46cbc37988cf1d66de1496a5f8cd9313cefbbb0854114fab"
+  },
+  {
+    "file": "assets/model-sun-realistic-v1.png",
+    "bytes": 2708217,
+    "sha256": "e0ace775bc96adb63b0a422a1d9e3eca7179b8f20330c266f4213425719d538e"
+  },
+  {
     "file": "assets/stage-00.webp",
     "bytes": 28200,
     "sha256": "fe7a10dc12bd2fbbe7862f25683c884961a6d47a644fa3d9da998475de3a461e"
@@ -225,9 +240,14 @@
     "sha256": "cd38e57016b5a0c0981cded2f774ec203dde2e889a6080eacba1e402a4058ed5"
   },
   {
+    "file": "model-background-assets.cjs",
+    "bytes": 702,
+    "sha256": "03f7308e3cad5f42574a6f6a1247ecd7809b5693de49ae5da2e0b918a915b638"
+  },
+  {
     "file": "normal-controller.cjs",
-    "bytes": 11520,
-    "sha256": "b101d058fbe0ac8d4d427d68b180edd7a5a25c8872f185b5e8cbb3757e97c77d"
+    "bytes": 11747,
+    "sha256": "42792745e136fa377b415f38f7093a70cd3c18061bc67e54b9dc59b17adc8232"
   },
   {
     "file": "people.json",
@@ -285,6 +305,11 @@
     "sha256": "02ff7187a27854b8bd97e7f169d0c97ea8eed2aad4c0b7ac3b14d988ce2278b4"
   },
   {
+    "file": "portrait-model-background.js",
+    "bytes": 5368,
+    "sha256": "11fd306164c1cc3322f2241fcda211b3825e4463c795ead4e81d0e816c7143af"
+  },
+  {
     "file": "portrait-particles.js",
     "bytes": 3990,
     "sha256": "0ab0f3c2daaa6549f4863c45632179568711af24d2e19adf6beda1c61c759431"
@@ -316,8 +341,8 @@
   },
   {
     "file": "portrait-picker.js",
-    "bytes": 15101,
-    "sha256": "043364664bd503b340504dd25fae8bd6875dbf0ef82a11536bde2ec8f46ae33d"
+    "bytes": 15465,
+    "sha256": "032e69c0bd46f33a7e2e67acea7e8cf0cc64b0bb986c857970305d271a00f990"
   },
   {
     "file": "portrait-settings-store.cjs",
@@ -326,8 +351,8 @@
   },
   {
     "file": "portrait-settings.js",
-    "bytes": 1110,
-    "sha256": "cb81af83f3ee6f98ca005e875689150d1d6c789943c02dbad0613aaaf2215fed"
+    "bytes": 1200,
+    "sha256": "d0bfd195dd1019838b6426c76962df75ca218ede9047e0e0a979f314bb21d829"
   },
   {
     "file": "portrait-subagent-icons.js",
@@ -341,8 +366,8 @@
   },
   {
     "file": "portrait.js",
-    "bytes": 12347,
-    "sha256": "fb4ba6acc3670319182a1d76241c25d05a4d579179f91248b70971c5e2cd8fde"
+    "bytes": 13389,
+    "sha256": "f48d8ebd0e67efa796095f379f74da3c646009352b341459019692fd18ef235d"
   },
   {
     "file": "Portrait.Startup.ps1",
@@ -361,8 +386,8 @@
   },
   {
     "file": "README.txt",
-    "bytes": 9559,
-    "sha256": "017e4f66a123c3502e48f0d0c22a2d175f2862f9b458b3b4e607fc2c2eba62c1"
+    "bytes": 10108,
+    "sha256": "69dcc9f33ae79f489dde48c0249424861818e2254cf282554149f133d8d6b8cf"
   },
   {
     "file": "runtime/NODE-LICENSE.txt",
@@ -416,8 +441,8 @@
   },
   {
     "file": "THIRD-PARTY-NOTICES.txt",
-    "bytes": 1870,
-    "sha256": "82878bafde635697a132d6188271f3b02c4edcb78022d121ef179e09353cafe6"
+    "bytes": 2415,
+    "sha256": "c37f3e83d2fb00e61083b64900b421a66aa8cce283970998ca2573f450d43efc"
   },
   {
     "file": "Uninstall.ps1",

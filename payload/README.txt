@@ -1,5 +1,5 @@
 CODEX PORTRAITS - WINDOWS PORTABLE SETUP
-Version 1.2.1 - 10 December 2026
+Version 1.3.0 - 10 December 2026
 
 QUICK SETUP
 
@@ -158,3 +158,13 @@ See THIRD-PARTY-NOTICES.txt and payload\runtime\NODE-LICENSE.txt.
 The native Windows integration and pictures were tested on the original PC.
 The installer/uninstaller are tested in isolated fixture folders. A second
 physical device has not been tested; see VALIDATION.json for exact coverage.
+
+MODEL BACKGROUNDS (v1.3.0)
+
+Enable Portrait Settings > Model-themed background (off by default).
+Luna: realistic Moon; Sol: realistic Sun; Terra: Earth; Astra: brighter stars.
+All celestial artwork is bundled locally and needs no API key or downloads.
+The setting saves across people and launches. Unknown families keep the
+original art. Off removes the extra layer; Reset appearance turns it off.
+Native model, reasoning and Fast choices are not changed. The standard Disable
+and Uninstall controls remove the integration on any supported device.

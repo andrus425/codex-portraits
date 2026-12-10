@@ -30,3 +30,12 @@ and source notes are included in docs. These are generated/stylized artworks.
 The portrait helpers were written for this local customization, with source
 included. Codex and its icon belong to OpenAI; Codex itself is not included.
 No endorsement by the depicted people, parties, institutions or OpenAI is implied.
+
+Celestial model backgrounds (v1.3.0):
+The Moon, Sun and Earth PNGs were generated with the built-in OpenAI imagegen
+tool on 10 December 2026 from text prompts, with transparent backgrounds.
+These are generated visual interpretations, not photographs or scientific
+reference datasets. No external reference image or astronomy agency credit is
+claimed. Original generated pixels/alpha are preserved. Full prompts:
+docs/prompts/celestial-backgrounds.json. Asset hashes:
+docs/provenance/CELESTIAL-ASSETS.json. Astra stars are code-drawn local SVG.

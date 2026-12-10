@@ -4,6 +4,9 @@ const files=read('PACKAGE-FILES.json');
 for(const name of files){assert(!path.isAbsolute(name)&&!name.split(/[\\/]/).includes('..'),'Invalid package path');if(name!=='payload/runtime/node.exe')assert(fs.statSync(path.join(root,name)).isFile(),'Missing '+name)}
 const {createLibrary}=require(path.join(root,'payload/portrait-library.cjs'));
 const {codexPortraitSubagentSet}=require(path.join(root,'payload/subagent-icon-sets.js'));
+const {loadModelBackgroundAssets}=require(path.join(root,'payload/model-background-assets.cjs'));
+const {normalizePortraitSettings}=require(path.join(root,'payload/portrait-settings.js'));
+const assets=loadModelBackgroundAssets(path.join(root,'payload'));assert.deepEqual(Object.keys(assets).sort(),['luna','sol','terra']);assert(Object.values(assets).every(a=>a.src.startsWith('data:image/png;base64,')&&a.diameter>0&&a.diameter<=1));assert.equal(normalizePortraitSettings().modelBackground,false);assert.equal(read('DEFAULTS.json').effects.modelBackground,false);
 const library=createLibrary(path.join(root,'payload'),path.join(root,'.cache/nonexistent-verification-state'));
 assert.equal(library.people.size,6);
 for(const person of library.people.values()){
@@ -18,4 +21,4 @@ for(const file of walk(path.join(root,'payload')).filter(f=>/\.(js|cjs)$/.test(f
  for(const match of fs.readFileSync(file,'utf8').matchAll(/require\(['"](\.[^'"]+)['"]\)/g))assert(fs.existsSync(path.resolve(path.dirname(file),match[1])),'Missing dependency '+match[1]);
 }
 for(const file of ['payload/connection.json','payload/installation.json','payload/state','state','profile'])assert(!fs.existsSync(path.join(root,file)),'Machine-specific data must not be published: '+file);
-console.log('Source verified: complete release allowlist, 6 people, 36 portraits, 168 emblems, JavaScript syntax/dependencies, and no per-device state.');
+console.log('Source verified: complete release allowlist, 6 people, 36 portraits, 168 emblems, 3 celestial PNGs and default-off setting, JavaScript syntax/dependencies, and no per-device state.');

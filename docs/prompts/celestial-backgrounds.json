@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompts": [
+    {
+      "family": "luna",
+      "prompt": "Use case: scientific-educational. Asset type: photorealistic astronomical cutout for a desktop portrait background. Primary request: a single highly realistic Moon, whole lunar disk seen from space, with authentic irregular crater fields, grey basalt maria and highland ray systems, not circles drawn on a smooth ball. Natural near-full waxing gibbous illumination: lit from upper left, modest soft shadow at far right, most of the right hemisphere still visible and detailed. Crisp telescopic photographic detail, restrained neutral silver-grey colour, no blue planet glow. Composition: square image; the Moon is centered exactly and its solid disk diameter is about 78 percent of image width, with equal empty margins on all sides. Genuine transparent alpha background outside the lunar disk, only an extremely faint edge glow. No people, no landscape, no stars, no text, no labels, no border, no watermark. Intended to be scaled down to about 240px behind a person's head; clear natural surface detail at small size. Produce a final polished astronomy photograph style asset, not a diagram, illustration or icon."
+    },
+    {
+      "family": "sol",
+      "prompt": "Use case: scientific-educational. Asset type: photorealistic astronomical cutout for a desktop portrait background. Primary request: a single realistic Sun seen as a whole circular solar disk from space, with fine turbulent granulation, subtle darker sunspots, irregular luminous plasma texture and a few small natural limb prominences, a softly fading restrained corona. High-end solar telescope photographic appearance in natural warm golden-amber light, cream-yellow highlights and orange-gold surface detail; no enormous fantasy flames or flat blurred center. Composition: square image; solar disk centered exactly with its solid disk diameter about 78 percent of image width, equal empty margins on all sides; small corona fits inside the remaining margins. Genuine transparent alpha background outside the Sun and feathered solar corona. No black rectangular background. No people, other planets, scenery, stars, text, labels, frame or watermark. Intended to be scaled to about 240px behind a person's head, readable texture without a blown-out white disk; final polished astronomy photograph style, not an illustration or vector icon."
+    },
+    {
+      "family": "terra",
+      "prompt": "Use case: scientific-educational. Asset type: photorealistic astronomical cutout for a desktop portrait background. Primary request: a single highly realistic whole Earth seen from space, an Atlantic-facing Blue Marble view with recognizable Europe and Africa on the right and South America on the left, blue oceans, natural green and tan land, detailed thin white cloud swirls, a delicate blue atmospheric rim. Natural sunlight from upper left; globe predominantly daylight, only modest gradual shading toward lower right so Africa and Europe remain visible. Realistic geography and planet proportions, satellite photographic appearance, no toy globe. Composition: square image; the whole globe is centered exactly, solid disk diameter about 78 percent of image width, equal empty margins on all sides. Genuine transparent alpha background outside the planet and thin atmospheric rim. No landscape, horizon foreground, other planets, people, stars, text, labels, border, watermark or floating map graphics. Intended to be scaled down to about 240px behind a person's head; high quality natural clouds, ocean and coast texture remain readable at that size. Final polished space photograph style, not a diagram, painted illustration or icon."
+    }
+  ]
+}

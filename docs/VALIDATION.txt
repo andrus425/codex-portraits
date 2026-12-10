@@ -1,25 +1,25 @@
-PORTABLE PACKAGE VALIDATION
+PORTABLE PACKAGE VALIDATION - v1.3.0
 
-95 checks passed, 0 failures.
+82 current source/staged-package checks passed, 0 failures.
 
-Test groups:
-- isolated setup and uninstall: 13
-- launcher contracts (process creation mocked): 4
-- packaged portrait renderer in an isolated frame: 21
-- packaged pet renderer and preference restoration fixtures: 13
-- package integrity, source, privacy and library checks: 7
-- packaged artwork decode and frame checks: 2
-- packaged 28-icon mapping, decoding, toggles and native markup: 14
-- packaged expanded-icon hover glow: 21
+16 model-background fixture checks cover 168 person/reasoning/model
+combinations and all three generated PNGs decoding in the renderer.
+9 startup regression fixtures passed.
+13 fresh isolated setup/uninstall checks passed, including celestial file
+installation, manifest hashes and the default-off model-background setting.
+21 Kiisler and 22 Emil portrait reasoning/Fast/masking/cleanup checks passed.
+1 portable controller test compiled the actual reload hook and verified all
+three generated PNGs are embedded exactly.
 
-36 portrait images and 216 distinct pet animation poses decoded from the actual
-package. Official Node 24.22.3 Windows x64 archive checksum verified.
+Normal signed-in Codex remained open. Fixture setup used disposable paths and
+mocked app detection, with real filesystem, Windows shortcut APIs and isolated
+SQLite/JSON pet preference restoration. Rendering used isolated frames. The
+original-device live feature tests are labeled separately in docs.
 
-Setup/removal used fresh disposable folders, spaces and Unicode paths. Real
-Windows shortcut APIs and isolated SQLite/JSON pet preference restoration were
-tested. Launcher process creation was mocked. Rendering used isolated frames
-in the original device's real Codex app. Existing installed files were checked
-to remain unchanged. The portable launcher did not restart that installation.
+The full historical v1.2.0 (95 checks) and v1.2.1 (20 checks) reports remain
+available under docs/release-validation, and were not rerun in full.
+The final ZIP is extracted and checked for safe paths, CRC and every hash; its
+separate validation JSON and checksum are attached to the GitHub release.
 
-No second physical PC was available. No claim is made that future Codex UI
-versions or other operating systems are supported. See VALIDATION.json.
+Tested app layout: Codex 26.1201.5006.0 on Windows x64. No second physical
+device, other operating system or Windows sign-in reboot test was performed.

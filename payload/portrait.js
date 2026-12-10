@@ -6,7 +6,7 @@ function installCodexPortrait(config) {
   const frames = config.frames;
   const accent = /^#[0-9a-f]{6}$/i.test(config.accentColor ?? '') ? config.accentColor : '#FF6100';
   const whiteAccent=accent.toUpperCase()==='#FFFFFF';
-  const normalize=typeof normalizePortraitSettings==='function'?normalizePortraitSettings:v=>({idleFade:true,particles:false,uiAccents:true,subagentIcons:true,portraitPet:true,petMinimizedOnly:true,glowIntensity:1,particleDensity:1,particleSpeed:1,opacity:config.opacity??.46,scale:1,...v});
+  const normalize=typeof normalizePortraitSettings==='function'?normalizePortraitSettings:v=>({modelBackground:false,idleFade:true,particles:false,uiAccents:true,subagentIcons:true,portraitPet:true,petMinimizedOnly:true,glowIntensity:1,particleDensity:1,particleSpeed:1,opacity:config.opacity??.46,scale:1,...v});
   let settings=normalize(config.effects??{opacity:config.opacity??.46});
   const uiAccents=typeof installCodexPortraitUIAccents==='function'?installCodexPortraitUIAccents({accentColor:accent,enabled:settings.uiAccents,glowIntensity:settings.glowIntensity}):null;
   const subagentIcons=typeof installCodexPortraitSubagentIcons==='function'?installCodexPortraitSubagentIcons({personId:config.personId,targets:config.subagentIconTargets,enabled:settings.subagentIcons}):null;
@@ -18,7 +18,7 @@ function installCodexPortrait(config) {
   let current = null, host = null, layer = null, image = null;
   let laser = null, visualFrame = null;
   let visual = null, geometryObserver = null;
-  let particles=null;
+  let particles=null,modelBackdrop=null;
   let installed = true, queued = false;
   const decoded = new Map();
   for (const [index, src] of frames.entries()) {
@@ -26,7 +26,7 @@ function installCodexPortrait(config) {
     decoded.set(index, img);
   }
   function detach() {
-    particles?.dispose();particles=null;
+    particles?.dispose();particles=null;modelBackdrop?.dispose();modelBackdrop=null;
     geometryObserver?.disconnect(); geometryObserver = null; visual = null;
     layer?.remove(); layer = null; image = null; laser = null; host = null; visualFrame = null;
   }
@@ -159,6 +159,14 @@ function installCodexPortrait(config) {
     layout(frame);
     if (image.getAttribute('src') !== frames[frame]) image.src = frames[frame];
     if (visualFrame !== frame) { drawLasers(frame); visualFrame = frame; }
+    const modelLabel=selector.querySelector('[data-model-selection-label]')?.getAttribute('data-model-selection-label')??null;
+    const modelFamily=typeof portraitModelFamily==='function'?portraitModelFamily(modelLabel):null;
+    if(settings.modelBackground&&modelFamily&&typeof createPortraitModelBackdrop==='function'){
+      modelBackdrop??=createPortraitModelBackdrop(visual,config.modelBackgroundAssets);
+      // Keep beams above the celestial artwork; the portrait face is masked out.
+      if(laser.nextSibling)visual.append(laser);
+      modelBackdrop.set(modelFamily,{size:config.frameSizes?.[frame],eyes:config.eyes?.[frame]},innerWidth<=750?Math.min(opacity,.34):opacity);
+    }else{modelBackdrop?.dispose();modelBackdrop=null;}
     const speed=fastMode(selector);
     const laserVisible=speed.enabled && !!laser.querySelector('ellipse');
     laser.style.display=laserVisible ? '' : 'none';
@@ -166,18 +174,18 @@ function installCodexPortrait(config) {
     layer.dataset.frame = String(frame);
     current = {effort, frame, visible: true, fastMode:speed.enabled, fastModeSource:speed.source,
       laserVisible, theme:config.theme ?? 'original', personId:config.personId??null,
-      personName:config.personName??null, accentColor:accent, reason: 'native-composer',running:applyEffects(selector,frame)};
+      personName:config.personName??null, accentColor:accent, modelLabel,modelFamily,modelBackground:modelBackdrop?.status()??{family:null,visible:false,nodeCount:0}, reason: 'native-composer',running:applyEffects(selector,frame)};
   }
   const observer = new MutationObserver(() => {
     if (!queued && installed) { queued = true; queueMicrotask(refresh); }
   });
   observer.observe(document.documentElement, {
     subtree: true, childList: true, attributes: true,
-    attributeFilter: ['data-selected-reasoning-effort','data-fast-mode-enabled','data-daybreak-indicator','d','aria-label','disabled'],
+    attributeFilter: ['data-selected-reasoning-effort','data-model-selection-label','data-fast-mode-enabled','data-daybreak-indicator','d','aria-label','disabled'],
   });
   const api = {
     version: '0.4.0',
-    status() { return {...current, installed, opacity, imageLoaded: !!(image?.complete && image.naturalWidth),
+    status() { return {...current, installed, opacity,modelBackground:modelBackdrop?.status()??{family:null,visible:false,nodeCount:0}, imageLoaded: !!(image?.complete && image.naturalWidth),
       settings:{...settings},uiAccents:uiAccents?.status()??null,subagentIcons:subagentIcons?.status()??null,activity:visual?.dataset.activity??null,visualOpacity:visual?.style.opacity??null,
       particles:particles?.status()??{enabled:false,running:false,frameCount:0,color:accent,canvasCount:0},
       layerCount: document.querySelectorAll('#codex-reasoning-portrait-layer').length}; },

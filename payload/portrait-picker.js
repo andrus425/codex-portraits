@@ -7,7 +7,7 @@ function installCodexPortraitPicker(config){
  if(!known.has(config.selectedPerson))throw Error('Unknown selected portrait');
  let installed=true,host=null,anchor=null,open=false,pending=null,sequence=0,queued=false;
  let toggle=null,panel=null,status=null,retryTimer=null,settingsToggle=null,settingsPanel=null,settingsOpen=false;
- const normalize=typeof normalizePortraitSettings==='function'?normalizePortraitSettings:v=>({idleFade:true,particles:false,uiAccents:true,subagentIcons:true,portraitPet:true,petMinimizedOnly:true,glowIntensity:1,particleDensity:1,particleSpeed:1,opacity:.46,scale:1,...v});
+ const normalize=typeof normalizePortraitSettings==='function'?normalizePortraitSettings:v=>({modelBackground:false,idleFade:true,particles:false,uiAccents:true,subagentIcons:true,portraitPet:true,petMinimizedOnly:true,glowIntensity:1,particleDensity:1,particleSpeed:1,opacity:.46,scale:1,...v});
  let settings=normalize(config.settings),pendingSettings=null;
  const controls=new Map();
  const selected=config.selectedPerson;
@@ -86,12 +86,13 @@ function installCodexPortraitPicker(config){
   settingsPanel=document.createElement('section');settingsPanel.className='panel settings-panel';settingsPanel.hidden=true;settingsPanel.setAttribute('role','dialog');settingsPanel.setAttribute('aria-label','Portrait settings');
   const settingsHeader=document.createElement('div');settingsHeader.className='header';const settingsTitle=document.createElement('h2');settingsTitle.className='title';settingsTitle.textContent='Portrait settings';
   const settingsClose=document.createElement('button');settingsClose.type='button';settingsClose.className='close';settingsClose.textContent='×';settingsClose.setAttribute('aria-label','Close portrait settings');settingsClose.addEventListener('click',()=>{setSettingsOpen(false);settingsToggle.focus();});settingsHeader.append(settingsTitle,settingsClose);settingsPanel.append(settingsHeader);
-  for(const [key,text]of [['idleFade','Fade when idle'],['particles','Accent particles'],['uiAccents','Match app UI accents'],['subagentIcons','Themed subagent icons'],['portraitPet','Portrait-linked pet'],['petMinimizedOnly','Only show pet when minimized']]){
+  for(const [key,text]of [['modelBackground','Model-themed background'],['idleFade','Fade when idle'],['particles','Accent particles'],['uiAccents','Match app UI accents'],['subagentIcons','Themed subagent icons'],['portraitPet','Portrait-linked pet'],['petMinimizedOnly','Only show pet when minimized']]){
    const label=document.createElement('label');label.className='setting';label.append(document.createTextNode(text));const input=document.createElement('input');input.type='checkbox';input.dataset.setting=key;input.addEventListener('change',()=>requestSettings({...settings,[key]:input.checked}));label.append(input);settingsPanel.append(label);controls.set(key,input);
   }
   for(const [key,text,min,max]of [['particleDensity','Particle density',0,200],['particleSpeed','Particle speed',0,300],['glowIntensity','Hover glow intensity',0,200],['opacity','Portrait opacity',10,65],['scale','Portrait size',75,120]]){
    const label=document.createElement('label');label.className='setting slider-setting';label.append(document.createTextNode(text));const row=document.createElement('span');row.className='range';const input=document.createElement('input');input.type='range';input.min=String(min);input.max=String(max);input.step='1';input.dataset.setting=key;input.setAttribute('aria-label',text);input.addEventListener('input',()=>requestSettings({...settings,[key]:Number(input.value)/100}));const output=document.createElement('output');row.append(input,output);label.append(row);settingsPanel.append(label);controls.set(key,input);
   }
+  const modelNote=document.createElement('p');modelNote.className='note';modelNote.textContent='Model backgrounds: Luna · Moon, Sol · Sun, Terra · Earth, Astra · stars. Your person, accent and reasoning look stay the same. Off restores the original artwork.';settingsPanel.append(modelNote);
   const petNote=document.createElement('p');petNote.className='note';petNote.textContent='Portrait pets follow your person. Off restores your usual pet. Minimized-only waits until all main Codex windows are minimized.';settingsPanel.append(petNote);
   const note=document.createElement('p');note.className='note';note.textContent='Shared by all people. 100% keeps the original effects. Particle density 0% hides particles; speed 0% pauses them. Enable Accent particles to see them. Reduced motion pauses particles.';
   const reset=document.createElement('button');reset.type='button';reset.className='reset';reset.textContent='Reset appearance';reset.addEventListener('click',()=>requestSettings(normalize()));

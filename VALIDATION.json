@@ -1,10 +1,92 @@
 {
   "product": "CodexPortraitsPortable",
-  "version": "1.2.1",
-  "completedUtc": "2026-12-10T09:14:23.406Z",
+  "version": "1.3.0",
+  "completedUtc": "2026-12-10T10:03:40.827Z",
   "groups": [
     {
-      "label": "STARTUP-FIX-VALIDATION.json",
+      "label": "model-background renderer",
+      "passed": 16,
+      "results": [
+        {
+          "test": "Family matching handles model generations and suffixes; unknown, ambiguous and substring-only names fail closed",
+          "pass": true
+        },
+        {
+          "test": "Option is off by default, typed, backwards compatible and persists with existing settings",
+          "pass": true
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "kiisler",
+          "combinations": 28
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "liang",
+          "combinations": 28
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "helme",
+          "combinations": 28
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "emil",
+          "combinations": 28
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "varro",
+          "combinations": 28
+        },
+        {
+          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "pass": true,
+          "person": "ligi",
+          "combinations": 28
+        },
+        {
+          "test": "Unsupported family leaves original portrait with no backdrop node",
+          "pass": true
+        },
+        {
+          "test": "Off disposes the celestial layer immediately",
+          "pass": true
+        },
+        {
+          "test": "Settings toggle previews immediately and queues normal persistence",
+          "pass": true
+        },
+        {
+          "test": "Reset appearance restores original background",
+          "pass": true
+        },
+        {
+          "test": "Uninstall removes backdrop with all helper DOM",
+          "pass": true
+        },
+        {
+          "test": "All three original transparent imagegen assets decode successfully inside the renderer",
+          "pass": true
+        },
+        {
+          "test": "Rendered real Kiisler, Varro and opaque Liang comparison artwork in an isolated frame",
+          "pass": true
+        },
+        {
+          "test": "Native selected model, reasoning and person unchanged by tests and previews",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "startup regression",
       "passed": 9,
       "results": [
         {
@@ -46,76 +128,403 @@
       ]
     },
     {
-      "label": "STARTUP-NATIVE-VALIDATION.json",
-      "passed": 3,
+      "label": "isolated setup and uninstall",
+      "passed": 13,
       "results": [
         {
-          "pass": true,
-          "test": "PID/start-time mismatch is rejected without closing the fixture"
+          "test": "CheckOnly validates without installing or writing state",
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Windows Restart Manager zero-force request closes the disposable GUI process normally"
+          "test": "Fresh isolated install detects per-device paths, supports spaces/Unicode, creates selected person and clean state",
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Existing normal Codex process remains running during targeted shutdown"
+          "test": "Every installed payload file matches the SHA-256 manifest; all celestial assets installed, model backgrounds off by default",
+          "pass": true
+        },
+        {
+          "test": "Repeat setup refuses to overwrite an existing installation",
+          "pass": true
+        },
+        {
+          "test": "Setup and full uninstall refuse an active Codex process without closing it",
+          "pass": true
+        },
+        {
+          "test": "Manifest paths cannot escape the installation root",
+          "pass": true
+        },
+        {
+          "test": "Symbolic-link/junction traversal is refused and outside files stay untouched",
+          "pass": true
+        },
+        {
+          "test": "A transient Windows file lock is retried successfully before removal",
+          "pass": true
+        },
+        {
+          "test": "Tampered payload is rejected before installation",
+          "pass": true
+        },
+        {
+          "test": "Actual Windows shortcuts are created with launcher arguments and existing shortcuts are protected",
+          "pass": true
+        },
+        {
+          "test": "Real uninstall restores isolated native SQLite/JSON pet preference, deletes owned files/links and preserves user files, retargeted links and profile/home",
+          "pass": true
+        },
+        {
+          "test": "Clean uninstall removes the complete tracked installation without recursive deletion",
+          "pass": true
+        },
+        {
+          "test": "KeepFiles removes integration while retaining a disabled runtime and preferences",
+          "pass": true
         }
       ]
     },
     {
-      "label": "STARTUP-REAL-CODEX-VALIDATION.json",
-      "passed": 4,
+      "label": "portrait reasoning/Fast regression (Kiisler)",
+      "passed": 21,
       "results": [
         {
-          "pass": true,
-          "test": "Installed production Codex launches in an isolated unauthenticated profile without a debug connection"
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": false,
+          "frame": 0,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "A normal zero-force shutdown works on the isolated production app"
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": true,
+          "frame": 0,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "New launcher opens debug-enabled Codex and verifies its actual local port owner"
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": false,
+          "frame": 1,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Hidden helper starts and the normal signed-in Codex process remains running"
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": true,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": false,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": true,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": false,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": true,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": false,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": true,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": false,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": false,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "daybreak indicator does not activate lasers",
+          "pass": true
+        },
+        {
+          "test": "native explicit fast attribute follows true and false",
+          "pass": true
+        },
+        {
+          "test": "single layer and pointer passes through portrait and lasers",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            430,
+            660
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            1000,
+            750
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "unknown effort hides decoration",
+          "pass": true
+        },
+        {
+          "test": "uninstall removes decoration, observer and API without changing host style",
+          "pass": true
         }
       ]
     },
     {
-      "label": "STARTUP-LIVE-VALIDATION.json",
-      "passed": 4,
+      "label": "portrait reasoning/Fast regression (Emil)",
+      "passed": 22,
       "results": [
         {
-          "pass": true,
-          "test": "Normal-app warm activation keeps the existing app and healthy controller PIDs"
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": false,
+          "frame": 0,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Selected person and exact appearance settings remain unchanged"
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": true,
+          "frame": 0,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Duplicate native startup disabled while existing portrait taskbar/sign-in launcher is retained"
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": false,
+          "frame": 1,
+          "pass": true
         },
         {
-          "pass": true,
-          "test": "Rollback restored previous Enable and Dispatch scripts byte for byte, then the fix was reinstalled"
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": true,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": false,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": true,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": false,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": true,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": false,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": true,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": false,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": false,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "white accent uses pure white laser glow, cores and beam stops",
+          "pass": true
+        },
+        {
+          "test": "daybreak indicator does not activate lasers",
+          "pass": true
+        },
+        {
+          "test": "native explicit fast attribute follows true and false",
+          "pass": true
+        },
+        {
+          "test": "single layer and pointer passes through portrait and lasers",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            430,
+            660
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            1000,
+            750
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "unknown effort hides decoration",
+          "pass": true
+        },
+        {
+          "test": "uninstall removes decoration, observer and API without changing host style",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "portable controller injection",
+      "passed": 1,
+      "results": [
+        {
+          "test": "Portable controller assembles a valid reload hook containing all three exact generated PNGs, model detector, toggle and portrait runtime without unrelated custom integrations",
+          "pass": true
         }
       ]
     }
   ],
-  "totalPassed": 20,
+  "totalPassed": 82,
   "failures": 0,
-  "baseReleaseValidation": "docs/release-validation/VALIDATION-1.2.0.json",
-  "baseReleaseChecks": 95,
-  "baseReleaseChecksRerun": false,
-  "isolatedProductionAppRecoveryTested": true,
-  "automaticBackgroundRecoveryTested": true,
+  "modelReasoningPersonCombinations": 168,
+  "generatedTransparentPngs": 3,
   "normalAppClosed": false,
+  "physicalSecondDeviceTested": false,
   "windowsSignInRebootTested": false,
-  "forceClosingCodex": false
+  "nativeModelsChangedByRendererTests": false,
+  "modelBackgroundDefault": false,
+  "historicalValidation": [
+    {
+      "version": "1.2.0",
+      "path": "docs/release-validation/VALIDATION-1.2.0.json",
+      "notRerunInFull": true
+    },
+    {
+      "version": "1.2.1",
+      "path": "docs/release-validation/VALIDATION-1.2.1.json",
+      "notRerunInFull": true
+    }
+  ],
+  "developmentLiveValidation": "docs/Model-backgrounds-development-VALIDATION.json",
+  "archiveIntegrityValidation": "Attached to release after final ZIP build"
 }

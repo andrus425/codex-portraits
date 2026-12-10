@@ -1,0 +1,24 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "family": "luna",
+      "file": "assets/model-moon-realistic-v1.png",
+      "bytes": 2193858,
+      "sha256": "779562adac77b30a46cbc37988cf1d66de1496a5f8cd9313cefbbb0854114fab"
+    },
+    {
+      "family": "sol",
+      "file": "assets/model-sun-realistic-v1.png",
+      "bytes": 2708217,
+      "sha256": "e0ace775bc96adb63b0a422a1d9e3eca7179b8f20330c266f4213425719d538e"
+    },
+    {
+      "family": "terra",
+      "file": "assets/model-earth-realistic-v1.png",
+      "bytes": 2759474,
+      "sha256": "f0002f3e5b25a77d7a7fea1e9f5a1dae30f40a61aca7147c228cbf3d3734e400"
+    }
+  ]
+}

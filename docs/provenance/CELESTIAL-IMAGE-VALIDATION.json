@@ -1,0 +1,74 @@
+[
+  {
+    "file": "model-moon-realistic-v1.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "alphaBBox": [
+      0,
+      91,
+      1200,
+      1176
+    ],
+    "solidBBox": [
+      96,
+      102,
+      1147,
+      1166
+    ]
+  },
+  {
+    "file": "model-sun-realistic-v1.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "alphaBBox": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "solidBBox": [
+      114,
+      129,
+      1121,
+      1123
+    ]
+  },
+  {
+    "file": "model-earth-realistic-v1.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "alphaBBox": [
+      0,
+      9,
+      1224,
+      1254
+    ],
+    "solidBBox": [
+      57,
+      79,
+      1179,
+      1201
+    ]
+  }
+]

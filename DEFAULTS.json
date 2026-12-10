@@ -1,6 +1,7 @@
 {
   "person": "kiisler",
   "effects": {
+    "modelBackground": false,
     "idleFade": false,
     "particles": true,
     "uiAccents": true,
