@@ -11,7 +11,7 @@ The portraits and miniature characters are generated or stylized interpretations
 ## Install
 
 1. Use **Windows 10/11 x64** with the Codex desktop app installed. Open Codex and sign in once, then quit it completely.
-2. Download `Codex-Portraits-Windows-1.2.0.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
+2. Download `Codex-Portraits-Windows-1.2.1.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
 3. Run **`Setup.cmd`**. For automatic launch at Windows sign-in, use `Setup-with-startup.cmd` instead.
 4. Open Codex through the new **Codex with Portraits** shortcut. For taskbar launches, pin this launcher using the instructions in [START-HERE.txt](START-HERE.txt).
 5. Choose a person with the portrait picker and adjust effects in **Portrait Settings**.
@@ -50,6 +50,12 @@ The release includes Node.js; no separate Node, Python, npm install, API key or 
 
 Codex determines which models, reasoning levels, Fast options and native pet features are available to your account. The customization follows those settings; it does not unlock them. Two agents that share the same native avatar slot may still share an emblem.
 
+## Startup recovery (v1.2.1)
+
+The launcher now activates an already-running window, verifies its local portrait connection, and gracefully restarts a background instance that started without portrait support. If an open window needs a restart, it asks first and defaults to No. There is no five-minute wait or forced Codex shutdown. Avoid enabling both the native Codex Windows-startup entry and the portrait startup shortcut.
+
+For existing portable installations, disable portraits, save the two appearance preference files as described in START-HERE.txt, fully quit Codex, uninstall the previous portable version and install the new release. The original development PC has been updated separately.
+
 ## Disable or uninstall
 
 - **Portrait Settings → Themed subagent icons** turns the icon artwork off independently.
@@ -79,7 +85,7 @@ node .\tools\verify-source.cjs
 
 The v1.2.0 portable release was checked against **Codex 26.1201.5006.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
 
-The release contains records for **95 portable-package checks**, **64 expanded-icon/integration checks**, and separate archive extraction/integrity checks. Tests included isolated setup/uninstall folders, Unicode paths, shortcut ownership, pet-preference restoration and Chromium renderer fixtures. A second physical PC and future app versions have not been tested. See [VALIDATION.json](VALIDATION.json), [expanded-icon validation](docs/Expanded-icons-VALIDATION.json) and [release archive validation](docs/release-validation/ZIP-VALIDATION-1.2.0.json).
+The release contains records for **95 portable-package checks**, **64 expanded-icon/integration checks**, and separate archive extraction/integrity checks. Tests included isolated setup/uninstall folders, Unicode paths, shortcut ownership, pet-preference restoration and Chromium renderer fixtures. A second physical PC and future app versions have not been tested. The v1.2.1 startup fix adds 20 checks, including isolated recovery with the production app. See [VALIDATION.json](VALIDATION.json), [expanded-icon validation](docs/Expanded-icons-VALIDATION.json) and [release archive validation](docs/release-validation/ZIP-VALIDATION-1.2.0.json).
 
 The launcher uses a local, loopback-only Electron debugging connection while the helper is enabled. Helpers are unsigned local binaries; source is included. No Codex account, login session, chats, raw reference photos or machine-specific rollback backups are distributed here.
 

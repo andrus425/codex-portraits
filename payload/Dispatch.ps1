@@ -13,8 +13,9 @@ try {
     $taskMutex=New-Object Threading.Mutex($false,('Local\CodexPortraitLauncher-'+$taskKey))
     $taskHeld=$false
     try {
-        try{$taskHeld=$taskMutex.WaitOne(30000)}catch [Threading.AbandonedMutexException]{$taskHeld=$true}
-        if(!$taskHeld){throw 'Another portrait launcher action is still running.'}
+        $taskWait=if($Action -eq 'launch'){0}else{30000}
+        try{$taskHeld=$taskMutex.WaitOne($taskWait)}catch [Threading.AbandonedMutexException]{$taskHeld=$true}
+        if(!$taskHeld){if($Action -eq 'launch'){return};throw 'Another portrait launcher action is still running.'}
         $taskPreference=Join-Path $taskState 'preferences.json'
         $taskAutomatic=[bool](Read-PortraitJson $taskPreference).automatic
         if($Action -eq 'enable'){$taskAutomatic=$true}
@@ -27,7 +28,7 @@ try {
         $taskConnection.installedExe=$taskApp.installedExe;$taskConnection.appAlias=$taskApp.appAlias
         Write-PortraitJson (Join-Path $taskRoot 'connection.json') $taskConnection
         if($taskAutomatic){& (Join-Path $taskRoot 'Enable-Normal.ps1')}
-        else{Start-Process -FilePath $taskConnection.appAlias -ArgumentList ('"--user-data-dir='+$taskConnection.profile+'"') -WindowStyle Hidden}
+        else{Start-Process -FilePath $taskConnection.appAlias -ArgumentList ('"--user-data-dir='+$taskConnection.profile+'"') -WindowStyle Normal}
     } finally {if($taskHeld){$taskMutex.ReleaseMutex()};$taskMutex.Dispose()}
 } catch {
     if(Test-Path -LiteralPath (Join-Path $taskRoot 'state')){($_|Out-String)|Add-Content -LiteralPath (Join-Path $taskRoot 'state\errors.log')}

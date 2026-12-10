@@ -1,373 +1,378 @@
 [
   {
     "file": "assets/emil-00.png",
-    "sha256": "5f6030615ed9d2c4f8a5143d034f4e26c965a0a2b2c65601fd98a762ffeaac9b",
-    "bytes": 1909023
+    "bytes": 1909023,
+    "sha256": "5f6030615ed9d2c4f8a5143d034f4e26c965a0a2b2c65601fd98a762ffeaac9b"
   },
   {
     "file": "assets/emil-06.png",
-    "sha256": "64b105d00633be1785afb387690ec85ee314e9783d39e8e3224508ecd638dc08",
-    "bytes": 2208048
+    "bytes": 2208048,
+    "sha256": "64b105d00633be1785afb387690ec85ee314e9783d39e8e3224508ecd638dc08"
   },
   {
     "file": "assets/emil-12.png",
-    "sha256": "54b4234e3598f800a128760bd1e562f6cc2d4f7a0f06810d6490b64fa8e78e0c",
-    "bytes": 2247232
+    "bytes": 2247232,
+    "sha256": "54b4234e3598f800a128760bd1e562f6cc2d4f7a0f06810d6490b64fa8e78e0c"
   },
   {
     "file": "assets/emil-18.png",
-    "sha256": "c03205bf1e392d333912d974306aa8b8b47542882e53e1f4ca86f5faba2b7d85",
-    "bytes": 2405606
+    "bytes": 2405606,
+    "sha256": "c03205bf1e392d333912d974306aa8b8b47542882e53e1f4ca86f5faba2b7d85"
   },
   {
     "file": "assets/emil-24.png",
-    "sha256": "3d2498c7b2cb0d8013fa8b14f8516a2443409735a862a9b66549b01eabb17048",
-    "bytes": 2289798
+    "bytes": 2289798,
+    "sha256": "3d2498c7b2cb0d8013fa8b14f8516a2443409735a862a9b66549b01eabb17048"
   },
   {
     "file": "assets/emil-30.png",
-    "sha256": "0bbf926a8a06c5ca2cd769c10a9e49f61fd2df980ebde3bbb7be5e2cbaf005b2",
-    "bytes": 2685751
+    "bytes": 2685751,
+    "sha256": "0bbf926a8a06c5ca2cd769c10a9e49f61fd2df980ebde3bbb7be5e2cbaf005b2"
   },
   {
     "file": "assets/helme-00.png",
-    "sha256": "885e318c6e68b07dc8ece6cccfa2739923a6f5b82910673899fbbcaa840961a1",
-    "bytes": 2222434
+    "bytes": 2222434,
+    "sha256": "885e318c6e68b07dc8ece6cccfa2739923a6f5b82910673899fbbcaa840961a1"
   },
   {
     "file": "assets/helme-06.png",
-    "sha256": "a5f669efb68ee98cdaae51fad1075909c71e0789e36fa97ca878362949881aa3",
-    "bytes": 2225938
+    "bytes": 2225938,
+    "sha256": "a5f669efb68ee98cdaae51fad1075909c71e0789e36fa97ca878362949881aa3"
   },
   {
     "file": "assets/helme-12.png",
-    "sha256": "056f8110d5132fe7cfcd1160ae430a55f00d4c5046f9406d45ce5974b4139cdd",
-    "bytes": 2132830
+    "bytes": 2132830,
+    "sha256": "056f8110d5132fe7cfcd1160ae430a55f00d4c5046f9406d45ce5974b4139cdd"
   },
   {
     "file": "assets/helme-18.png",
-    "sha256": "32750734d708deb362d90172fc1d0a50b67ce838c3d814491dfda75328afddd6",
-    "bytes": 2126794
+    "bytes": 2126794,
+    "sha256": "32750734d708deb362d90172fc1d0a50b67ce838c3d814491dfda75328afddd6"
   },
   {
     "file": "assets/helme-24.png",
-    "sha256": "566e06f6aa1433a290b51f11ead90ee24d610c68c948be2a73b8d6098d8f79fe",
-    "bytes": 2019665
+    "bytes": 2019665,
+    "sha256": "566e06f6aa1433a290b51f11ead90ee24d610c68c948be2a73b8d6098d8f79fe"
   },
   {
     "file": "assets/helme-30.png",
-    "sha256": "ab8074c9b8b2918cdd45d8ae40e438408438e7b08189f6bea5b96214d5d77169",
-    "bytes": 2837629
+    "bytes": 2837629,
+    "sha256": "ab8074c9b8b2918cdd45d8ae40e438408438e7b08189f6bea5b96214d5d77169"
   },
   {
     "file": "assets/kiisler-00.png",
-    "sha256": "e7e5e7ffddb835d03b278d5d94dba891bca35022ee7c6078a54ccba227b8041f",
-    "bytes": 2906930
+    "bytes": 2906930,
+    "sha256": "e7e5e7ffddb835d03b278d5d94dba891bca35022ee7c6078a54ccba227b8041f"
   },
   {
     "file": "assets/kiisler-06.png",
-    "sha256": "11c2fb82abf871dfa561148cd260b0f9c1b3da8bf2ebb71f69f177dcbed06c2a",
-    "bytes": 2698266
+    "bytes": 2698266,
+    "sha256": "11c2fb82abf871dfa561148cd260b0f9c1b3da8bf2ebb71f69f177dcbed06c2a"
   },
   {
     "file": "assets/kiisler-12.png",
-    "sha256": "547b1ffb4bcdd6db12967ec6ab60ca2bf630ee7ff27050151dc6364cfe334342",
-    "bytes": 2316620
+    "bytes": 2316620,
+    "sha256": "547b1ffb4bcdd6db12967ec6ab60ca2bf630ee7ff27050151dc6364cfe334342"
   },
   {
     "file": "assets/kiisler-18.png",
-    "sha256": "ddb86853a38d83d11cd8630106b6f78de9455c7c133323b750ef32056dd55887",
-    "bytes": 2540570
+    "bytes": 2540570,
+    "sha256": "ddb86853a38d83d11cd8630106b6f78de9455c7c133323b750ef32056dd55887"
   },
   {
     "file": "assets/kiisler-24.png",
-    "sha256": "6b133008bac8c89a50dded46a8fb554611f5243ebff4f6b4b3206641d6dec836",
-    "bytes": 2457862
+    "bytes": 2457862,
+    "sha256": "6b133008bac8c89a50dded46a8fb554611f5243ebff4f6b4b3206641d6dec836"
   },
   {
     "file": "assets/kiisler-30.png",
-    "sha256": "a08ed6768d015ca2c3745b2925e77ec94741db77860e0c6c5a778b3332fdd99e",
-    "bytes": 2967304
+    "bytes": 2967304,
+    "sha256": "a08ed6768d015ca2c3745b2925e77ec94741db77860e0c6c5a778b3332fdd99e"
   },
   {
     "file": "assets/ligi-00.png",
-    "sha256": "40a4de5f3c2f2e307d067d547e5556a5ecb84e2404246f147d0d4622bfcd5bdc",
-    "bytes": 2111828
+    "bytes": 2111828,
+    "sha256": "40a4de5f3c2f2e307d067d547e5556a5ecb84e2404246f147d0d4622bfcd5bdc"
   },
   {
     "file": "assets/ligi-06.png",
-    "sha256": "fd2c86f65302478658cebbd26bc6152b536e3a947e5f3c0d7207513662adf53a",
-    "bytes": 2123184
+    "bytes": 2123184,
+    "sha256": "fd2c86f65302478658cebbd26bc6152b536e3a947e5f3c0d7207513662adf53a"
   },
   {
     "file": "assets/ligi-12.png",
-    "sha256": "3123aface11a961bf781d6f51862505147dec0ed612d5769d4633d9a7fd4c84f",
-    "bytes": 2225850
+    "bytes": 2225850,
+    "sha256": "3123aface11a961bf781d6f51862505147dec0ed612d5769d4633d9a7fd4c84f"
   },
   {
     "file": "assets/ligi-18.png",
-    "sha256": "e6b1037bfe04318fefa240ad4edd6ae71dfe83db78b23ad48bf89f9f53271536",
-    "bytes": 2477032
+    "bytes": 2477032,
+    "sha256": "e6b1037bfe04318fefa240ad4edd6ae71dfe83db78b23ad48bf89f9f53271536"
   },
   {
     "file": "assets/ligi-24.png",
-    "sha256": "a91c417ef27522d9f3669b2df1b29a0e0436c7f312c962f62512c15ff12f73a6",
-    "bytes": 2667809
+    "bytes": 2667809,
+    "sha256": "a91c417ef27522d9f3669b2df1b29a0e0436c7f312c962f62512c15ff12f73a6"
   },
   {
     "file": "assets/ligi-30.png",
-    "sha256": "45e5a8b70b5dd15b15653d2c385956ac0e987025190cc7931a963e088d4e95df",
-    "bytes": 2880439
+    "bytes": 2880439,
+    "sha256": "45e5a8b70b5dd15b15653d2c385956ac0e987025190cc7931a963e088d4e95df"
   },
   {
     "file": "assets/stage-00.webp",
-    "sha256": "fe7a10dc12bd2fbbe7862f25683c884961a6d47a644fa3d9da998475de3a461e",
-    "bytes": 28200
+    "bytes": 28200,
+    "sha256": "fe7a10dc12bd2fbbe7862f25683c884961a6d47a644fa3d9da998475de3a461e"
   },
   {
     "file": "assets/stage-06.webp",
-    "sha256": "aec6b8e0906597eef29270349d0431c17910c2f0ba59f4abdfff7fad91a96a3d",
-    "bytes": 29278
+    "bytes": 29278,
+    "sha256": "aec6b8e0906597eef29270349d0431c17910c2f0ba59f4abdfff7fad91a96a3d"
   },
   {
     "file": "assets/stage-12.webp",
-    "sha256": "a4cc906d27f3dc3f5eebe3649b79d8904132a5c499b7147ee14f74d74bd8fe51",
-    "bytes": 30370
+    "bytes": 30370,
+    "sha256": "a4cc906d27f3dc3f5eebe3649b79d8904132a5c499b7147ee14f74d74bd8fe51"
   },
   {
     "file": "assets/stage-18.webp",
-    "sha256": "8dd0f1ae102dcf1a65034a350777d2924a4762b5410752740c6701407a723ff3",
-    "bytes": 28902
+    "bytes": 28902,
+    "sha256": "8dd0f1ae102dcf1a65034a350777d2924a4762b5410752740c6701407a723ff3"
   },
   {
     "file": "assets/stage-24.webp",
-    "sha256": "e7bac364bee7ccc672faf1bc2ba2ff40686e8e0dcf02f92f0ee8442904d136b2",
-    "bytes": 54282
+    "bytes": 54282,
+    "sha256": "e7bac364bee7ccc672faf1bc2ba2ff40686e8e0dcf02f92f0ee8442904d136b2"
   },
   {
     "file": "assets/stage-30.webp",
-    "sha256": "d22f70d0b1ac3edb359fa5fecf3169cbd051f10e3e7909a0c1c53c859729dac9",
-    "bytes": 150262
+    "bytes": 150262,
+    "sha256": "d22f70d0b1ac3edb359fa5fecf3169cbd051f10e3e7909a0c1c53c859729dac9"
   },
   {
     "file": "assets/varro-00.png",
-    "sha256": "fa83e25b0191a42a82d338f902b6d410a8375157fd22166d9546f365acd88e3d",
-    "bytes": 2013791
+    "bytes": 2013791,
+    "sha256": "fa83e25b0191a42a82d338f902b6d410a8375157fd22166d9546f365acd88e3d"
   },
   {
     "file": "assets/varro-06.png",
-    "sha256": "149e2b43da911042cabd32c2509c8a67bdc1e34c6455d7302d618ea83d4e5f4b",
-    "bytes": 2178050
+    "bytes": 2178050,
+    "sha256": "149e2b43da911042cabd32c2509c8a67bdc1e34c6455d7302d618ea83d4e5f4b"
   },
   {
     "file": "assets/varro-12.png",
-    "sha256": "ebb65a23cc556d38be2c203141653877a04acafe159707ff85b1abb4bda6d4d1",
-    "bytes": 2292732
+    "bytes": 2292732,
+    "sha256": "ebb65a23cc556d38be2c203141653877a04acafe159707ff85b1abb4bda6d4d1"
   },
   {
     "file": "assets/varro-18.png",
-    "sha256": "303ec11b2619081b25dea55b75d1a54b98a916d149008dc51ec71a09dab4d167",
-    "bytes": 2664003
+    "bytes": 2664003,
+    "sha256": "303ec11b2619081b25dea55b75d1a54b98a916d149008dc51ec71a09dab4d167"
   },
   {
     "file": "assets/varro-24.png",
-    "sha256": "89ae1154d9ed4ef80df8d31fa0f1a9394c22875cf973bdd1a9e79b8b06b12806",
-    "bytes": 2532194
+    "bytes": 2532194,
+    "sha256": "89ae1154d9ed4ef80df8d31fa0f1a9394c22875cf973bdd1a9e79b8b06b12806"
   },
   {
     "file": "assets/varro-30.png",
-    "sha256": "a4810775941598f9128e896381d4a6fc826cbb072fbcb2da790881898ab19bd7",
-    "bytes": 2825074
+    "bytes": 2825074,
+    "sha256": "a4810775941598f9128e896381d4a6fc826cbb072fbcb2da790881898ab19bd7"
   },
   {
     "file": "cdp.cjs",
-    "sha256": "1360e5d801372e4e8b09c95660ce63542824634c632b34a78b9e5d936ad64a94",
-    "bytes": 2051
+    "bytes": 2051,
+    "sha256": "1360e5d801372e4e8b09c95660ce63542824634c632b34a78b9e5d936ad64a94"
   },
   {
     "file": "Codex Portrait.exe",
-    "sha256": "8a2c1bb64c7c2988167adfab0bbb1ea9f40fdd719a11ee143231983f9fff935c",
-    "bytes": 37376
+    "bytes": 37376,
+    "sha256": "8a2c1bb64c7c2988167adfab0bbb1ea9f40fdd719a11ee143231983f9fff935c"
   },
   {
     "file": "Codex.ico",
-    "sha256": "7c4bd139c305ac4de332c12cf4a3b10184715990afcf48b49f2478fbd1b0e19e",
-    "bytes": 31140
+    "bytes": 31140,
+    "sha256": "7c4bd139c305ac4de332c12cf4a3b10184715990afcf48b49f2478fbd1b0e19e"
   },
   {
     "file": "Disable-Normal.ps1",
-    "sha256": "9f7c2f8d1f07721e5d90aab9188f702d849263021c00620ad905c590baf1a7f6",
-    "bytes": 114
+    "bytes": 114,
+    "sha256": "9f7c2f8d1f07721e5d90aab9188f702d849263021c00620ad905c590baf1a7f6"
   },
   {
     "file": "Disable-Portrait.cmd",
-    "sha256": "2ff7d31f956278f299aec0d703c6bd77c11f3ca6f83aaa7cb141e96023630f9e",
-    "bytes": 53
+    "bytes": 53,
+    "sha256": "2ff7d31f956278f299aec0d703c6bd77c11f3ca6f83aaa7cb141e96023630f9e"
   },
   {
     "file": "Dispatch.ps1",
-    "sha256": "8e63ba20df78600c62358ab21a757a998ac287fedc358f1c0821bfd713d51ee3",
-    "bytes": 2719
+    "bytes": 2813,
+    "sha256": "0fec52841449ba1c1968df0fe5bac380036c26798d230a4ffd3bd40bda709cd3"
   },
   {
     "file": "Enable-Normal.ps1",
-    "sha256": "712488639dbc1ae2edb520abbe3d78ae2dfb020d3dc473b0b920f5e0a54338c0",
-    "bytes": 4866
+    "bytes": 4645,
+    "sha256": "1681907de25865a6c57c0b76252c36c54d72039a558920debb9b56a8fc996bb0"
   },
   {
     "file": "Enable-Portrait.cmd",
-    "sha256": "9241826f8d29cbf65a67b59b0ed010e7f0e2dca1cd1a7ba676afd6fb6bd60c21",
-    "bytes": 52
+    "bytes": 52,
+    "sha256": "9241826f8d29cbf65a67b59b0ed010e7f0e2dca1cd1a7ba676afd6fb6bd60c21"
   },
   {
     "file": "Launcher.cs",
-    "sha256": "cd38e57016b5a0c0981cded2f774ec203dde2e889a6080eacba1e402a4058ed5",
-    "bytes": 1131
+    "bytes": 1131,
+    "sha256": "cd38e57016b5a0c0981cded2f774ec203dde2e889a6080eacba1e402a4058ed5"
   },
   {
     "file": "normal-controller.cjs",
-    "sha256": "b101d058fbe0ac8d4d427d68b180edd7a5a25c8872f185b5e8cbb3757e97c77d",
-    "bytes": 11520
+    "bytes": 11520,
+    "sha256": "b101d058fbe0ac8d4d427d68b180edd7a5a25c8872f185b5e8cbb3757e97c77d"
   },
   {
     "file": "people.json",
-    "sha256": "ea663c1200e3c6d012431653335ff33005db6b908c657c252971da80b0afc4b3",
-    "bytes": 808
+    "bytes": 808,
+    "sha256": "ea663c1200e3c6d012431653335ff33005db6b908c657c252971da80b0afc4b3"
   },
   {
     "file": "pets/catalog.json",
-    "sha256": "6e220091afee09e71c66de981841bbe192fafca8dede2ae3a95b8b6d7364b6e8",
-    "bytes": 3517
+    "bytes": 3517,
+    "sha256": "6e220091afee09e71c66de981841bbe192fafca8dede2ae3a95b8b6d7364b6e8"
   },
   {
     "file": "pets/emil.webp",
-    "sha256": "572d79974ba17c89bca1d0ba32c125b13da8fd0b49f4fd8cdf9be02ec07605ff",
-    "bytes": 627390
+    "bytes": 627390,
+    "sha256": "572d79974ba17c89bca1d0ba32c125b13da8fd0b49f4fd8cdf9be02ec07605ff"
   },
   {
     "file": "pets/helme.webp",
-    "sha256": "115c231e6472b2dd10dfb25f43512d5ddcaa4efb4fe4a3c3849481853a712903",
-    "bytes": 494680
+    "bytes": 494680,
+    "sha256": "115c231e6472b2dd10dfb25f43512d5ddcaa4efb4fe4a3c3849481853a712903"
   },
   {
     "file": "pets/kiisler.webp",
-    "sha256": "940327458f3314951b621ebcc6a92e7fec19c73bfe79805cbdc3be4a5ca90f65",
-    "bytes": 661820
+    "bytes": 661820,
+    "sha256": "940327458f3314951b621ebcc6a92e7fec19c73bfe79805cbdc3be4a5ca90f65"
   },
   {
     "file": "pets/liang.webp",
-    "sha256": "af9b8a2d7ead2480a60f7c9fa02466610aefba8ff59b57ee5bb792bd11424576",
-    "bytes": 487432
+    "bytes": 487432,
+    "sha256": "af9b8a2d7ead2480a60f7c9fa02466610aefba8ff59b57ee5bb792bd11424576"
   },
   {
     "file": "pets/ligi.webp",
-    "sha256": "9a3e35e31516a545ada19ee23f96f7476e85f834104d09ce894b7bca9cca126d",
-    "bytes": 677014
+    "bytes": 677014,
+    "sha256": "9a3e35e31516a545ada19ee23f96f7476e85f834104d09ce894b7bca9cca126d"
   },
   {
     "file": "pets/varro.webp",
-    "sha256": "120020b6b54a42f0436a3fd3720399e6882b9a24daaae8f620daae88676d932e",
-    "bytes": 579456
+    "bytes": 579456,
+    "sha256": "120020b6b54a42f0436a3fd3720399e6882b9a24daaae8f620daae88676d932e"
   },
   {
     "file": "Portable.Common.ps1",
-    "sha256": "89b115cb11b3b34e240ecd00037f1a21f7a85a5b355c3204e8e4730086b6eb56",
-    "bytes": 6234
+    "bytes": 6234,
+    "sha256": "89b115cb11b3b34e240ecd00037f1a21f7a85a5b355c3204e8e4730086b6eb56"
   },
   {
     "file": "portrait-config.json",
-    "sha256": "94aa2390c948c3d2fe7834bcd4d1c1821003fb110ffabc1f9a8861abc0a1acc5",
-    "bytes": 1302
+    "bytes": 1302,
+    "sha256": "94aa2390c948c3d2fe7834bcd4d1c1821003fb110ffabc1f9a8861abc0a1acc5"
   },
   {
     "file": "portrait-library.cjs",
-    "sha256": "02ff7187a27854b8bd97e7f169d0c97ea8eed2aad4c0b7ac3b14d988ce2278b4",
-    "bytes": 1755
+    "bytes": 1755,
+    "sha256": "02ff7187a27854b8bd97e7f169d0c97ea8eed2aad4c0b7ac3b14d988ce2278b4"
   },
   {
     "file": "portrait-particles.js",
-    "sha256": "0ab0f3c2daaa6549f4863c45632179568711af24d2e19adf6beda1c61c759431",
-    "bytes": 3990
+    "bytes": 3990,
+    "sha256": "0ab0f3c2daaa6549f4863c45632179568711af24d2e19adf6beda1c61c759431"
   },
   {
     "file": "portrait-pet-bridge.js",
-    "sha256": "9047ba1394d750b766838d30d77ee45950b5adedd85d46d6b41e190e02449494",
-    "bytes": 1600
+    "bytes": 1600,
+    "sha256": "9047ba1394d750b766838d30d77ee45950b5adedd85d46d6b41e190e02449494"
   },
   {
     "file": "portrait-pet-controller.cjs",
-    "sha256": "b81d8bb12aa5b31b7e1db255f7aa3f5bacd58981f3a7b6e9e06c1626a573d32a",
-    "bytes": 7174
+    "bytes": 7174,
+    "sha256": "b81d8bb12aa5b31b7e1db255f7aa3f5bacd58981f3a7b6e9e06c1626a573d32a"
   },
   {
     "file": "portrait-pet-policy.cjs",
-    "sha256": "d89f8f8bb3f70e6e124e454075204c4a125336aea00e1290a9689b8b0908a329",
-    "bytes": 303
+    "bytes": 303,
+    "sha256": "d89f8f8bb3f70e6e124e454075204c4a125336aea00e1290a9689b8b0908a329"
   },
   {
     "file": "portrait-pet-preferences.cjs",
-    "sha256": "0b3825d2b3f7fc657fadb91daa3af8586ad04818e050f22b24ffa269f4ad3924",
-    "bytes": 1701
+    "bytes": 1701,
+    "sha256": "0b3825d2b3f7fc657fadb91daa3af8586ad04818e050f22b24ffa269f4ad3924"
   },
   {
     "file": "portrait-pet.js",
-    "sha256": "7ded8a2e6ebb1c25459f954e8713507d242de34fb71452683a293f43965d6e17",
-    "bytes": 4263
+    "bytes": 4263,
+    "sha256": "7ded8a2e6ebb1c25459f954e8713507d242de34fb71452683a293f43965d6e17"
   },
   {
     "file": "portrait-picker.js",
-    "sha256": "043364664bd503b340504dd25fae8bd6875dbf0ef82a11536bde2ec8f46ae33d",
-    "bytes": 15101
+    "bytes": 15101,
+    "sha256": "043364664bd503b340504dd25fae8bd6875dbf0ef82a11536bde2ec8f46ae33d"
   },
   {
     "file": "portrait-settings-store.cjs",
-    "sha256": "561ffce7744e4ed03d218f148ebabb249085cee4b3c98606c3fff3e2765f4998",
-    "bytes": 743
+    "bytes": 743,
+    "sha256": "561ffce7744e4ed03d218f148ebabb249085cee4b3c98606c3fff3e2765f4998"
   },
   {
     "file": "portrait-settings.js",
-    "sha256": "cb81af83f3ee6f98ca005e875689150d1d6c789943c02dbad0613aaaf2215fed",
-    "bytes": 1110
+    "bytes": 1110,
+    "sha256": "cb81af83f3ee6f98ca005e875689150d1d6c789943c02dbad0613aaaf2215fed"
   },
   {
     "file": "portrait-subagent-icons.js",
-    "sha256": "cf4ddcd8039da15eae87d2ac5dbc7d14b7094d82735b5098cfdff2b125a3c33b",
-    "bytes": 3950
+    "bytes": 3950,
+    "sha256": "cf4ddcd8039da15eae87d2ac5dbc7d14b7094d82735b5098cfdff2b125a3c33b"
   },
   {
     "file": "portrait-ui-accents.js",
-    "sha256": "3746a2c5304fb97a75717c93f5938d067c161c268fb0fc5e4e272acc28e741d0",
-    "bytes": 9078
+    "bytes": 9078,
+    "sha256": "3746a2c5304fb97a75717c93f5938d067c161c268fb0fc5e4e272acc28e741d0"
   },
   {
     "file": "portrait.js",
-    "sha256": "fb4ba6acc3670319182a1d76241c25d05a4d579179f91248b70971c5e2cd8fde",
-    "bytes": 12347
+    "bytes": 12347,
+    "sha256": "fb4ba6acc3670319182a1d76241c25d05a4d579179f91248b70971c5e2cd8fde"
+  },
+  {
+    "file": "Portrait.Startup.ps1",
+    "bytes": 6588,
+    "sha256": "4483ac877be759be7056bddb53815d331560a5dd67ea52106869f32e55ab3bd5"
   },
   {
     "file": "PortraitPetWindows.cs",
-    "sha256": "edf008c48654f2dfe9042317717f252e5b7c801304b368a15810a9d723b54281",
-    "bytes": 2556
+    "bytes": 2556,
+    "sha256": "edf008c48654f2dfe9042317717f252e5b7c801304b368a15810a9d723b54281"
   },
   {
     "file": "PortraitPetWindows.exe",
-    "sha256": "07966779cc53a1da9204f5f1256ee825728e9b221f488dc0e5994dcd6fe8cdbc",
-    "bytes": 6656
+    "bytes": 6656,
+    "sha256": "07966779cc53a1da9204f5f1256ee825728e9b221f488dc0e5994dcd6fe8cdbc"
   },
   {
     "file": "README.txt",
-    "sha256": "d9f2d620336b57fdee792b2faa9ee4c0924594a9ee3b776866a374578be8c322",
-    "bytes": 9558
+    "bytes": 9559,
+    "sha256": "017e4f66a123c3502e48f0d0c22a2d175f2862f9b458b3b4e607fc2c2eba62c1"
   },
   {
     "file": "runtime/NODE-LICENSE.txt",
-    "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9",
-    "bytes": 160555
+    "bytes": 160555,
+    "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9"
   },
   {
     "file": "runtime/NODE-README.md",
-    "sha256": "55deb09bedae8603da9a6c1cc1993d5d0c2b8a30624fb99a7a20b6b5e67eb694",
-    "bytes": 42797
+    "bytes": 42797,
+    "sha256": "55deb09bedae8603da9a6c1cc1993d5d0c2b8a30624fb99a7a20b6b5e67eb694"
   },
   {
     "file": "runtime/node.exe",
@@ -376,47 +381,47 @@
   },
   {
     "file": "subagent-icon-sets.js",
-    "sha256": "906039bc014065c396478b0dc7ad69451838f9a568b31e2e9a2a5d9b2cd276fc",
-    "bytes": 22099
+    "bytes": 22099,
+    "sha256": "906039bc014065c396478b0dc7ad69451838f9a568b31e2e9a2a5d9b2cd276fc"
   },
   {
     "file": "subagent-icon-targets.json",
-    "sha256": "fb32a0bf1eaa86e081db0a20c9a15592a8e59fe9430da437df7499086c8fb298",
-    "bytes": 1934
+    "bytes": 1934,
+    "sha256": "fb32a0bf1eaa86e081db0a20c9a15592a8e59fe9430da437df7499086c8fb298"
   },
   {
     "file": "themes/emil.json",
-    "sha256": "aeab59a3fcc9ad70f758210c5c565250469036febb478660b6881b21fbd9fbc5",
-    "bytes": 1294
+    "bytes": 1294,
+    "sha256": "aeab59a3fcc9ad70f758210c5c565250469036febb478660b6881b21fbd9fbc5"
   },
   {
     "file": "themes/helme.json",
-    "sha256": "9eb4d976fe39f30aa0cd134ee5a7ca7629b6677f2a6934fa03b942fa3108c9f8",
-    "bytes": 1286
+    "bytes": 1286,
+    "sha256": "9eb4d976fe39f30aa0cd134ee5a7ca7629b6677f2a6934fa03b942fa3108c9f8"
   },
   {
     "file": "themes/liang.json",
-    "sha256": "4432f5d2c10e1c8fedaf6b606dd4141f7a258f86ffa2b76198934c4a9bc6540b",
-    "bytes": 500
+    "bytes": 500,
+    "sha256": "4432f5d2c10e1c8fedaf6b606dd4141f7a258f86ffa2b76198934c4a9bc6540b"
   },
   {
     "file": "themes/ligi.json",
-    "sha256": "6fa2f8e10a8c8706c36e028b3647d823c78072387ee4d49b1989e4943b7a344b",
-    "bytes": 1326
+    "bytes": 1326,
+    "sha256": "6fa2f8e10a8c8706c36e028b3647d823c78072387ee4d49b1989e4943b7a344b"
   },
   {
     "file": "themes/varro.json",
-    "sha256": "334f4bdb7158100b3c0cda5411e8975cacc30f4e71dfdd3915dceacea868e3c0",
-    "bytes": 1299
+    "bytes": 1299,
+    "sha256": "334f4bdb7158100b3c0cda5411e8975cacc30f4e71dfdd3915dceacea868e3c0"
   },
   {
     "file": "THIRD-PARTY-NOTICES.txt",
-    "sha256": "82878bafde635697a132d6188271f3b02c4edcb78022d121ef179e09353cafe6",
-    "bytes": 1870
+    "bytes": 1870,
+    "sha256": "82878bafde635697a132d6188271f3b02c4edcb78022d121ef179e09353cafe6"
   },
   {
     "file": "Uninstall.ps1",
-    "sha256": "46e3fb3f42feb872797da63a2b0447848c116627bbfaa045968b961bcb6ab98c",
-    "bytes": 3820
+    "bytes": 3820,
+    "sha256": "46e3fb3f42feb872797da63a2b0447848c116627bbfaa045968b961bcb6ab98c"
   }
 ]

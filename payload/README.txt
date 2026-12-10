@@ -1,5 +1,5 @@
 CODEX PORTRAITS - WINDOWS PORTABLE SETUP
-Version 1.2.0 - 5 December 2026
+Version 1.2.1 - 10 December 2026
 
 QUICK SETUP
 

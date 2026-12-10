@@ -1,34 +1,18 @@
-# Codex Portraits v1.2.0
+# Codex Portraits v1.2.1 — startup recovery
 
-Reversible portrait themes for the Windows x64 Codex desktop app.
+Fixes the launcher waiting five minutes for an existing Codex/ChatGPT background process to quit.
 
-- Six people, each with six reasoning portraits and an animated miniature.
-- 28 subagent emblems per person: 168 designs, with light/dark artwork.
-- Person-colored UI accents, adjustable hover glow and particles.
-- Fast-mode laser eyes, idle fade, portrait size/opacity controls and pet toggles.
-- Per-device setup, optional Windows sign-in startup, Disable and Uninstall controls.
+- Activates an already-running Codex window on taskbar/launcher use.
+- Verifies that its local debugging endpoint belongs to the expected app/profile.
+- Requests a normal restart for a background non-debug instance, then launches with portraits.
+- Asks before restarting an open window, with No as the default.
+- Gives a newly starting Electron instance time to initialize and avoids duplicate healthy controllers.
+- Coalesces repeat launcher clicks instead of reporting another action is running.
 
-## Install
+No forced Codex termination is used. If the app refuses a normal shutdown, the launcher stops and explains how to quit normally. Keep only the portrait Windows-startup route enabled to avoid a launch race.
 
-Download **Codex-Portraits-Windows-1.2.0.zip** below, extract the entire archive,
-fully quit Codex, then run **Setup.cmd**. Launch through **Codex with Portraits**.
-Read `START-HERE.txt` for taskbar setup, optional startup and removal instructions.
+Download the named Windows x64 ZIP, extract it, fully quit Codex and run Setup.cmd. Existing portable installations must be uninstalled first; preserve the appearance preference files as described in START-HERE.txt.
 
-Use the named release ZIP, rather than GitHub's automatic source archives.
-The named ZIP includes the official Node.js runtime and needs no separate
-Node, Python, npm installation or image-generation API key.
+All six portrait themes, 168 subagent emblems, animated pets and appearance controls are retained. The startup fix passed 20 checks, including an isolated production-app background recovery. Normal signed-in Codex stayed running. Windows sign-in itself was not tested by rebooting. Prior v1.2.0 renderer/artwork checks remain available as historical validation.
 
-SHA-256 of the uploaded Windows ZIP:
-
-```text
-2dc2e7101925d4428f0fed1f415caea5b0cc9f9784176a00e2415a58eac56b78
-```
-
-Tested against Codex 26.1201.5006.0 on Windows x64. Records include 95 package
-checks, 64 expanded-icon/integration checks, and archive integrity checks.
-A second physical PC and future app versions have not been tested.
-
-This is an unofficial customization. Portraits/miniatures include generated
-interpretations; attribution and asset-rights notes are included. No account,
-login session, chats, raw reference photos or machine-specific rollback
-snapshots are included. Earlier portable release features are retained.
+A SHA-256 checksum is attached to the release. Source and third-party notices are included. This is an unofficial customization.

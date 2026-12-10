@@ -1,0 +1,121 @@
+{
+  "product": "CodexPortraitsPortable",
+  "version": "1.2.1",
+  "completedUtc": "2026-12-10T09:14:23.406Z",
+  "groups": [
+    {
+      "label": "STARTUP-FIX-VALIDATION.json",
+      "passed": 9,
+      "results": [
+        {
+          "test": "Exact executable and quoted profile match excludes sibling profiles, renderers and unrelated executables",
+          "pass": true
+        },
+        {
+          "test": "Alternate Windows profile quoting and Unicode are supported",
+          "pass": true
+        },
+        {
+          "test": "Cold launch requests debug-enabled Codex once and attaches one hidden helper",
+          "pass": true
+        },
+        {
+          "test": "An existing non-debug app requests a normal restart and relaunches with portrait flags without a five-minute wait",
+          "pass": true
+        },
+        {
+          "test": "Declining an open-window restart does not replace the app or start a portrait controller",
+          "pass": true
+        },
+        {
+          "test": "Warm launch activates the existing window instead of leaving it hidden",
+          "pass": true
+        },
+        {
+          "test": "A healthy existing controller is reused while the app window is still activated",
+          "pass": true
+        },
+        {
+          "test": "Ambiguous app matches are rejected without choosing a process to close",
+          "pass": true
+        },
+        {
+          "test": "Native restart path passes zero force flags to Windows Restart Manager",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "STARTUP-NATIVE-VALIDATION.json",
+      "passed": 3,
+      "results": [
+        {
+          "pass": true,
+          "test": "PID/start-time mismatch is rejected without closing the fixture"
+        },
+        {
+          "pass": true,
+          "test": "Windows Restart Manager zero-force request closes the disposable GUI process normally"
+        },
+        {
+          "pass": true,
+          "test": "Existing normal Codex process remains running during targeted shutdown"
+        }
+      ]
+    },
+    {
+      "label": "STARTUP-REAL-CODEX-VALIDATION.json",
+      "passed": 4,
+      "results": [
+        {
+          "pass": true,
+          "test": "Installed production Codex launches in an isolated unauthenticated profile without a debug connection"
+        },
+        {
+          "pass": true,
+          "test": "A normal zero-force shutdown works on the isolated production app"
+        },
+        {
+          "pass": true,
+          "test": "New launcher opens debug-enabled Codex and verifies its actual local port owner"
+        },
+        {
+          "pass": true,
+          "test": "Hidden helper starts and the normal signed-in Codex process remains running"
+        }
+      ]
+    },
+    {
+      "label": "STARTUP-LIVE-VALIDATION.json",
+      "passed": 4,
+      "results": [
+        {
+          "pass": true,
+          "test": "Normal-app warm activation keeps the existing app and healthy controller PIDs"
+        },
+        {
+          "pass": true,
+          "test": "Selected person and exact appearance settings remain unchanged"
+        },
+        {
+          "pass": true,
+          "test": "Duplicate native startup disabled while existing portrait taskbar/sign-in launcher is retained"
+        },
+        {
+          "pass": true,
+          "test": "Rollback restored previous Enable and Dispatch scripts byte for byte, then the fix was reinstalled"
+        }
+      ]
+    }
+  ],
+  "totalPassed": 20,
+  "failures": 0,
+  "baseReleaseValidation": "docs/release-validation/VALIDATION-1.2.0.json",
+  "baseReleaseChecks": 95,
+  "baseReleaseChecksRerun": false,
+  "isolatedProductionAppRecoveryTested": true,
+  "automaticBackgroundRecoveryTested": true,
+  "normalAppClosed": false,
+  "windowsSignInRebootTested": false,
+  "forceClosingCodex": false
+}
