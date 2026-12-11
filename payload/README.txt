@@ -1,5 +1,5 @@
 CODEX PORTRAITS - WINDOWS PORTABLE SETUP
-Version 1.3.0 - 10 December 2026
+Version 1.3.1 - 11 December 2026
 
 QUICK SETUP
 
@@ -168,3 +168,10 @@ The setting saves across people and launches. Unknown families keep the
 original art. Off removes the extra layer; Reset appearance turns it off.
 Native model, reasoning and Fast choices are not changed. The standard Disable
 and Uninstall controls remove the integration on any supported device.
+
+LIGI BACKGROUND ALIGNMENT (v1.3.1)
+
+Ligi uses a smaller, head-relative Moon/Sun/Earth and a tighter face/shoulder
+mask to match his wider portrait framing. All six reasoning images are
+covered. Other people and Astra retain their existing layouts. The same
+Model-themed background toggle, Disable and Uninstall controls apply.

@@ -1,18 +1,14 @@
-# Codex Portraits v1.3.0 — model backgrounds
+# Codex Portraits v1.3.1 — Ligi background alignment
 
-Portraits can now add a celestial background matching the selected model family:
+Fixes the oversized and awkwardly cut-off Moon, Sun and Earth beside Jürgen Ligi.
 
-- **Luna:** realistic Moon with detailed lunar terrain.
-- **Sol:** realistic solar surface and a soft corona.
-- **Terra:** Earth with natural clouds and a thin atmospheric rim.
-- **Astra:** brighter, larger stars, subtle glows and constellation lines.
+- Matches celestial size and placement to Ligi’s smaller, higher face.
+- Uses a tighter face/shoulder exclusion mask.
+- Applies across all six reasoning portraits, including Ultra.
+- Preserves the other five people’s layouts and Ligi’s Astra stars.
 
-Enable **Portrait Settings → Model-themed background**. It is optional and off by default. The selection saves across people and launches. Your chosen person's accent and reasoning outfit remain independent of model family. Unknown families keep the original artwork. Switch the option off or reset appearance to remove the added background immediately.
+The original portrait images, eye coordinates, yellow accent and native model/reasoning/Fast settings are unchanged. **Portrait Settings → Model-themed background** remains optional and off by default. Disable portraits and Uninstall remain available.
 
-Sun, Earth and Moon are bundled transparent imagegen PNGs. No API key, image generation or artwork download is required after installation. Native model/reasoning/Fast settings are not edited. All six people, 168 subagent emblems, animated pets and the v1.2.1 startup recovery are retained.
+Download **Codex-Portraits-Windows-1.3.1.zip**, extract the entire ZIP and follow START-HERE.txt. For existing portable installs, disable portraits, preserve only effects.json and appearance.json as described in the guide, fully quit Codex, uninstall the previous portable version and install this one. Setup refuses to overwrite a current install. GitHub’s automatic source archives require a build.
 
-## Install or upgrade
-
-Download **Codex-Portraits-Windows-1.3.0.zip**, extract the entire archive and follow START-HERE.txt. GitHub's automatic source archives require a build and are not the installable package. For an existing portable install, disable portraits, preserve only effects.json and appearance.json as described in START-HERE.txt, fully quit Codex, uninstall the previous portable version and install this one. Setup refuses to overwrite a current install.
-
-The release includes a SHA-256 checksum and ZIP validation report. See VALIDATION.json for current package tests and labeled historical checks. Windows x64 only, tested with Codex 26.1201.5006.0; no second physical device or Windows sign-in reboot test. Unofficial customization; third-party credits and notices remain included.
+Includes a before/after preview, source, updated validation, SHA-256 checksum and ZIP integrity report. See VALIDATION.json for fresh checks and labeled historical coverage. Windows x64 only, tested with Codex 26.1201.5006.0; no second physical device or Windows sign-in reboot test. Unofficial customization; existing credits and third-party notices apply.

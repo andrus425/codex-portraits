@@ -22,11 +22,18 @@ function createPortraitModelBackdrop(container,assets) {
     const cx=eyes?1000*(eyes[0][0]+eyes[1][0])/2:500;
     const ey=eyes?h*(eyes[0][1]+eyes[1][1])/2:h*.30;
     const distance=eyes?1000*Math.abs(eyes[1][0]-eyes[0][0]):170;
-    const d=Math.max(145,Math.min(240,distance));
+    // Wide portraits can provide calibration in their theme. Untuned themes
+    // keep the original layout; Astra keeps its established constellation sky.
+    const tuning=next!=='astra'&&geometry.layout&&typeof geometry.layout==='object'?geometry.layout:null;
+    const bounded=(value,base,min,max)=>typeof value==='number'&&Number.isFinite(value)?Math.max(min,Math.min(max,value)):base;
+    const scale=bounded(tuning?.scale,1,.4,1.3);
+    const maskScale=bounded(tuning?.maskScale,1,.4,1.3);
+    const offsetX=bounded(tuning?.offsetX,.21,-.35,.35);
+    const d=Math.max(145*maskScale,Math.min(240*maskScale,distance));
     const cy=ey+d*.12,rx=d*1.72,ry=d*2.02;
     const bodyY=cy+ry*.80;
     const body=`M0 ${h}V${bodyY+d*.85}Q${cx-d*2.8} ${bodyY+d*.25} ${cx-d*.8} ${bodyY}Q${cx} ${bodyY+d*.36} ${cx+d*.8} ${bodyY}Q${cx+d*2.8} ${bodyY+d*.25} 1000 ${bodyY+d*.85}V${h}Z`;
-    const key=JSON.stringify([next,size,eyes??null]);
+    const key=JSON.stringify([next,size,eyes??null,tuning?[scale,maskScale,offsetX]:null]);
     node.style.opacity=String(next==='astra'?Math.min(.94,opacity*1.42):Math.min(.76,opacity*1.08));
     if(key===signature)return;
     signature=key;family=next;rasterLoaded=false;artwork=null;starCount=0;
@@ -37,7 +44,7 @@ function createPortraitModelBackdrop(container,assets) {
     const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 1000 ${h}`);
     svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
     svg.style.cssText='position:absolute;inset:0;width:100%;height:100%;opacity:1;overflow:visible';
-    const x=710,y=Math.max(240,ey-d*.45),r=310;
+    const x=tuning?cx+1000*offsetX:710,y=Math.max(240*scale,ey-d*.45),r=310*scale;
     const defs=`<defs>
       <filter id="mb-soft"><feGaussianBlur stdDeviation="17"/></filter>
       <mask id="mb-person" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="${h}"><rect width="1000" height="${h}" fill="white"/><g fill="black" filter="url(#mb-soft)"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/><path d="${body}"/></g></mask>

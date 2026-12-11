@@ -165,7 +165,7 @@ function installCodexPortrait(config) {
       modelBackdrop??=createPortraitModelBackdrop(visual,config.modelBackgroundAssets);
       // Keep beams above the celestial artwork; the portrait face is masked out.
       if(laser.nextSibling)visual.append(laser);
-      modelBackdrop.set(modelFamily,{size:config.frameSizes?.[frame],eyes:config.eyes?.[frame]},innerWidth<=750?Math.min(opacity,.34):opacity);
+      modelBackdrop.set(modelFamily,{size:config.frameSizes?.[frame],eyes:config.eyes?.[frame],layout:config.modelBackgroundLayout},innerWidth<=750?Math.min(opacity,.34):opacity);
     }else{modelBackdrop?.dispose();modelBackdrop=null;}
     const speed=fastMode(selector);
     const laserVisible=speed.enabled && !!laser.querySelector('ellipse');

@@ -1,0 +1,50 @@
+{
+  "scope": "Original-device local validation before portable release port",
+  "results": [
+    {
+      "test": "Installed Ligi layout shows the selected Sol artwork at the corrected size",
+      "pass": true
+    },
+    {
+      "test": "All previous appearance preferences retained",
+      "pass": true
+    },
+    {
+      "test": "Settings toggle is checked and the panel fits without horizontal overflow",
+      "pass": true
+    },
+    {
+      "test": "Live Off toggle removes layer and persists without closing settings",
+      "pass": true
+    },
+    {
+      "test": "Live On toggle restores one Sun layer and persists",
+      "pass": true
+    },
+    {
+      "test": "Disable/Enable clears helper DOM and restores saved model-background preference",
+      "pass": true
+    },
+    {
+      "test": "Actual rollback restores all three original source/theme files byte-for-byte and the previous Ligi layout",
+      "pass": true
+    },
+    {
+      "test": "Reinstall succeeds, preserving native model/reasoning/Fast, person, logos, icons and running Codex PID",
+      "pass": true
+    },
+    {
+      "test": "Public Git checkout remains clean at v1.3.0; no commit, push or release created",
+      "pass": true
+    }
+  ],
+  "geometry": {
+    "unchangedComparisons": 126,
+    "adjustedComparisons": 18,
+    "allOtherPeopleAndAstraIdentical": true,
+    "completedUtc": "2026-12-11T07:15:20.829Z"
+  },
+  "normalAppClosed": false,
+  "physicalSecondDeviceTested": false,
+  "completedUtc": "2026-12-11T07:16:40.283Z"
+}

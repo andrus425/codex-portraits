@@ -11,7 +11,7 @@ The portraits and miniature characters are generated or stylized interpretations
 ## Install
 
 1. Use **Windows 10/11 x64** with the Codex desktop app installed. Open Codex and sign in once, then quit it completely.
-2. Download `Codex-Portraits-Windows-1.3.0.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
+2. Download `Codex-Portraits-Windows-1.3.1.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
 3. Run **`Setup.cmd`**. For automatic launch at Windows sign-in, use `Setup-with-startup.cmd` instead.
 4. Open Codex through the new **Codex with Portraits** shortcut. For taskbar launches, pin this launcher using the instructions in [START-HERE.txt](START-HERE.txt).
 5. Choose a person with the portrait picker and adjust effects in **Portrait Settings**.
@@ -68,6 +68,12 @@ Sun, Earth and Moon are pre-generated transparent PNGs bundled with the helper. 
 
 [View the Ultra reasoning comparison](docs/Model-backgrounds-ultra.png). Both previews use the original portraits in the leftmost column. Family detection reads only the native composer model-label marker, never chat message text.
 
+## Ligi background alignment (v1.3.1)
+
+Ligi uses wider framing than the closer portraits. His Moon, Sun and Earth now use a smaller scale, head-relative placement and a tighter face/shoulder mask across all six reasoning images. The other five people and Ligi’s Astra stars keep their existing layouts. The portrait PNGs, eye coordinates and yellow accent are unchanged.
+
+[View the before/after comparison](docs/Ligi-background-layout.png). The Model-themed background toggle remains optional and off by default.
+
 ## Startup recovery (v1.2.1)
 
 The launcher now activates an already-running window, verifies its local portrait connection, and gracefully restarts a background instance that started without portrait support. If an open window needs a restart, it asks first and defaults to No. There is no five-minute wait or forced Codex shutdown. Avoid enabling both the native Codex Windows-startup entry and the portrait startup shortcut.
@@ -106,11 +112,11 @@ To run the model-background renderer fixture against a running Codex test profil
 
 This release was checked against **Codex 26.1201.5006.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
 
-The v1.3.0 release passed **82 current checks**, including **168 person/reasoning/model combinations**, fresh setup/uninstall fixtures, portrait/Fast regressions and startup regressions. Historical v1.2.0 and v1.2.1 records remain labeled and were not rerun in full. The release also includes a separate final ZIP integrity report. A second physical PC, other operating systems and a Windows sign-in reboot have not been tested. See [VALIDATION.json](VALIDATION.json) and [validation scope](docs/VALIDATION.txt).
+The v1.3.1 release passed **53 current checks**, including **168 person/reasoning/model combinations**, fresh setup/uninstall fixtures and Ligi reasoning/Fast regressions. Comparisons cover **18 corrected Ligi frame/planet layouts** and **126 identical SVG outputs** for the other five people and Ligi Astra against v1.3.0. Historical release records remain labeled and were not rerun in full. The release includes a separate final ZIP integrity report. A second physical PC, other operating systems and a Windows sign-in reboot have not been tested. See [VALIDATION.json](VALIDATION.json) and [validation scope](docs/VALIDATION.txt).
 
 The launcher uses a local, loopback-only Electron debugging connection while the helper is enabled. Helpers are unsigned local binaries; source is included. No Codex account, login session, chats, raw reference photos or machine-specific rollback backups are distributed here.
 
-The v1.3.0 model-background checks are recorded in [VALIDATION.json](VALIDATION.json). Historical validation records are retained and labeled; tests against the current package are listed separately.
+Current release checks are recorded in [VALIDATION.json](VALIDATION.json). Historical validation records are retained and labeled; tests against the current package are listed separately.
 
 ## Source layout
 
@@ -120,7 +126,7 @@ The v1.3.0 model-background checks are recorded in [VALIDATION.json](VALIDATION.
 - `tools/`: source validation and portable-package build script.
 - `PACKAGE-FILES.json`: explicit release-file allowlist.
 
-The portable runtime includes the v1.2.0 icon library, v1.2.1 startup recovery, and v1.3.0 model backgrounds. Other customizations installed separately on the development machine are outside this release.
+The portable runtime includes the v1.2.0 icon library, v1.2.1 startup recovery, v1.3.0 model backgrounds and v1.3.1 Ligi alignment. Other customizations installed separately on the development machine are outside this release.
 
 ## Credits and licensing
 

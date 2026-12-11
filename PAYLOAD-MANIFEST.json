@@ -306,8 +306,8 @@
   },
   {
     "file": "portrait-model-background.js",
-    "bytes": 5368,
-    "sha256": "11fd306164c1cc3322f2241fcda211b3825e4463c795ead4e81d0e816c7143af"
+    "bytes": 6015,
+    "sha256": "5ff850f0e20012de3a3ceb9cb169a4908d8daded0ae645d905ae1db125764f1b"
   },
   {
     "file": "portrait-particles.js",
@@ -366,8 +366,8 @@
   },
   {
     "file": "portrait.js",
-    "bytes": 13389,
-    "sha256": "f48d8ebd0e67efa796095f379f74da3c646009352b341459019692fd18ef235d"
+    "bytes": 13425,
+    "sha256": "ea2182fe3bab2d277e4207e802cd263900ad9c405cfe40970b18c1d9ed93c701"
   },
   {
     "file": "Portrait.Startup.ps1",
@@ -386,8 +386,8 @@
   },
   {
     "file": "README.txt",
-    "bytes": 10108,
-    "sha256": "69dcc9f33ae79f489dde48c0249424861818e2254cf282554149f133d8d6b8cf"
+    "bytes": 10436,
+    "sha256": "02ff39426e3248addae672771e08963ee438c7e4cd72efb42bed1d69334e6c18"
   },
   {
     "file": "runtime/NODE-LICENSE.txt",
@@ -431,8 +431,8 @@
   },
   {
     "file": "themes/ligi.json",
-    "bytes": 1326,
-    "sha256": "6fa2f8e10a8c8706c36e028b3647d823c78072387ee4d49b1989e4943b7a344b"
+    "bytes": 1422,
+    "sha256": "5e7b375a18a3ce269c1c74ef48c1f8f338e3286279a94ae6a2eaf5d34616eec6"
   },
   {
     "file": "themes/varro.json",

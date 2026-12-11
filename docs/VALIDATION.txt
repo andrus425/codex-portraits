@@ -1,25 +1,26 @@
-PORTABLE PACKAGE VALIDATION - v1.3.0
+PORTABLE PACKAGE VALIDATION - v1.3.1
 
-82 current source/staged-package checks passed, 0 failures.
+53 current checks passed, 0 failures.
 
 16 model-background fixture checks cover 168 person/reasoning/model
 combinations and all three generated PNGs decoding in the renderer.
-9 startup regression fixtures passed.
-13 fresh isolated setup/uninstall checks passed, including celestial file
+21 Ligi portrait reasoning/Fast/masking/cleanup checks passed.
+13 fresh isolated setup/uninstall checks passed, including calibration
 installation, manifest hashes and the default-off model-background setting.
-21 Kiisler and 22 Emil portrait reasoning/Fast/masking/cleanup checks passed.
-1 portable controller test compiled the actual reload hook and verified all
-three generated PNGs are embedded exactly.
+1 portable controller test compiled the Ligi reload hook and verified the
+calibration and exact generated PNGs are embedded.
+2 comparison groups cover all 18 Ligi frame/planet calibrations and 126
+identical SVG outputs for the other five people and Ligi Astra.
+Comparison baseline is the published v1.3.0 source.
 
-Normal signed-in Codex remained open. Fixture setup used disposable paths and
-mocked app detection, with real filesystem, Windows shortcut APIs and isolated
-SQLite/JSON pet preference restoration. Rendering used isolated frames. The
-original-device live feature tests are labeled separately in docs.
+Normal signed-in Codex remained open. Setup used disposable paths and mocked
+app detection, with real filesystem, Windows shortcut APIs and isolated native
+pet-preference restoration. Rendering used isolated frames. The original-
+device live feature tests are labeled separately in docs.
 
-The full historical v1.2.0 (95 checks) and v1.2.1 (20 checks) reports remain
-available under docs/release-validation, and were not rerun in full.
-The final ZIP is extracted and checked for safe paths, CRC and every hash; its
-separate validation JSON and checksum are attached to the GitHub release.
+Historical v1.2.0, v1.2.1 and v1.3.0 records remain under
+docs/release-validation and were not rerun in full. Final ZIP paths, CRC and
+every file hash are checked in the separate release-asset validation JSON.
 
 Tested app layout: Codex 26.1201.5006.0 on Windows x64. No second physical
 device, other operating system or Windows sign-in reboot test was performed.

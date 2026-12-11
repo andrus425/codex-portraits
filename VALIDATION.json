@@ -1,7 +1,7 @@
 {
   "product": "CodexPortraitsPortable",
-  "version": "1.3.0",
-  "completedUtc": "2026-12-10T10:03:40.827Z",
+  "version": "1.3.1",
+  "completedUtc": "2026-12-11T07:21:19.489Z",
   "groups": [
     {
       "label": "model-background renderer",
@@ -86,107 +86,7 @@
       ]
     },
     {
-      "label": "startup regression",
-      "passed": 9,
-      "results": [
-        {
-          "test": "Exact executable and quoted profile match excludes sibling profiles, renderers and unrelated executables",
-          "pass": true
-        },
-        {
-          "test": "Alternate Windows profile quoting and Unicode are supported",
-          "pass": true
-        },
-        {
-          "test": "Cold launch requests debug-enabled Codex once and attaches one hidden helper",
-          "pass": true
-        },
-        {
-          "test": "An existing non-debug app requests a normal restart and relaunches with portrait flags without a five-minute wait",
-          "pass": true
-        },
-        {
-          "test": "Declining an open-window restart does not replace the app or start a portrait controller",
-          "pass": true
-        },
-        {
-          "test": "Warm launch activates the existing window instead of leaving it hidden",
-          "pass": true
-        },
-        {
-          "test": "A healthy existing controller is reused while the app window is still activated",
-          "pass": true
-        },
-        {
-          "test": "Ambiguous app matches are rejected without choosing a process to close",
-          "pass": true
-        },
-        {
-          "test": "Native restart path passes zero force flags to Windows Restart Manager",
-          "pass": true
-        }
-      ]
-    },
-    {
-      "label": "isolated setup and uninstall",
-      "passed": 13,
-      "results": [
-        {
-          "test": "CheckOnly validates without installing or writing state",
-          "pass": true
-        },
-        {
-          "test": "Fresh isolated install detects per-device paths, supports spaces/Unicode, creates selected person and clean state",
-          "pass": true
-        },
-        {
-          "test": "Every installed payload file matches the SHA-256 manifest; all celestial assets installed, model backgrounds off by default",
-          "pass": true
-        },
-        {
-          "test": "Repeat setup refuses to overwrite an existing installation",
-          "pass": true
-        },
-        {
-          "test": "Setup and full uninstall refuse an active Codex process without closing it",
-          "pass": true
-        },
-        {
-          "test": "Manifest paths cannot escape the installation root",
-          "pass": true
-        },
-        {
-          "test": "Symbolic-link/junction traversal is refused and outside files stay untouched",
-          "pass": true
-        },
-        {
-          "test": "A transient Windows file lock is retried successfully before removal",
-          "pass": true
-        },
-        {
-          "test": "Tampered payload is rejected before installation",
-          "pass": true
-        },
-        {
-          "test": "Actual Windows shortcuts are created with launcher arguments and existing shortcuts are protected",
-          "pass": true
-        },
-        {
-          "test": "Real uninstall restores isolated native SQLite/JSON pet preference, deletes owned files/links and preserves user files, retargeted links and profile/home",
-          "pass": true
-        },
-        {
-          "test": "Clean uninstall removes the complete tracked installation without recursive deletion",
-          "pass": true
-        },
-        {
-          "test": "KeepFiles removes integration while retaining a disabled runtime and preferences",
-          "pass": true
-        }
-      ]
-    },
-    {
-      "label": "portrait reasoning/Fast regression (Kiisler)",
+      "label": "Ligi reasoning/Fast/masking regression",
       "passed": 21,
       "results": [
         {
@@ -306,8 +206,8 @@
             660
           ],
           "geometry": {
-            "width": 460,
-            "height": 690,
+            "width": 275.20001220703125,
+            "height": 412.8000183105469,
             "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
             "composite": "intersect, intersect"
           },
@@ -338,163 +238,65 @@
       ]
     },
     {
-      "label": "portrait reasoning/Fast regression (Emil)",
-      "passed": 22,
+      "label": "isolated setup and uninstall",
+      "passed": 13,
       "results": [
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": false,
-          "frame": 0,
+          "test": "CheckOnly validates without installing or writing state",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": true,
-          "frame": 0,
+          "test": "Fresh isolated install detects per-device paths, supports spaces/Unicode, creates selected person and clean state",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": false,
-          "frame": 1,
+          "test": "Every installed payload file matches the manifest, includes Ligi calibration, and keeps model backgrounds off by default",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": true,
-          "frame": 1,
+          "test": "Repeat setup refuses to overwrite an existing installation",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": false,
-          "frame": 2,
+          "test": "Setup and full uninstall refuse an active Codex process without closing it",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": true,
-          "frame": 2,
+          "test": "Manifest paths cannot escape the installation root",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": false,
-          "frame": 3,
+          "test": "Symbolic-link/junction traversal is refused and outside files stay untouched",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": true,
-          "frame": 3,
+          "test": "A transient Windows file lock is retried successfully before removal",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": false,
-          "frame": 4,
+          "test": "Tampered payload is rejected before installation",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": true,
-          "frame": 4,
+          "test": "Actual Windows shortcuts are created with launcher arguments and existing shortcuts are protected",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": false,
-          "frame": 5,
+          "test": "Real uninstall restores isolated native SQLite/JSON pet preference, deletes owned files/links and preserves user files, retargeted links and profile/home",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": true,
-          "frame": 5,
+          "test": "Clean uninstall removes the complete tracked installation without recursive deletion",
           "pass": true
         },
         {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": false,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": true,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "white accent uses pure white laser glow, cores and beam stops",
-          "pass": true
-        },
-        {
-          "test": "daybreak indicator does not activate lasers",
-          "pass": true
-        },
-        {
-          "test": "native explicit fast attribute follows true and false",
-          "pass": true
-        },
-        {
-          "test": "single layer and pointer passes through portrait and lasers",
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            430,
-            660
-          ],
-          "geometry": {
-            "width": 460,
-            "height": 690,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            1000,
-            750
-          ],
-          "geometry": {
-            "width": 460,
-            "height": 690,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "unknown effort hides decoration",
-          "pass": true
-        },
-        {
-          "test": "uninstall removes decoration, observer and API without changing host style",
+          "test": "KeepFiles removes integration while retaining a disabled runtime and preferences",
           "pass": true
         }
       ]
     },
     {
-      "label": "portable controller injection",
+      "label": "portable Ligi controller injection",
       "passed": 1,
       "results": [
         {
@@ -502,12 +304,28 @@
           "pass": true
         }
       ]
+    },
+    {
+      "label": "layout comparison against v1.3.0",
+      "passed": 2,
+      "results": [
+        {
+          "test": "All 18 Ligi frame/planet combinations use corrected size and face exclusion",
+          "pass": true
+        },
+        {
+          "test": "All 126 other-person and Astra SVG outputs match v1.3.0 exactly",
+          "pass": true
+        }
+      ]
     }
   ],
-  "totalPassed": 82,
+  "totalPassed": 53,
   "failures": 0,
   "modelReasoningPersonCombinations": 168,
-  "generatedTransparentPngs": 3,
+  "ligiCelestialCalibrationsChecked": 18,
+  "unchangedSvgComparisons": 126,
+  "comparisonBaseline": "v1.3.0 (61d7b16eeb598815c0ef8ed523f68316e9f00e83)",
   "normalAppClosed": false,
   "physicalSecondDeviceTested": false,
   "windowsSignInRebootTested": false,
@@ -523,8 +341,13 @@
       "version": "1.2.1",
       "path": "docs/release-validation/VALIDATION-1.2.1.json",
       "notRerunInFull": true
+    },
+    {
+      "version": "1.3.0",
+      "path": "docs/release-validation/VALIDATION-1.3.0.json",
+      "notRerunInFull": true
     }
   ],
-  "developmentLiveValidation": "docs/Model-backgrounds-development-VALIDATION.json",
+  "developmentLiveValidation": "docs/Ligi-layout-development-VALIDATION.json",
   "archiveIntegrityValidation": "Attached to release after final ZIP build"
 }

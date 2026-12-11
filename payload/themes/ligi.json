@@ -97,5 +97,10 @@
         0.181640625
       ]
     ]
-  ]
+  ],
+  "modelBackgroundLayout": {
+    "scale": 0.56,
+    "offsetX": 0.125,
+    "maskScale": 0.6
+  }
 }
