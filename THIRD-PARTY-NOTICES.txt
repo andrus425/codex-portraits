@@ -39,3 +39,12 @@ reference datasets. No external reference image or astronomy agency credit is
 claimed. Original generated pixels/alpha are preserved. Full prompts:
 docs/prompts/celestial-backgrounds.json. Asset hashes:
 docs/provenance/CELESTIAL-ASSETS.json. Astra stars are code-drawn local SVG.
+
+Persistent portraits (v1.4.0): six new transparent PNGs were generated with the
+built-in OpenAI imagegen tool on 14 December 2026, using the existing Ultra
+portraits as likeness/framing references. Helme was edited to use the EKRE
+cornflower motif, with the cap emblem in the existing Emil art as symbol
+reference. Prior source/reference terms continue to apply. These are stylized
+interpretations, not real costumes or endorsements. Prompts are in
+docs/prompts/persistent-portraits.json; asset hashes and eye metadata are in
+docs/provenance/PERSISTENT-*.json. Generated pixels and alpha are preserved.

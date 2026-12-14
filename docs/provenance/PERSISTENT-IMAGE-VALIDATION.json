@@ -1,0 +1,86 @@
+[
+  {
+    "person": "kiisler",
+    "file": "kiisler-persistent.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  },
+  {
+    "person": "liang",
+    "file": "liang-persistent.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  },
+  {
+    "person": "helme",
+    "file": "helme-persistent.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  },
+  {
+    "person": "emil",
+    "file": "emil-persistent.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  },
+  {
+    "person": "varro",
+    "file": "varro-persistent.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  },
+  {
+    "person": "ligi",
+    "file": "ligi-persistent.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "distinctFromUltra": true,
+    "previousMetadataUnchanged": true
+  }
+]

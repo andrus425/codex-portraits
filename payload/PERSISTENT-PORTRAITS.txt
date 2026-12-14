@@ -1,0 +1,12 @@
+UNIQUE PERSISTENT PORTRAITS
+
+All six people have seven reasoning images. Persistent uses a separate image
+from Ultra, including with GPT-6.3 Astra. Helme uses the EKRE cornflower.
+Native model/reasoning/Fast choices are not changed. The 36 earlier images and
+particle intensities are preserved; the new stage stays within the prior cap.
+Five-person Fast laser support and model-background controls are retained.
+
+Disable portraits removes the integration. Fully quit Codex before Uninstall
+or upgrading. Per-device rollback snapshots from the development machine are
+not distributed. See START-HERE.txt for setup, migration and the current native
+pet visibility compatibility limitation.

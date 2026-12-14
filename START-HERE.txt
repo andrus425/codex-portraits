@@ -1,5 +1,5 @@
 CODEX PORTRAITS - WINDOWS PORTABLE SETUP
-Version 1.3.1 - 11 December 2026
+Version 1.4.0 - 14 December 2026
 
 QUICK SETUP
 
@@ -41,8 +41,8 @@ INCLUDED
 
 Six people: Siim Valmar Kiisler (latest likeness update, Parempoolsed orange),
 Liang (blue), Martin Helme (blue), Emil Furstenberg (white), Varro Vooglaid
-(SAPTK red), and Jurgen Ligi (official Reformierakond yellow #FFE200). Each has six reasoning portraits and a 36-pose animated companion.
-Reasoning-level mapping: Low/Light, Medium, High, Extra High, Max, Ultra/Persistent.
+(SAPTK red), and Jurgen Ligi (official Reformierakond yellow #FFE200). Each has seven reasoning portraits and a 36-pose animated companion.
+Reasoning-level mapping: Low/Light, Medium, High, Extra High, Max, Ultra, Persistent.
 The original Liang artwork supplies his own high-level costume progression.
 
 Portrait Settings includes opacity/size, idle fade, optional accent particles,
@@ -149,7 +149,7 @@ Codex profile/home, or pet-session.json: those belong to one PC/account.
 
 CONTENTS AND SOURCES
 
-payload\ contains the complete runtime source, 36 portraits, six local pet
+payload\ contains the complete runtime source, 42 portraits, six local pet
 atlases, the launcher/watcher source and binaries, Node, and art attribution.
 docs\ contains provenance, generation prompts, previews and test information.
 PAYLOAD-MANIFEST.json and PACKAGE-MANIFEST.json record SHA-256 file hashes.
@@ -175,3 +175,21 @@ Ligi uses a smaller, head-relative Moon/Sun/Earth and a tighter face/shoulder
 mask to match his wider portrait framing. All six reasoning images are
 covered. Other people and Astra retain their existing layouts. The same
 Model-themed background toggle, Disable and Uninstall controls apply.
+
+UNIQUE PERSISTENT PORTRAITS (v1.4.0)
+
+Persistent uses a distinct seventh image for every person. Ultra retains its
+previous image. Select GPT-6.3 Astra or another model supporting Persistent,
+then select Persistent normally. Helme uses the EKRE cornflower in this stage.
+All images are bundled locally; no API key or image generation is needed.
+The optional model-themed backdrop, accents and previous particle intensity
+remain independent. The usual Disable and Uninstall controls still apply.
+
+PET COMPATIBILITY ON THE CURRENT APP
+
+Native pet visibility requests time out on the development installation with
+Codex 26.1209.5187.0. Portraits work independently. This release does not repair
+the pet protocol. Existing recovery snapshots were preserved locally. Fully
+quit Codex before upgrading/uninstalling, and retain any pending preference
+backup until the normal recovery flow succeeds. Do not copy another device's
+state, connection or preference-recovery files into this installation.

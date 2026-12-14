@@ -11,7 +11,7 @@ The portraits and miniature characters are generated or stylized interpretations
 ## Install
 
 1. Use **Windows 10/11 x64** with the Codex desktop app installed. Open Codex and sign in once, then quit it completely.
-2. Download `Codex-Portraits-Windows-1.3.1.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
+2. Download `Codex-Portraits-Windows-1.4.0.zip` from [Releases](https://github.com/andrus425/codex-portraits/releases/latest) and extract the **entire** ZIP.
 3. Run **`Setup.cmd`**. For automatic launch at Windows sign-in, use `Setup-with-startup.cmd` instead.
 4. Open Codex through the new **Codex with Portraits** shortcut. For taskbar launches, pin this launcher using the instructions in [START-HERE.txt](START-HERE.txt).
 5. Choose a person with the portrait picker and adjust effects in **Portrait Settings**.
@@ -23,8 +23,8 @@ The release includes Node.js; no separate Node, Python, npm install, API key or 
 ## Features
 
 - Optional model-themed Moon, Sun, Earth or brighter constellation backgrounds.
-- Six reasoning portraits per person: Low/Light, Medium, High, Extra High, Max and Ultra/Persistent.
-- Fast-mode laser eyes for the generated portrait sets.
+- Seven reasoning portraits per person: Low/Light, Medium, High, Extra High, Max, Ultra and a distinct Persistent stage.
+- Fast-mode laser eyes for the five previously supported portrait sets, including their new Persistent images.
 - Portrait opacity and size controls, idle fade, optional accent particles, and particle density/speed sliders.
 - Person-colored buttons, borders, links and hover glow, with an intensity slider.
 - **28 subagent emblems per person**: 168 designs, each with dark/light artwork. Stable native avatar-slot assignments and an on/off toggle.
@@ -50,6 +50,14 @@ The release includes Node.js; no separate Node, Python, npm install, API key or 
 </details>
 
 Codex determines which models, reasoning levels, Fast options and native pet features are available to your account. The customization follows those settings; it does not unlock them. Two agents that share the same native avatar slot may still share an emblem.
+
+## Unique Persistent portraits (v1.4.0)
+
+Persistent now has its own seventh portrait for all six people, including when using GPT-6.3 Astra. Ultra retains its original image. Helme’s new design uses the EKRE cornflower on the clasp, armor and main background emblem. All original 36 portrait images, earlier particle intensities and the existing model-background options are retained. The library now contains **42 portraits**.
+
+![Ultra and Persistent portrait comparison](docs/Ultra-vs-Persistent.png)
+
+Choose a model supporting Persistent and select that reasoning level normally. Astra stars appear when Model-themed background is enabled. No native model/reasoning setting is changed, and all required images are bundled locally. Existing Disable and Uninstall controls apply.
 
 ## Model backgrounds (v1.3.0)
 
@@ -106,13 +114,17 @@ To check the source tree with an existing Node installation:
 node .\tools\verify-source.cjs
 ```
 
-To run the model-background renderer fixture against a running Codex test profile with local debugging enabled, set `CODEX_PORTRAIT_TEST_PROFILE` to that profile and run `node .\tools\test-model-backgrounds.cjs`. It uses a temporary off-screen frame, leaves native selections alone, and writes reports/previews only under `.cache`.
+To run the model-background renderer fixture against a running Codex test profile with local debugging enabled, set `CODEX_PORTRAIT_TEST_PROFILE` to that profile and run `node .\tools\test-model-backgrounds.cjs`. It uses a temporary off-screen frame, leaves native selections alone, and writes reports only under `.cache`.
+
+## Current pet compatibility
+
+On the development installation with **Codex 26.1209.5187.0**, native pet visibility requests time out. Portrait rendering works independently, but native pet visibility is not verified on this version. The original pet-preference recovery snapshot was preserved during local development; this release does not repair the pet protocol. Fully quit Codex before upgrading or uninstalling, following START-HERE.txt.
 
 ## Compatibility and validation
 
-This release was checked against **Codex 26.1201.5006.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
+Portrait rendering for this release was checked against **Codex 26.1209.5187.0** on Windows x64. macOS, Linux and Windows ARM64 are not supported. Future Codex UI changes may need an updated avatar allowlist or selectors; disable the customization if an app update breaks it.
 
-The v1.3.1 release passed **53 current checks**, including **168 person/reasoning/model combinations**, fresh setup/uninstall fixtures and Ligi reasoning/Fast regressions. Comparisons cover **18 corrected Ligi frame/planet layouts** and **126 identical SVG outputs** for the other five people and Ligi Astra against v1.3.0. Historical release records remain labeled and were not rerun in full. The release includes a separate final ZIP integrity report. A second physical PC, other operating systems and a Windows sign-in reboot have not been tested. See [VALIDATION.json](VALIDATION.json) and [validation scope](docs/VALIDATION.txt).
+The v1.4.0 release passed **96 current checks**, including **216 person/reasoning/model combinations**, all 42 image decodes, full-asset reasoning/Fast regressions and isolated setup/uninstall tests. All original 36 portrait blobs and earlier-stage metadata match v1.3.1. Earlier release reports are labeled historical and were not rerun in full. The release includes a separate final ZIP integrity report. A second physical PC, other operating systems and a Windows sign-in reboot have not been tested. See [VALIDATION.json](VALIDATION.json), [validation scope](docs/VALIDATION.txt) and the pet compatibility note above.
 
 The launcher uses a local, loopback-only Electron debugging connection while the helper is enabled. Helpers are unsigned local binaries; source is included. No Codex account, login session, chats, raw reference photos or machine-specific rollback backups are distributed here.
 
@@ -126,7 +138,7 @@ Current release checks are recorded in [VALIDATION.json](VALIDATION.json). Histo
 - `tools/`: source validation and portable-package build script.
 - `PACKAGE-FILES.json`: explicit release-file allowlist.
 
-The portable runtime includes the v1.2.0 icon library, v1.2.1 startup recovery, v1.3.0 model backgrounds and v1.3.1 Ligi alignment. Other customizations installed separately on the development machine are outside this release.
+The portable runtime includes the v1.2.0 icon library, v1.2.1 startup recovery, v1.3.0 model backgrounds, v1.3.1 Ligi alignment and v1.4.0 Persistent portraits. Other customizations installed separately on the development machine are outside this release.
 
 ## Credits and licensing
 

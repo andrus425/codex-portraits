@@ -1,10 +1,10 @@
 {
   "product": "CodexPortraitsPortable",
-  "version": "1.3.1",
-  "completedUtc": "2026-12-11T07:21:19.489Z",
+  "version": "1.4.0",
+  "completedUtc": "2026-12-14T15:19:22.614Z",
   "groups": [
     {
-      "label": "model-background renderer",
+      "label": "Persistent and model-background renderer",
       "passed": 16,
       "results": [
         {
@@ -16,40 +16,40 @@
           "pass": true
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "kiisler",
-          "combinations": 28
+          "combinations": 36
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "liang",
-          "combinations": 28
+          "combinations": 36
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "helme",
-          "combinations": 28
+          "combinations": 36
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "emil",
-          "combinations": 28
+          "combinations": 36
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "varro",
-          "combinations": 28
+          "combinations": 36
         },
         {
-          "test": "All four families track native marker across seven reasoning modes; one layer, face exclusion and unchanged portrait",
+          "test": "Distinct Persistent stage, all model families, old-stage particle levels and Fast laser behavior",
           "pass": true,
           "person": "ligi",
-          "combinations": 28
+          "combinations": 36
         },
         {
           "test": "Unsupported family leaves original portrait with no backdrop node",
@@ -76,7 +76,7 @@
           "pass": true
         },
         {
-          "test": "Rendered real Kiisler, Varro and opaque Liang comparison artwork in an isolated frame",
+          "test": "Actual selected model, reasoning and person were not changed while testing GPT-6.3 Astra Persistent",
           "pass": true
         },
         {
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "label": "Ligi reasoning/Fast/masking regression",
+      "label": "helme reasoning/Fast/masking regression",
       "passed": 21,
       "results": [
         {
@@ -177,14 +177,322 @@
           "test": "reasoning and fast-mode combination",
           "effort": "persistent",
           "fast": false,
-          "frame": 5,
+          "frame": 6,
           "pass": true
         },
         {
           "test": "reasoning and fast-mode combination",
           "effort": "persistent",
           "fast": true,
+          "frame": 6,
+          "pass": true
+        },
+        {
+          "test": "daybreak indicator does not activate lasers",
+          "pass": true
+        },
+        {
+          "test": "native explicit fast attribute follows true and false",
+          "pass": true
+        },
+        {
+          "test": "single layer and pointer passes through portrait and lasers",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            430,
+            660
+          ],
+          "geometry": {
+            "width": 275.20001220703125,
+            "height": 412.8000183105469,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            1000,
+            750
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "unknown effort hides decoration",
+          "pass": true
+        },
+        {
+          "test": "uninstall removes decoration, observer and API without changing host style",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "emil reasoning/Fast/masking regression",
+      "passed": 22,
+      "results": [
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": false,
+          "frame": 0,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": true,
+          "frame": 0,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": false,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": true,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": false,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": true,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": false,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": true,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": false,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": true,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": false,
           "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": false,
+          "frame": 6,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": true,
+          "frame": 6,
+          "pass": true
+        },
+        {
+          "test": "white accent uses pure white laser glow, cores and beam stops",
+          "pass": true
+        },
+        {
+          "test": "daybreak indicator does not activate lasers",
+          "pass": true
+        },
+        {
+          "test": "native explicit fast attribute follows true and false",
+          "pass": true
+        },
+        {
+          "test": "single layer and pointer passes through portrait and lasers",
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            430,
+            660
+          ],
+          "geometry": {
+            "width": 275.20001220703125,
+            "height": 412.8000183105469,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "feather mask remains tight to artwork after host resize",
+          "hostSize": [
+            1000,
+            750
+          ],
+          "geometry": {
+            "width": 460,
+            "height": 690,
+            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
+            "composite": "intersect, intersect"
+          },
+          "pass": true
+        },
+        {
+          "test": "unknown effort hides decoration",
+          "pass": true
+        },
+        {
+          "test": "uninstall removes decoration, observer and API without changing host style",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "ligi reasoning/Fast/masking regression",
+      "passed": 21,
+      "results": [
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": false,
+          "frame": 0,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "low",
+          "fast": true,
+          "frame": 0,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": false,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "medium",
+          "fast": true,
+          "frame": 1,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": false,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "high",
+          "fast": true,
+          "frame": 2,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": false,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "xhigh",
+          "fast": true,
+          "frame": 3,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": false,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "max",
+          "fast": true,
+          "frame": 4,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": false,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "ultra",
+          "fast": true,
+          "frame": 5,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": false,
+          "frame": 6,
+          "pass": true
+        },
+        {
+          "test": "reasoning and fast-mode combination",
+          "effort": "persistent",
+          "fast": true,
+          "frame": 6,
           "pass": true
         },
         {
@@ -250,7 +558,7 @@
           "pass": true
         },
         {
-          "test": "Every installed payload file matches the manifest, includes Ligi calibration, and keeps model backgrounds off by default",
+          "test": "Every installed payload hash matches; all six Persistent assets, seventh stage and Ligi calibration are installed",
           "pass": true
         },
         {
@@ -296,7 +604,7 @@
       ]
     },
     {
-      "label": "portable Ligi controller injection",
+      "label": "portable Helme Persistent controller injection",
       "passed": 1,
       "results": [
         {
@@ -306,31 +614,41 @@
       ]
     },
     {
-      "label": "layout comparison against v1.3.0",
+      "label": "portrait asset and historical-stage regression",
       "passed": 2,
       "results": [
         {
-          "test": "All 18 Ligi frame/planet combinations use corrected size and face exclusion",
+          "test": "All original 36 portrait blobs and first six stage metadata match v1.3.1 exactly",
           "pass": true
         },
         {
-          "test": "All 126 other-person and Astra SVG outputs match v1.3.0 exactly",
+          "test": "All 42 images decode at declared dimensions; six new genuine-alpha PNGs match approved generation hashes",
           "pass": true
         }
       ]
     }
   ],
-  "totalPassed": 53,
+  "totalPassed": 96,
   "failures": 0,
-  "modelReasoningPersonCombinations": 168,
-  "ligiCelestialCalibrationsChecked": 18,
-  "unchangedSvgComparisons": 126,
-  "comparisonBaseline": "v1.3.0 (61d7b16eeb598815c0ef8ed523f68316e9f00e83)",
+  "modelReasoningPersonCombinations": 216,
+  "portraitImages": 42,
+  "newPersistentImages": 6,
+  "originalPortraitImagesPreserved": 36,
+  "persistentFrame": 6,
+  "ultraFrame": 5,
+  "helmePersistentEmblem": "EKRE cornflower",
   "normalAppClosed": false,
   "physicalSecondDeviceTested": false,
   "windowsSignInRebootTested": false,
   "nativeModelsChangedByRendererTests": false,
   "modelBackgroundDefault": false,
+  "testedPortraitAppVersion": "26.1209.5187.0",
+  "knownPetCompatibilityIssue": {
+    "appVersion": "26.1209.5187.0",
+    "observedOnDevelopmentInstallation": true,
+    "symptom": "Native pet visibility request timed out",
+    "fixedInThisRelease": false
+  },
   "historicalValidation": [
     {
       "version": "1.2.0",
@@ -346,8 +664,13 @@
       "version": "1.3.0",
       "path": "docs/release-validation/VALIDATION-1.3.0.json",
       "notRerunInFull": true
+    },
+    {
+      "version": "1.3.1",
+      "path": "docs/release-validation/VALIDATION-1.3.1.json",
+      "notRerunInFull": true
     }
   ],
-  "developmentLiveValidation": "docs/Ligi-layout-development-VALIDATION.json",
+  "developmentLiveValidation": "docs/Persistent-development-VALIDATION.json",
   "archiveIntegrityValidation": "Attached to release after final ZIP build"
 }

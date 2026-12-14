@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "generatedFrom": "Existing Ultra portraits as likeness and framing references",
+  "assets": [
+    {
+      "person": "kiisler",
+      "file": "kiisler-persistent.png",
+      "bytes": 3166829,
+      "sha256": "6c0acb899e6ba0bf8bf245316c55f9f59bd5d0c2de160e6f827712bb271a03e2"
+    },
+    {
+      "person": "liang",
+      "file": "liang-persistent.png",
+      "bytes": 2704777,
+      "sha256": "a0ec61e66d11f284fa68f5cb6cbbc3318aab1efe6e5efcd8b249303e489274b5"
+    },
+    {
+      "person": "helme",
+      "file": "helme-persistent.png",
+      "bytes": 2865392,
+      "sha256": "4a1be5db0a5c91a67eb55565321a05c80893043bdf82e440fbc2e544185b75a8"
+    },
+    {
+      "person": "emil",
+      "file": "emil-persistent.png",
+      "bytes": 2691604,
+      "sha256": "f8877649a54538ea0bb08751fd3da3177d5ade844cab5bd6ee88bb57f29b0748"
+    },
+    {
+      "person": "varro",
+      "file": "varro-persistent.png",
+      "bytes": 3208830,
+      "sha256": "05392f5e641f298eed7db3c5e3f3d39a2863dcffcdeea6515a839452939b1838"
+    },
+    {
+      "person": "ligi",
+      "file": "ligi-persistent.png",
+      "bytes": 2587700,
+      "sha256": "7994d4ef769d9b38967c5520c3aa33c6415a125bc40fedd70e4a0dd17a26796c"
+    }
+  ]
+}

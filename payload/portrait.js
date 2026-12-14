@@ -12,7 +12,7 @@ function installCodexPortrait(config) {
   const subagentIcons=typeof installCodexPortraitSubagentIcons==='function'?installCodexPortraitSubagentIcons({personId:config.personId,targets:config.subagentIconTargets,enabled:settings.subagentIcons}):null;
   const effortFrames = {
     none: 0, minimal: 0, low: 0, medium: 1, high: 2,
-    xhigh: 3, max: 4, ultra: 5, persistent: 5,
+    xhigh: 3, max: 4, ultra: 5, persistent: frames.length>6?6:5,
   };
   let opacity = settings.opacity;
   let current = null, host = null, layer = null, image = null;
@@ -52,7 +52,7 @@ function installCodexPortrait(config) {
     image.style.opacity=String(innerWidth<=750?Math.min(opacity,.34):opacity);
     if(settings.particles&&typeof createPortraitParticles==='function'){
       particles??=createPortraitParticles(visual,accent);
-      particles.setLevel(frame/Math.max(1,frames.length-1));particles.setDensity?.(settings.particleDensity);particles.setSpeed?.(settings.particleSpeed);particles.setEnabled(true);
+      particles.setLevel(Math.min(1,frame/Math.max(1,Math.min(5,frames.length-1))));particles.setDensity?.(settings.particleDensity);particles.setSpeed?.(settings.particleSpeed);particles.setEnabled(true);
     }else{particles?.dispose();particles=null;}
     return running;
   }
@@ -184,8 +184,8 @@ function installCodexPortrait(config) {
     attributeFilter: ['data-selected-reasoning-effort','data-model-selection-label','data-fast-mode-enabled','data-daybreak-indicator','d','aria-label','disabled'],
   });
   const api = {
-    version: '0.4.0',
-    status() { return {...current, installed, opacity,modelBackground:modelBackdrop?.status()??{family:null,visible:false,nodeCount:0}, imageLoaded: !!(image?.complete && image.naturalWidth),
+    version: '0.5.0',
+    status() { return {...current, installed, opacity,frameCount:frames.length,persistentFrame:effortFrames.persistent,modelBackground:modelBackdrop?.status()??{family:null,visible:false,nodeCount:0}, imageLoaded: !!(image?.complete && image.naturalWidth),
       settings:{...settings},uiAccents:uiAccents?.status()??null,subagentIcons:subagentIcons?.status()??null,activity:visual?.dataset.activity??null,visualOpacity:visual?.style.opacity??null,
       particles:particles?.status()??{enabled:false,running:false,frameCount:0,color:accent,canvasCount:0},
       layerCount: document.querySelectorAll('#codex-reasoning-portrait-layer').length}; },

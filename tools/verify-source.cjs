@@ -10,7 +10,7 @@ const assets=loadModelBackgroundAssets(path.join(root,'payload'));assert.deepEqu
 const library=createLibrary(path.join(root,'payload'),path.join(root,'.cache/nonexistent-verification-state'));
 assert.equal(library.people.size,6);
 for(const person of library.people.values()){
- const visual=library.visual(person.id);assert.equal(visual.frames.length,6);
+ const visual=library.visual(person.id);assert.equal(visual.frames.length,7);
  for(const name of visual.frames)assert(fs.existsSync(path.join(root,'payload/assets',name)));
  const set=codexPortraitSubagentSet(person.id);assert.equal(set.names.length,28);assert.equal(new Set(set.names).size,28);
  for(const scheme of ['dark','light']){const icons=Array.from({length:28},(_,i)=>set.svg(i,scheme));assert.equal(new Set(icons).size,28);assert(icons.every(s=>s.startsWith('<svg ')&&!/<script|foreignObject|href=/i.test(s)));}
@@ -21,4 +21,4 @@ for(const file of walk(path.join(root,'payload')).filter(f=>/\.(js|cjs)$/.test(f
  for(const match of fs.readFileSync(file,'utf8').matchAll(/require\(['"](\.[^'"]+)['"]\)/g))assert(fs.existsSync(path.resolve(path.dirname(file),match[1])),'Missing dependency '+match[1]);
 }
 for(const file of ['payload/connection.json','payload/installation.json','payload/state','state','profile'])assert(!fs.existsSync(path.join(root,file)),'Machine-specific data must not be published: '+file);
-console.log('Source verified: complete release allowlist, 6 people, 36 portraits, 168 emblems, 3 celestial PNGs and default-off setting, JavaScript syntax/dependencies, and no per-device state.');
+console.log('Source verified: complete release allowlist, 6 people, 42 portraits, 168 emblems, 3 celestial PNGs and default-off setting, JavaScript syntax/dependencies, and no per-device state.');

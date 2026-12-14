@@ -1,26 +1,27 @@
-PORTABLE PACKAGE VALIDATION - v1.3.1
+PORTABLE PACKAGE VALIDATION - v1.4.0
 
-53 current checks passed, 0 failures.
+96 current checks passed, 0 failures.
 
-16 model-background fixture checks cover 168 person/reasoning/model
-combinations and all three generated PNGs decoding in the renderer.
-21 Ligi portrait reasoning/Fast/masking/cleanup checks passed.
-13 fresh isolated setup/uninstall checks passed, including calibration
-installation, manifest hashes and the default-off model-background setting.
-1 portable controller test compiled the Ligi reload hook and verified the
-calibration and exact generated PNGs are embedded.
-2 comparison groups cover all 18 Ligi frame/planet calibrations and 126
-identical SVG outputs for the other five people and Ligi Astra.
-Comparison baseline is the published v1.3.0 source.
+16 renderer fixture checks cover 216 person/reasoning/model combinations,
+including GPT-6.3 Astra Persistent, separate Ultra/Persistent images, old-stage
+particle intensities and the existing five-person Fast laser behavior.
+21 Helme, 22 Emil and 21 Ligi full-asset reasoning/Fast/masking checks passed.
+13 fresh isolated setup/uninstall checks passed, including installation and
+removal of all six new Persistent images, hashes and default settings.
+1 controller test compiled the real Helme Persistent reload hook.
+2 asset-regression groups decoded all 42 images, validated the six new PNG
+alpha channels/hashes and verified all 36 old images/metadata against v1.3.1.
 
-Normal signed-in Codex remained open. Setup used disposable paths and mocked
-app detection, with real filesystem, Windows shortcut APIs and isolated native
-pet-preference restoration. Rendering used isolated frames. The original-
-device live feature tests are labeled separately in docs.
+Native model/reasoning choices were not changed; normal signed-in Codex stayed
+open. Rendering used isolated frames. Setup/uninstall used disposable folders,
+mock app detection, real filesystem/shortcut APIs and isolated SQLite/JSON pet
+preference restoration. The latter does not verify live native pet visibility.
 
-Historical v1.2.0, v1.2.1 and v1.3.0 records remain under
-docs/release-validation and were not rerun in full. Final ZIP paths, CRC and
-every file hash are checked in the separate release-asset validation JSON.
+Portraits were tested on Codex 26.1209.5187.0. Native pet visibility requests
+time out on the development installation with this version; the original
+recovery snapshot was retained. This release does not repair that protocol.
 
-Tested app layout: Codex 26.1201.5006.0 on Windows x64. No second physical
-device, other operating system or Windows sign-in reboot test was performed.
+Earlier release reports are labeled historical and were not rerun in full.
+No second physical PC, other OS or Windows sign-in reboot test was performed.
+The final ZIP is extracted and checked for safe paths, CRC and every file hash;
+its separate integrity report and checksum are attached to the GitHub release.

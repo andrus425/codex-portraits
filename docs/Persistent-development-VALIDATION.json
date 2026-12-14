@@ -1,0 +1,33 @@
+{
+  "scope": "Historical original-device development validation before portable release port",
+  "results": [
+    {
+      "test": "Installed library exposes seven stages and independent Persistent frame for all six people",
+      "pass": true
+    },
+    {
+      "test": "All six unique Persistent assets and per-person metadata are installed",
+      "pass": true
+    },
+    {
+      "test": "Actual rollback restores all seven prior source/theme files byte-for-byte and removes the added portraits",
+      "pass": true
+    },
+    {
+      "test": "Reinstall restores seven stages without changing native model, reasoning, Fast mode, person, appearance or app PID",
+      "pass": true
+    },
+    {
+      "test": "Existing native pet-preference recovery snapshot is retained exactly across rollback/reinstall",
+      "pass": true
+    },
+    {
+      "test": "Public GitHub checkout is unchanged; nothing published",
+      "pass": true
+    }
+  ],
+  "appPidUnchanged": true,
+  "petRecoverySnapshotPreserved": true,
+  "petVisibilityCompatibilityIssue": "Native pet visibility request timed out",
+  "completedUtc": "2026-12-14T15:09:58.856Z"
+}

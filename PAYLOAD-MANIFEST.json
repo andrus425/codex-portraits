@@ -30,6 +30,11 @@
     "sha256": "0bbf926a8a06c5ca2cd769c10a9e49f61fd2df980ebde3bbb7be5e2cbaf005b2"
   },
   {
+    "file": "assets/emil-persistent.png",
+    "bytes": 2691604,
+    "sha256": "f8877649a54538ea0bb08751fd3da3177d5ade844cab5bd6ee88bb57f29b0748"
+  },
+  {
     "file": "assets/helme-00.png",
     "bytes": 2222434,
     "sha256": "885e318c6e68b07dc8ece6cccfa2739923a6f5b82910673899fbbcaa840961a1"
@@ -58,6 +63,11 @@
     "file": "assets/helme-30.png",
     "bytes": 2837629,
     "sha256": "ab8074c9b8b2918cdd45d8ae40e438408438e7b08189f6bea5b96214d5d77169"
+  },
+  {
+    "file": "assets/helme-persistent.png",
+    "bytes": 2865392,
+    "sha256": "4a1be5db0a5c91a67eb55565321a05c80893043bdf82e440fbc2e544185b75a8"
   },
   {
     "file": "assets/kiisler-00.png",
@@ -90,6 +100,16 @@
     "sha256": "a08ed6768d015ca2c3745b2925e77ec94741db77860e0c6c5a778b3332fdd99e"
   },
   {
+    "file": "assets/kiisler-persistent.png",
+    "bytes": 3166829,
+    "sha256": "6c0acb899e6ba0bf8bf245316c55f9f59bd5d0c2de160e6f827712bb271a03e2"
+  },
+  {
+    "file": "assets/liang-persistent.png",
+    "bytes": 2704777,
+    "sha256": "a0ec61e66d11f284fa68f5cb6cbbc3318aab1efe6e5efcd8b249303e489274b5"
+  },
+  {
     "file": "assets/ligi-00.png",
     "bytes": 2111828,
     "sha256": "40a4de5f3c2f2e307d067d547e5556a5ecb84e2404246f147d0d4622bfcd5bdc"
@@ -118,6 +138,11 @@
     "file": "assets/ligi-30.png",
     "bytes": 2880439,
     "sha256": "45e5a8b70b5dd15b15653d2c385956ac0e987025190cc7931a963e088d4e95df"
+  },
+  {
+    "file": "assets/ligi-persistent.png",
+    "bytes": 2587700,
+    "sha256": "7994d4ef769d9b38967c5520c3aa33c6415a125bc40fedd70e4a0dd17a26796c"
   },
   {
     "file": "assets/model-earth-realistic-v1.png",
@@ -195,6 +220,11 @@
     "sha256": "a4810775941598f9128e896381d4a6fc826cbb072fbcb2da790881898ab19bd7"
   },
   {
+    "file": "assets/varro-persistent.png",
+    "bytes": 3208830,
+    "sha256": "05392f5e641f298eed7db3c5e3f3d39a2863dcffcdeea6515a839452939b1838"
+  },
+  {
     "file": "cdp.cjs",
     "bytes": 2051,
     "sha256": "1360e5d801372e4e8b09c95660ce63542824634c632b34a78b9e5d936ad64a94"
@@ -255,6 +285,11 @@
     "sha256": "ea663c1200e3c6d012431653335ff33005db6b908c657c252971da80b0afc4b3"
   },
   {
+    "file": "PERSISTENT-PORTRAITS.txt",
+    "bytes": 688,
+    "sha256": "8cc8c4746a92c6982cc841dc7284d4253eda137e9fcf1c1890655f5004be0fca"
+  },
+  {
     "file": "pets/catalog.json",
     "bytes": 3517,
     "sha256": "6e220091afee09e71c66de981841bbe192fafca8dede2ae3a95b8b6d7364b6e8"
@@ -296,8 +331,8 @@
   },
   {
     "file": "portrait-config.json",
-    "bytes": 1302,
-    "sha256": "94aa2390c948c3d2fe7834bcd4d1c1821003fb110ffabc1f9a8861abc0a1acc5"
+    "bytes": 1496,
+    "sha256": "942f3531f1fbaa20ea02691284c49b78f0cfa15a65d13768c88b6c17b72fec0d"
   },
   {
     "file": "portrait-library.cjs",
@@ -366,8 +401,8 @@
   },
   {
     "file": "portrait.js",
-    "bytes": 13425,
-    "sha256": "ea2182fe3bab2d277e4207e802cd263900ad9c405cfe40970b18c1d9ed93c701"
+    "bytes": 13532,
+    "sha256": "9fc3e28686bed4b25a95f72e1c1873465def2db1ae588c96c04b3ec1166819e1"
   },
   {
     "file": "Portrait.Startup.ps1",
@@ -386,8 +421,8 @@
   },
   {
     "file": "README.txt",
-    "bytes": 10436,
-    "sha256": "02ff39426e3248addae672771e08963ee438c7e4cd72efb42bed1d69334e6c18"
+    "bytes": 11432,
+    "sha256": "cc14d2ef08f3fdc7fe256c4ab32eb364aea1892691a269317c5d71f558e6da38"
   },
   {
     "file": "runtime/NODE-LICENSE.txt",
@@ -416,33 +451,33 @@
   },
   {
     "file": "themes/emil.json",
-    "bytes": 1294,
-    "sha256": "aeab59a3fcc9ad70f758210c5c565250469036febb478660b6881b21fbd9fbc5"
+    "bytes": 1499,
+    "sha256": "16ccc7ae9ac0b36021a0daaa2d84acff84be1514d6985b47891eb890653e4619"
   },
   {
     "file": "themes/helme.json",
-    "bytes": 1286,
-    "sha256": "9eb4d976fe39f30aa0cd134ee5a7ca7629b6677f2a6934fa03b942fa3108c9f8"
+    "bytes": 1485,
+    "sha256": "76905e85c6f36464ffc4f64b67ffce043070e9f8ba6fb3755004b296dcc1c951"
   },
   {
     "file": "themes/liang.json",
-    "bytes": 500,
-    "sha256": "4432f5d2c10e1c8fedaf6b606dd4141f7a258f86ffa2b76198934c4a9bc6540b"
+    "bytes": 524,
+    "sha256": "1f4272678e49a1f4078020c28dcc89d2a52518f435a6f028713d702f4d7ff891"
   },
   {
     "file": "themes/ligi.json",
-    "bytes": 1422,
-    "sha256": "5e7b375a18a3ce269c1c74ef48c1f8f338e3286279a94ae6a2eaf5d34616eec6"
+    "bytes": 1620,
+    "sha256": "f6ca8cfd78c5f5a5af583a458c49765ab86803cb61b73b4264617931f4f9f88b"
   },
   {
     "file": "themes/varro.json",
-    "bytes": 1299,
-    "sha256": "334f4bdb7158100b3c0cda5411e8975cacc30f4e71dfdd3915dceacea868e3c0"
+    "bytes": 1489,
+    "sha256": "62bb243a5711e914e0aac9305a52339d63ac3196eeabb0c4be8dad83d54d3ddb"
   },
   {
     "file": "THIRD-PARTY-NOTICES.txt",
-    "bytes": 2415,
-    "sha256": "c37f3e83d2fb00e61083b64900b421a66aa8cce283970998ca2573f450d43efc"
+    "bytes": 3019,
+    "sha256": "2380ef8eea3163c5a6164a2644d167a7acbc1a584f8b3fee4aa19e29ba38f689"
   },
   {
     "file": "Uninstall.ps1",
