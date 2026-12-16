@@ -11,7 +11,9 @@ Opening details tries the read-only Codex per-thread billing endpoint, at most
 once per minute. Reported USD is preferred when the service provides it. Otherwise,
 the companion streams local session JSONL files, retaining only model/usage metadata,
 using cumulative deltas so repeated events do not count twice. No transcript
-text is stored or returned. Local cost data stays in memory; no API key is needed.
+text is stored or returned. Accounting history stays in memory; no API key is needed. The current
+usage/context/cost summary also appears in the helper's local status file,
+which is not distributed and is removed by normal uninstall.
 
 The fallback is an API-equivalent estimate at CURRENT STANDARD API prices,
 checked 2026-12-16, with recorded models, cache reads and long-context pricing.

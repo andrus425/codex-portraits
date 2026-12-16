@@ -60,7 +60,7 @@ When details open, the helper tries the read-only, signed-in Codex per-thread us
 
 **The fallback is not your bill.** Fast/Ultrafast premiums, subscription allowances, tools, taxes, regional premiums and special discounts are excluded. Cache-write retention is assumed to be 30 minutes. Prices are a bundled snapshot; they do not update automatically. See [OpenAI pricing](https://developers.openai.com/api/docs/pricing) and [runtime details](payload/TOKEN-USAGE.txt).
 
-The companion stores no transcript copies and uploads no counts, billing responses or history. Local calculations remain in memory. The optional billing request uses the app's existing Codex connection and respects its permissions; no API key is needed. Turning the toggle off removes the counter and stops new polling. Disable/Uninstall removes it with the other helper components. A request already in flight may finish. The feature uses private renderer interfaces and can need adjustment after an app update.
+The companion stores no transcript copies and uploads no counts, billing responses or history. Accounting history stays in memory; the helper’s local status file includes the current token/context/cost summary. That status file is not distributed. The optional billing request uses the app's existing Codex connection and respects its permissions; no API key is needed. Turning the toggle off removes the counter and stops new polling. Disable/Uninstall removes it with the other helper components. A request already in flight may finish. The feature uses private renderer interfaces and can need adjustment after an app update.
 
 ![Synthetic token usage preview — demo values](docs/Token-usage-demo.png)
 

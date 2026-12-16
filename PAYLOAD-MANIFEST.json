@@ -496,8 +496,8 @@
   },
   {
     "file": "TOKEN-USAGE.txt",
-    "bytes": 2115,
-    "sha256": "c36f4138f52dc03511e1a785a1e6b96f1f7a150c4880d0f13ae0f0fd01e5bd44"
+    "bytes": 2266,
+    "sha256": "66d633aaa58d0360f01f46f18c474442a84ac5809f92cde77a829cee59ca78ec"
   },
   {
     "file": "Uninstall.ps1",
