@@ -1,27 +1,37 @@
-PORTABLE PACKAGE VALIDATION - v1.4.0
+PORTABLE PACKAGE VALIDATION - v1.5.0
 
-96 current checks passed, 0 failures.
+57 current checks passed; 0 failures.
 
-16 renderer fixture checks cover 216 person/reasoning/model combinations,
-including GPT-6.3 Astra Persistent, separate Ultra/Persistent images, old-stage
-particle intensities and the existing five-person Fast laser behavior.
-21 Helme, 22 Emil and 21 Ligi full-asset reasoning/Fast/masking checks passed.
-13 fresh isolated setup/uninstall checks passed, including installation and
-removal of all six new Persistent images, hashes and default settings.
-1 controller test compiled the real Helme Persistent reload hook.
-2 asset-regression groups decoded all 42 images, validated the six new PNG
-alpha channels/hashes and verified all 36 old images/metadata against v1.3.1.
+15 token accounting checks: mixed models, cache/reasoning subsets, long-context
+rates, duplicate events, partial writes, missing/unknown data, counter resets,
+ambiguous cumulative jumps and safe thread IDs.
+9 isolated token UI checks: cumulative/context separation, details, dollar
+labels, assumptions, stale-chat isolation, unavailable/new chats, toggle-off
+cleanup, one-counter/one-timer reinstall and full renderer uninstall.
+16 portrait/model/reasoning checks covering all 216 combinations.
+13 isolated setup/uninstall checks, including the 101-file runtime manifest,
+new token modules, off-by-default setting, spaces/Unicode, tracked removal,
+path protection, real shortcut APIs, isolated SQLite/JSON pet preference
+restoration and user-file preservation. This does not test live pet visibility.
+1 compile of the real portable reload hook with the token feature enabled.
+3 approved-code/assets/settings regression groups, verifying all 42 portrait
+blobs against v1.4.0 and ensuring private logo integration stays excluded.
 
-Native model/reasoning choices were not changed; normal signed-in Codex stayed
-open. Rendering used isolated frames. Setup/uninstall used disposable folders,
-mock app detection, real filesystem/shortcut APIs and isolated SQLite/JSON pet
-preference restoration. The latter does not verify live native pet visibility.
+The native usage interface, saved toggle, existing appearance preferences,
+app archives/process and original-device rollback were tested during feature
+development. A sanitized historical report is included separately and is not
+counted again as current portable checks. The release screenshot uses demo
+values, not actual account/thread data. Tests use disposable folders/frames.
+The normal signed-in Codex window stayed open; native model/reasoning selections
+were not changed. Tested against Codex 26.1212.4238.0 on Windows x64.
 
-Portraits were tested on Codex 26.1209.5187.0. Native pet visibility requests
-time out on the development installation with this version; the original
-recovery snapshot was retained. This release does not repair that protocol.
+Reported-dollar success is conditional on the native service returning billing
+data. It returned no per-thread dollars on the development chat, which exercised
+the labelled local estimate fallback. Standard rates were checked 16 December
+2026; no Fast/Ultrafast premiums or subscription billing claims are made. Some
+history can be unpriced. Separate subagent threads are not summed.
 
-Earlier release reports are labeled historical and were not rerun in full.
-No second physical PC, other OS or Windows sign-in reboot test was performed.
-The final ZIP is extracted and checked for safe paths, CRC and every file hash;
-its separate integrity report and checksum are attached to the GitHub release.
+The prior pet visibility timeout is not fixed. Other earlier release checks are
+historical and were not rerun in full. No second physical PC, other OS or Windows
+sign-in reboot was tested. Final ZIP paths, CRC and every file checksum are
+verified separately, with the integrity report attached to the GitHub release.

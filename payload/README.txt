@@ -1,5 +1,5 @@
 CODEX PORTRAITS - WINDOWS PORTABLE SETUP
-Version 1.4.0 - 14 December 2026
+Version 1.5.0 - 16 December 2026
 
 QUICK SETUP
 
@@ -84,7 +84,7 @@ on each new PC. Existing installations are never silently overwritten.
 HOW IT WORKS / COMPATIBILITY
 
 This is an unofficial local appearance helper for the Windows Codex app, tested
-with OpenAI.Codex 26.1201.5006.0. It is not a supported Codex extension API.
+with OpenAI.Codex 26.1212.4238.0. It is not a supported Codex extension API.
 It does not edit app.asar or webview.asar. It launches the installed app with a
 loopback-only, dynamically chosen local debugging port and injects temporary
 visual layers into the verified app/profile. The bundled local Node helper
@@ -193,3 +193,19 @@ the pet protocol. Existing recovery snapshots were preserved locally. Fully
 quit Codex before upgrading/uninstalling, and retain any pending preference
 backup until the normal recovery flow succeeds. Do not copy another device's
 state, connection or preference-recovery files into this installation.
+
+TOKEN USAGE AND USD (v1.5.0)
+
+This option defaults OFF. Enable Portrait Settings > Show token usage & context.
+The counter appears next to the model selector. Hover/click for exact totals,
+cached/reasoning subsets, latest request, separate context usage and dollars.
+The signed-in Codex service supplies reported USD when available. Otherwise,
+local model/usage metadata supplies an API-equivalent Standard-rate estimate.
+This is not a bill. Fast/Ultrafast premiums, subscription allowances, tools,
+taxes, regional premiums and special discounts are excluded. Cache writes
+assume 30 minutes. Prices were checked 16 December 2026 and do not auto-update.
+Partial/unknown data is labelled. No account, chats, usage files, credentials
+or original-device backups are bundled. Calculations stay in memory and the
+companion uploads no histories. An already-started billing request may finish
+after Off. Disable/Uninstall removes the feature. See payload/TOKEN-USAGE.txt
+(or TOKEN-USAGE.txt inside the installed helper) for details.

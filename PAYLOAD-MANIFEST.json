@@ -276,8 +276,8 @@
   },
   {
     "file": "normal-controller.cjs",
-    "bytes": 11747,
-    "sha256": "42792745e136fa377b415f38f7093a70cd3c18061bc67e54b9dc59b17adc8232"
+    "bytes": 12393,
+    "sha256": "e9a698f9fbd9997c12d7bf4376fe22f8cbbe634c5f5205707a49c96a8afbf6a8"
   },
   {
     "file": "people.json",
@@ -376,8 +376,8 @@
   },
   {
     "file": "portrait-picker.js",
-    "bytes": 15465,
-    "sha256": "032e69c0bd46f33a7e2e67acea7e8cf0cc64b0bb986c857970305d271a00f990"
+    "bytes": 15509,
+    "sha256": "11ed6cd7911af6c70c1eecf3c63e910adb2288165a5cdc29b4bbdb8b812d17a3"
   },
   {
     "file": "portrait-settings-store.cjs",
@@ -386,13 +386,28 @@
   },
   {
     "file": "portrait-settings.js",
-    "bytes": 1200,
-    "sha256": "d0bfd195dd1019838b6426c76962df75ca218ede9047e0e0a979f314bb21d829"
+    "bytes": 1275,
+    "sha256": "c4d46f2be39613dc02439686e11562b85c31cb2e8352bec61735752c8e2f62c9"
   },
   {
     "file": "portrait-subagent-icons.js",
     "bytes": 3950,
     "sha256": "cf4ddcd8039da15eae87d2ac5dbc7d14b7094d82735b5098cfdff2b125a3c33b"
+  },
+  {
+    "file": "portrait-token-cost.cjs",
+    "bytes": 6291,
+    "sha256": "7a35e96c34ddb8d58103bf2d48d0647104b6f4daf9a818e5143366f949e82d35"
+  },
+  {
+    "file": "portrait-token-pricing.json",
+    "bytes": 2386,
+    "sha256": "ad99420def91cda2ede0aaf572fd1eceac98e68931d24394f3f5146aa4942c25"
+  },
+  {
+    "file": "portrait-token-usage.js",
+    "bytes": 16168,
+    "sha256": "916b1cb8c034b9881afca55efb23ad574ef88d0a7b4a7423be889889a3c0d131"
   },
   {
     "file": "portrait-ui-accents.js",
@@ -401,8 +416,8 @@
   },
   {
     "file": "portrait.js",
-    "bytes": 13532,
-    "sha256": "9fc3e28686bed4b25a95f72e1c1873465def2db1ae588c96c04b3ec1166819e1"
+    "bytes": 13795,
+    "sha256": "374ed736725dac0c49a03a379cceec15d576018d95de6c70338a3068534a4166"
   },
   {
     "file": "Portrait.Startup.ps1",
@@ -421,8 +436,8 @@
   },
   {
     "file": "README.txt",
-    "bytes": 11432,
-    "sha256": "cc14d2ef08f3fdc7fe256c4ab32eb364aea1892691a269317c5d71f558e6da38"
+    "bytes": 12458,
+    "sha256": "5395b57ae6593d72087a153217d3d90eeadf686d864fb997dbc8f0ab0fbe7d94"
   },
   {
     "file": "runtime/NODE-LICENSE.txt",
@@ -478,6 +493,11 @@
     "file": "THIRD-PARTY-NOTICES.txt",
     "bytes": 3019,
     "sha256": "2380ef8eea3163c5a6164a2644d167a7acbc1a584f8b3fee4aa19e29ba38f689"
+  },
+  {
+    "file": "TOKEN-USAGE.txt",
+    "bytes": 2115,
+    "sha256": "c36f4138f52dc03511e1a785a1e6b96f1f7a150c4880d0f13ae0f0fd01e5bd44"
   },
   {
     "file": "Uninstall.ps1",

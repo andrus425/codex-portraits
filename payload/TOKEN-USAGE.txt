@@ -1,0 +1,34 @@
+OPTIONAL TOKEN USAGE COUNTER — v1.5.0
+
+Portrait Settings > Show token usage & context toggles the counter near the model
+selector. Hover or click it for cumulative input/output/cached/reasoning counts,
+latest-request counts, and a separate native context-used figure.
+
+Counts are read from the active native thread, not estimated from visible text.
+Separate subagent threads are not added. No data is shown as zero when unknown.
+
+Opening details tries the read-only Codex per-thread billing endpoint, at most
+once per minute. Reported USD is preferred when the service provides it. Otherwise,
+the companion streams local session JSONL files, retaining only model/usage metadata,
+using cumulative deltas so repeated events do not count twice. No transcript
+text is stored or returned. Local cost data stays in memory; no API key is needed.
+
+The fallback is an API-equivalent estimate at CURRENT STANDARD API prices,
+checked 2026-12-16, with recorded models, cache reads and long-context pricing.
+It is not a bill. Fast/Ultrafast premiums, subscription allowances, tools, taxes,
+regional premiums and special discounts are excluded. Cache writes assume 30m.
+Unpriced or ambiguous records are excluded and coverage is displayed.
+https://developers.openai.com/api/docs/pricing
+
+Off removes the counter and stops polling. The portable release defaults OFF;
+enable Portrait Settings > Show token usage & context to use it. Your choice
+saves across portrait switches and launches. Normal Disable and Uninstall
+controls remove the integration. No original-device rollback snapshots are
+bundled; setup tracks these files for clean per-device removal.
+
+Counts, local history and billing responses are not uploaded by the companion.
+The optional billing read uses the app's signed-in Codex service and follows
+its account permissions. No API key, account details, histories or usage data
+are included in the release. Off stops new reads; an already-started billing
+request may finish. Private renderer interfaces can change after app updates;
+unsupported interfaces show Unavailable instead of guessing. See START-HERE.txt.

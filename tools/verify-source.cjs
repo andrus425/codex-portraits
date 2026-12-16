@@ -6,7 +6,7 @@ const {createLibrary}=require(path.join(root,'payload/portrait-library.cjs'));
 const {codexPortraitSubagentSet}=require(path.join(root,'payload/subagent-icon-sets.js'));
 const {loadModelBackgroundAssets}=require(path.join(root,'payload/model-background-assets.cjs'));
 const {normalizePortraitSettings}=require(path.join(root,'payload/portrait-settings.js'));
-const assets=loadModelBackgroundAssets(path.join(root,'payload'));assert.deepEqual(Object.keys(assets).sort(),['luna','sol','terra']);assert(Object.values(assets).every(a=>a.src.startsWith('data:image/png;base64,')&&a.diameter>0&&a.diameter<=1));assert.equal(normalizePortraitSettings().modelBackground,false);assert.equal(read('DEFAULTS.json').effects.modelBackground,false);
+const assets=loadModelBackgroundAssets(path.join(root,'payload'));assert.deepEqual(Object.keys(assets).sort(),['luna','sol','terra']);assert(Object.values(assets).every(a=>a.src.startsWith('data:image/png;base64,')&&a.diameter>0&&a.diameter<=1));assert.equal(normalizePortraitSettings().modelBackground,false);assert.equal(read('DEFAULTS.json').effects.modelBackground,false);assert.equal(normalizePortraitSettings().tokenUsage,false);assert.equal(read('DEFAULTS.json').effects.tokenUsage,false);const prices=read('payload/portrait-token-pricing.json');assert.equal(prices.currency,'USD');assert.equal(prices.tier,'standard');assert.equal(prices.models['gpt-6.1-sol'].short[0],2);assert.equal(prices.models['gpt-6.3-astra'].long[1],60);
 const library=createLibrary(path.join(root,'payload'),path.join(root,'.cache/nonexistent-verification-state'));
 assert.equal(library.people.size,6);
 for(const person of library.people.values()){

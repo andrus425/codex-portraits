@@ -10,6 +10,7 @@ function installCodexPortrait(config) {
   let settings=normalize(config.effects??{opacity:config.opacity??.46});
   const uiAccents=typeof installCodexPortraitUIAccents==='function'?installCodexPortraitUIAccents({accentColor:accent,enabled:settings.uiAccents,glowIntensity:settings.glowIntensity}):null;
   const subagentIcons=typeof installCodexPortraitSubagentIcons==='function'?installCodexPortraitSubagentIcons({personId:config.personId,targets:config.subagentIconTargets,enabled:settings.subagentIcons}):null;
+  const tokenUsage=typeof installCodexPortraitTokenUsage==='function'?installCodexPortraitTokenUsage({enabled:settings.tokenUsage,accentColor:accent}):null;
   const effortFrames = {
     none: 0, minimal: 0, low: 0, medium: 1, high: 2,
     xhigh: 3, max: 4, ultra: 5, persistent: frames.length>6?6:5,
@@ -186,16 +187,16 @@ function installCodexPortrait(config) {
   const api = {
     version: '0.5.0',
     status() { return {...current, installed, opacity,frameCount:frames.length,persistentFrame:effortFrames.persistent,modelBackground:modelBackdrop?.status()??{family:null,visible:false,nodeCount:0}, imageLoaded: !!(image?.complete && image.naturalWidth),
-      settings:{...settings},uiAccents:uiAccents?.status()??null,subagentIcons:subagentIcons?.status()??null,activity:visual?.dataset.activity??null,visualOpacity:visual?.style.opacity??null,
+      settings:{...settings},tokenUsage:tokenUsage?.status()??null,uiAccents:uiAccents?.status()??null,subagentIcons:subagentIcons?.status()??null,activity:visual?.dataset.activity??null,visualOpacity:visual?.style.opacity??null,
       particles:particles?.status()??{enabled:false,running:false,frameCount:0,color:accent,canvasCount:0},
       layerCount: document.querySelectorAll('#codex-reasoning-portrait-layer').length}; },
-    setSettings(value){settings=normalize(value);opacity=settings.opacity;uiAccents?.setGlowIntensity?.(settings.glowIntensity);uiAccents?.setEnabled(settings.uiAccents);subagentIcons?.setEnabled(settings.subagentIcons);refresh();return api.status();},
+    setSettings(value){settings=normalize(value);opacity=settings.opacity;uiAccents?.setGlowIntensity?.(settings.glowIntensity);uiAccents?.setEnabled(settings.uiAccents);subagentIcons?.setEnabled(settings.subagentIcons);tokenUsage?.setEnabled(settings.tokenUsage);refresh();return api.status();},
     setOpacity(value) {
       if (!Number.isFinite(value)) throw new TypeError('Opacity must be a finite number');
       return api.setSettings({...settings,opacity:value});
     },
     uninstall() {
-      installed = false; observer.disconnect(); detach(); decoded.clear();uiAccents?.uninstall();subagentIcons?.uninstall();
+      installed = false; observer.disconnect(); detach(); decoded.clear();uiAccents?.uninstall();subagentIcons?.uninstall();tokenUsage?.uninstall();
       if (window[key] === api) delete window[key];
       return {installed:false, layerCount:document.querySelectorAll('#codex-reasoning-portrait-layer').length};
     },

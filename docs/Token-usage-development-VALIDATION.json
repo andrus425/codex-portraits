@@ -1,0 +1,24 @@
+{
+  "scope": "Historical original-device development validation before portable port",
+  "live": {
+    "checkedUtc": "2026-12-16T09:18:56.207Z",
+    "passed": 6,
+    "failed": 0,
+    "normalProfile": true
+  },
+  "rollback": {
+    "checkedUtc": "2026-12-16T09:19:42.607Z",
+    "passed": 6,
+    "failed": 0,
+    "restoredFiles": [
+      "portrait.js",
+      "portrait-settings.js",
+      "portrait-picker.js",
+      "normal-controller.cjs"
+    ],
+    "addedModulesRemoved": true,
+    "settingsRetained": true
+  },
+  "privateAppArchivesUnchanged": true,
+  "appProcessNotRestarted": true
+}

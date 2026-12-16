@@ -1,10 +1,118 @@
 {
   "product": "CodexPortraitsPortable",
-  "version": "1.4.0",
-  "completedUtc": "2026-12-14T15:19:22.614Z",
+  "version": "1.5.0",
+  "completedUtc": "2026-12-16T09:31:33.097Z",
   "groups": [
     {
-      "label": "Persistent and model-background renderer",
+      "label": "token accounting",
+      "passed": 15,
+      "results": [
+        {
+          "test": "Long context cache/output pricing and reasoning subset",
+          "pass": true
+        },
+        {
+          "test": "Repeated cumulative event is not double counted",
+          "pass": true
+        },
+        {
+          "test": "Mixed models are priced request by request",
+          "pass": true
+        },
+        {
+          "test": "Unknown model does not become zero dollars",
+          "pass": true
+        },
+        {
+          "test": "Cache reads and writes are input subsets",
+          "pass": true
+        },
+        {
+          "test": "Output includes reasoning without adding it twice",
+          "pass": true
+        },
+        {
+          "test": "Dated model snapshot resolves to exact base",
+          "pass": true
+        },
+        {
+          "test": "Missing history is unavailable, not zero dollars",
+          "pass": true
+        },
+        {
+          "test": "Unpriced coverage is explicit",
+          "pass": true
+        },
+        {
+          "test": "Counter resets make coverage incomplete",
+          "pass": true
+        },
+        {
+          "test": "Ambiguous historical jumps are left unpriced",
+          "pass": true
+        },
+        {
+          "test": "Initial stream reads usage metadata",
+          "pass": true
+        },
+        {
+          "test": "Partial writes resume without losing or duplicating events",
+          "pass": true
+        },
+        {
+          "test": "Thread identifiers cannot traverse paths",
+          "pass": true
+        },
+        {
+          "test": "Truncated histories restart cleanly",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "isolated token UI",
+      "passed": 9,
+      "results": [
+        {
+          "test": "Live fixture totals and context are separate",
+          "pass": true
+        },
+        {
+          "test": "Detailed cache/reasoning subsets and context values",
+          "pass": true
+        },
+        {
+          "test": "Stale estimates for another chat are rejected",
+          "pass": true
+        },
+        {
+          "test": "USD estimate has label, assumptions and sources",
+          "pass": true
+        },
+        {
+          "test": "Switching chats clears previous usage and dollars",
+          "pass": true
+        },
+        {
+          "test": "New chat never shows a fabricated zero",
+          "pass": true
+        },
+        {
+          "test": "Off removes UI and polling while preserving selector",
+          "pass": true
+        },
+        {
+          "test": "Reinstall keeps exactly one counter and timer",
+          "pass": true
+        },
+        {
+          "test": "Uninstall removes counter, timer and global API",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "label": "portrait/model/reasoning regression",
       "passed": 16,
       "results": [
         {
@@ -86,466 +194,6 @@
       ]
     },
     {
-      "label": "helme reasoning/Fast/masking regression",
-      "passed": 21,
-      "results": [
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": false,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": true,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": false,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": true,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": false,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": true,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": false,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": true,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": false,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": true,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": false,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": true,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": false,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": true,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "daybreak indicator does not activate lasers",
-          "pass": true
-        },
-        {
-          "test": "native explicit fast attribute follows true and false",
-          "pass": true
-        },
-        {
-          "test": "single layer and pointer passes through portrait and lasers",
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            430,
-            660
-          ],
-          "geometry": {
-            "width": 275.20001220703125,
-            "height": 412.8000183105469,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            1000,
-            750
-          ],
-          "geometry": {
-            "width": 460,
-            "height": 690,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "unknown effort hides decoration",
-          "pass": true
-        },
-        {
-          "test": "uninstall removes decoration, observer and API without changing host style",
-          "pass": true
-        }
-      ]
-    },
-    {
-      "label": "emil reasoning/Fast/masking regression",
-      "passed": 22,
-      "results": [
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": false,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": true,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": false,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": true,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": false,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": true,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": false,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": true,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": false,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": true,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": false,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": true,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": false,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": true,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "white accent uses pure white laser glow, cores and beam stops",
-          "pass": true
-        },
-        {
-          "test": "daybreak indicator does not activate lasers",
-          "pass": true
-        },
-        {
-          "test": "native explicit fast attribute follows true and false",
-          "pass": true
-        },
-        {
-          "test": "single layer and pointer passes through portrait and lasers",
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            430,
-            660
-          ],
-          "geometry": {
-            "width": 275.20001220703125,
-            "height": 412.8000183105469,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            1000,
-            750
-          ],
-          "geometry": {
-            "width": 460,
-            "height": 690,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "unknown effort hides decoration",
-          "pass": true
-        },
-        {
-          "test": "uninstall removes decoration, observer and API without changing host style",
-          "pass": true
-        }
-      ]
-    },
-    {
-      "label": "ligi reasoning/Fast/masking regression",
-      "passed": 21,
-      "results": [
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": false,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "low",
-          "fast": true,
-          "frame": 0,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": false,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "medium",
-          "fast": true,
-          "frame": 1,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": false,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "high",
-          "fast": true,
-          "frame": 2,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": false,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "xhigh",
-          "fast": true,
-          "frame": 3,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": false,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "max",
-          "fast": true,
-          "frame": 4,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": false,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "ultra",
-          "fast": true,
-          "frame": 5,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": false,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "reasoning and fast-mode combination",
-          "effort": "persistent",
-          "fast": true,
-          "frame": 6,
-          "pass": true
-        },
-        {
-          "test": "daybreak indicator does not activate lasers",
-          "pass": true
-        },
-        {
-          "test": "native explicit fast attribute follows true and false",
-          "pass": true
-        },
-        {
-          "test": "single layer and pointer passes through portrait and lasers",
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            430,
-            660
-          ],
-          "geometry": {
-            "width": 275.20001220703125,
-            "height": 412.8000183105469,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "feather mask remains tight to artwork after host resize",
-          "hostSize": [
-            1000,
-            750
-          ],
-          "geometry": {
-            "width": 460,
-            "height": 690,
-            "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 18%, rgb(0, 0, 0) 82%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0) 100%)",
-            "composite": "intersect, intersect"
-          },
-          "pass": true
-        },
-        {
-          "test": "unknown effort hides decoration",
-          "pass": true
-        },
-        {
-          "test": "uninstall removes decoration, observer and API without changing host style",
-          "pass": true
-        }
-      ]
-    },
-    {
       "label": "isolated setup and uninstall",
       "passed": 13,
       "results": [
@@ -558,7 +206,7 @@
           "pass": true
         },
         {
-          "test": "Every installed payload hash matches; all six Persistent assets, seventh stage and Ligi calibration are installed",
+          "test": "All payload hashes, token modules, default-off toggle and existing portrait assets are installed",
           "pass": true
         },
         {
@@ -604,7 +252,7 @@
       ]
     },
     {
-      "label": "portable Helme Persistent controller injection",
+      "label": "portable reload-hook integration",
       "passed": 1,
       "results": [
         {
@@ -614,40 +262,60 @@
       ]
     },
     {
-      "label": "portrait asset and historical-stage regression",
-      "passed": 2,
+      "label": "approved-code/assets/settings regression",
+      "passed": 3,
       "results": [
         {
-          "test": "All original 36 portrait blobs and first six stage metadata match v1.3.1 exactly",
+          "test": "Public token modules and portrait integration match the approved local implementation; private logo hooks are excluded",
           "pass": true
         },
         {
-          "test": "All 42 images decode at declared dimensions; six new genuine-alpha PNGs match approved generation hashes",
+          "test": "All 42 portrait image blobs are unchanged from v1.4.0",
+          "pass": true
+        },
+        {
+          "test": "Token setting defaults off, validates booleans and persists on/off while retaining earlier effects",
           "pass": true
         }
       ]
     }
   ],
-  "totalPassed": 96,
+  "totalPassed": 57,
   "failures": 0,
+  "tokenUsageDefault": false,
+  "testedAppVersion": "26.1212.4238.0",
   "modelReasoningPersonCombinations": 216,
   "portraitImages": 42,
-  "newPersistentImages": 6,
-  "originalPortraitImagesPreserved": 36,
-  "persistentFrame": 6,
-  "ultraFrame": 5,
-  "helmePersistentEmblem": "EKRE cornflower",
-  "normalAppClosed": false,
+  "portraitImagesUnchangedFrom": "1.4.0",
+  "sourceIncludesNoPrivateLogoIntegration": true,
+  "syntheticPreview": true,
+  "pricingSnapshot": {
+    "checkedDate": "2026-12-16",
+    "tier": "standard",
+    "currency": "USD",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "automaticUpdates": false,
+    "reportedCostPreferred": true,
+    "fallbackIsNotBill": true,
+    "excluded": [
+      "Fast/Ultrafast premiums",
+      "subscription allowances",
+      "tools",
+      "taxes",
+      "regional premiums",
+      "special discounts"
+    ],
+    "cacheWriteAssumption": "30 minutes"
+  },
+  "separateSubagentThreadsSummed": false,
+  "developmentLiveValidation": "docs/Token-usage-development-VALIDATION.json",
   "physicalSecondDeviceTested": false,
   "windowsSignInRebootTested": false,
+  "normalAppClosed": false,
   "nativeModelsChangedByRendererTests": false,
-  "modelBackgroundDefault": false,
-  "testedPortraitAppVersion": "26.1209.5187.0",
   "knownPetCompatibilityIssue": {
-    "appVersion": "26.1209.5187.0",
-    "observedOnDevelopmentInstallation": true,
-    "symptom": "Native pet visibility request timed out",
-    "fixedInThisRelease": false
+    "fixedInThisRelease": false,
+    "details": "The previous native-pet visibility timeout remains documented in README; this release updates token usage, not the pet protocol."
   },
   "historicalValidation": [
     {
@@ -669,8 +337,12 @@
       "version": "1.3.1",
       "path": "docs/release-validation/VALIDATION-1.3.1.json",
       "notRerunInFull": true
+    },
+    {
+      "version": "1.4.0",
+      "path": "docs/release-validation/VALIDATION-1.4.0.json",
+      "notRerunInFull": true
     }
   ],
-  "developmentLiveValidation": "docs/Persistent-development-VALIDATION.json",
   "archiveIntegrityValidation": "Attached to release after final ZIP build"
 }

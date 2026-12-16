@@ -7,6 +7,8 @@ const {createSettingsStore}=require('./portrait-settings-store.cjs');
 const {loadModelBackgroundAssets}=require('./model-background-assets.cjs');
 const modelBackgroundAssets=loadModelBackgroundAssets(__dirname);
 const {createPortraitPetController}=require('./portrait-pet-controller.cjs');
+const {createTokenCostReader}=require('./portrait-token-cost.cjs');
+const tokenCosts=createTokenCostReader();
 const connectionFile = path.resolve(path.join(__dirname,'connection.json'));
 const config = JSON.parse(fs.readFileSync(connectionFile,'utf8'));
 const work = path.resolve(config.stateDirectory || path.join(__dirname,'state'));
@@ -66,7 +68,7 @@ function injection(person,settings=settingsStore.read()) {
     picker=fs.readFileSync(path.join(__dirname,'portrait-picker.js'),'utf8')+
       `\ninstallCodexPortraitPicker(${JSON.stringify({people:pickerCatalog,selectedPerson:person,settings})});`;
   }
-  const source='(()=>{if(window.top!==window)return;\n'+['portrait-settings.js','portrait-particles.js','portrait-ui-accents.js','subagent-icon-sets.js','portrait-subagent-icons.js','portrait-model-background.js','portrait.js'].map(f=>fs.readFileSync(path.join(__dirname,f),'utf8')).join('\n')+
+  const source='(()=>{if(window.top!==window)return;\n'+['portrait-settings.js','portrait-particles.js','portrait-ui-accents.js','subagent-icon-sets.js','portrait-subagent-icons.js','portrait-model-background.js','portrait-token-usage.js','portrait.js'].map(f=>fs.readFileSync(path.join(__dirname,f),'utf8')).join('\n')+
     `\nconst run=()=>{installCodexPortrait(${JSON.stringify(visual)});${picker}};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run();})();`;
   if(sourceCache.size>=5)sourceCache.clear();sourceCache.set(cacheKey,source);return source;
 }
@@ -139,6 +141,14 @@ async function watch() {
           await entry.page.eval(`window.__codexPortraitPicker?.applySettings(${JSON.stringify(settings)},${JSON.stringify(entry.lastSettingsRequest)})`);
         }
         entry.status=await entry.page.eval(entry.isOverlay?'window.__codexPortraitUIAccents?.status()??{installed:false}':'window.__codexReasoningPortrait?.status() ?? {installed:false}');
+        if(!entry.isOverlay&&settings.tokenUsage){
+          const usageRequest=await entry.page.eval('window.__codexPortraitTokenUsage?.request()??null');
+          if(usageRequest?.threadId){
+            void tokenCosts.update(usageRequest.threadId);
+            const estimate=tokenCosts.peek(usageRequest.threadId);
+            if(estimate)await entry.page.eval(`window.__codexPortraitTokenUsage?.applyEstimate(${JSON.stringify(usageRequest.threadId)},${JSON.stringify(estimate)})`);
+          }
+        }
       }
       const first=[...pages.values()].find(e=>!e.isOverlay);if(first)await pets.update({appPid,person,settings,page:first.page});
       failures=0;save('attached',{appPid,port:c.port,selectedPerson:library.selected(),settings:settingsStore.read()});
